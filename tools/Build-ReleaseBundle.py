@@ -111,7 +111,7 @@ def _collect_full_files(repo_root: str) -> list[str]:
     return files
 
 
-def _collect_lobby_full_files(repo_root: str) -> list[str]:
+def _collect_lobby_full_files(repo_root: str, *, include_certs: bool = False) -> list[str]:
     files = [
         "build/wt_aces_gui_launcher.exe",
         "build/wt_aces_headless.dll",
@@ -129,6 +129,7 @@ def _collect_lobby_full_files(repo_root: str) -> list[str]:
         "README.md",
     ]
     files.extend(_LOBBY_SERVER_TOOLS)
+    cert_exts = (".pem", ".der", ".key", ".crt", ".pfx", ".p12")
     lobby_dir = os.path.join(repo_root, "lobby")
     if os.path.isdir(lobby_dir):
         for root, dirs, names in os.walk(lobby_dir):
@@ -138,6 +139,8 @@ def _collect_lobby_full_files(repo_root: str) -> list[str]:
                     continue
                 full = os.path.join(root, name)
                 rel = os.path.relpath(full, repo_root).replace("\\", "/")
+                if (not include_certs) and rel.startswith("lobby/data/certs/") and name.lower().endswith(cert_exts):
+                    continue
                 files.append(rel)
     missions_dir = os.path.join(repo_root, "missions")
     if os.path.isdir(missions_dir):
@@ -240,6 +243,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--out-dir", default=DEFAULT_OUT_DIR)
     p.add_argument("--version", default="v1.0")
     p.add_argument("--verify-dir", default="", help="Verify an extracted bundle directory against manifest.json")
+    p.add_argument(
+        "--include-certs",
+        action="store_true",
+        default=False,
+        help="Include local lobby/data/certs/* key/cert files in lobby-full (unsafe for public releases)",
+    )
     args = p.parse_args(argv)
 
     if args.verify_dir:
@@ -257,7 +266,11 @@ def main(argv: list[str] | None = None) -> int:
     full_info = _build_zip(args.repo_root, _collect_full_files(args.repo_root), full_zip, "full", args.version)
     client_info = _build_zip(args.repo_root, CLIENT_FILES, client_zip, "client", args.version)
     lobby_full_info = _build_zip(
-        args.repo_root, _collect_lobby_full_files(args.repo_root), lobby_full_zip, "lobby-full", args.version
+        args.repo_root,
+        _collect_lobby_full_files(args.repo_root, include_certs=args.include_certs),
+        lobby_full_zip,
+        "lobby-full",
+        args.version,
     )
     lobby_client_info = _build_zip(
         args.repo_root, LOBBY_CLIENT_FILES, lobby_client_zip, "lobby-client", args.version

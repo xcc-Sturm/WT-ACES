@@ -331,8 +331,10 @@ def ensure_rsa_keypair(rsa_private_path: Path) -> tuple[Path, Path, Path]:
     pub_der_path = rsa_private_path.parent / f"{pub_stem}.der"
 
     if rsa_private_path.exists():
+        generated_new = False
         rsa_key = serialization.load_pem_private_key(rsa_private_path.read_bytes(), password=None)
     else:
+        generated_new = True
         rsa_key = rsa.generate_private_key(public_exponent=65537, key_size=2048)
         _write_bytes(
             rsa_private_path,
@@ -344,7 +346,7 @@ def ensure_rsa_keypair(rsa_private_path: Path) -> tuple[Path, Path, Path]:
         )
 
     pub_key = rsa_key.public_key()
-    if not pub_pem_path.exists():
+    if generated_new or not pub_pem_path.exists():
         _write_bytes(
             pub_pem_path,
             pub_key.public_bytes(
@@ -352,7 +354,7 @@ def ensure_rsa_keypair(rsa_private_path: Path) -> tuple[Path, Path, Path]:
                 serialization.PublicFormat.SubjectPublicKeyInfo,
             ),
         )
-    if not pub_der_path.exists():
+    if generated_new or not pub_der_path.exists():
         _write_bytes(
             pub_der_path,
             pub_key.public_bytes(

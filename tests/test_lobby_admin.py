@@ -282,6 +282,19 @@ class TestLobbyAdminAndAuth(unittest.TestCase):
             self.assertIn("lobby/data/certs/test-rsa-public.der", names)
             self.assertIn("tools/Launch-LobbyClient.bat", names)
 
+            with zipfile.ZipFile(lf_zip, "r") as zf:
+                lf_names = zf.namelist()
+            for name in lf_names:
+                low = name.lower()
+                self.assertNotIn("private", low, f"Private file leaked into lobby-full: {name}")
+                self.assertFalse(low.endswith("-key.pem"), f"Key file leaked into lobby-full: {name}")
+                if low.startswith("lobby/data/certs/"):
+                    self.assertFalse(
+                        low.endswith((".pem", ".der", ".key", ".crt", ".pfx", ".p12")),
+                        f"Cert/key file leaked into default lobby-full: {name}",
+                    )
+            self.assertIn("lobby/data/certs/.gitkeep", lf_names)
+
             for zpath, key in ((lc_zip, "lobby_client"), (lf_zip, "lobby_full")):
                 extract_dir = Path(td) / f"extract_{key}"
                 with zipfile.ZipFile(zpath, "r") as zf:
@@ -322,6 +335,22 @@ class TestLobbyAdminAndAuth(unittest.TestCase):
             self.assertTrue(got_pub_der.exists())
             self.assertEqual(got_priv.read_bytes(), priv_bytes_first)
             self.assertEqual(got_pub_der.read_bytes(), expected_der)
+
+            # Removing private key while leaving stale .der regenerates and overwrites stale .der
+            got_priv.unlink()
+            got_pub_der.write_bytes(b"stale-der")
+            got_pub_pem.write_bytes(b"stale-pem")
+            ensure_rsa_keypair(priv_path)
+            new_priv_bytes = got_priv.read_bytes()
+            new_rsa_key = serialization.load_pem_private_key(new_priv_bytes, password=None)
+            new_expected_der = new_rsa_key.public_key().public_bytes(
+                serialization.Encoding.DER,
+                serialization.PublicFormat.SubjectPublicKeyInfo,
+            )
+            self.assertEqual(got_pub_der.read_bytes(), new_expected_der)
+            self.assertEqual(len(got_pub_der.read_bytes()), 294)
+            self.assertNotEqual(got_pub_der.read_bytes(), b"stale-der")
+            self.assertNotEqual(got_pub_pem.read_bytes(), b"stale-pem")
 
 
 if __name__ == "__main__":

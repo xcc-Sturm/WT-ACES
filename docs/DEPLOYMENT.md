@@ -101,8 +101,9 @@
 
 ## 6. 完整大厅模式部署与 Web 管理台（Lobby Bundle，2.63.0.47）
 
-### 6.1 服务端（`wt-aces-lobby-full-v2.63-*.zip`，约 `1.47 MB`）
-- 从 GitHub 克隆后，首次启动 `Start-LobbyServer.ps1` 会自动在 `lobby/data/certs/` 生成本地 TLS 与 RSA 密钥对；原生启动器/DLL 可通过 `native\build.ps1` 与 `native\build_gui.ps1` 编译。
+### 6.1 服务端（`wt-aces-lobby-full-v2.63.0-*.zip`，公开版默认零私钥/零本地证书）
+- 公开版 `lobby-full` 默认不包含任何私钥或本地证书文件（保留 `lobby/data/certs/.gitkeep`）。从 GitHub 克隆或解压后，首次启动 `Start-LobbyServer.ps1` 会自动在 `lobby/data/certs/` 生成本地 TLS 与 RSA 密钥对；原生启动器/DLL 可通过 `native\build.ps1` 与 `native\build_gui.ps1` 编译。
+- 独立开服者首次启动后，将本机新生成的 3 个**公钥**文件（`ca.pem`、`test-rsa-public.pem`、`test-rsa-public.der`，**严禁分发私钥**）复制给玩家放入对应目录的 `lobby/data/certs/` 即可匹配连接。
 - 解压到部署机任意目录，本机需备一份只读官方未修改版 War Thunder `2.63.0.47`（`win64\aces.exe` SHA-256 `DC1E72E96CBDF2D9B47554268A2BCD9025AEB15EBE3E14B5A8CAC8A9C9C87AE8`）。
 - 启动大厅服务端（支持 `-BattleBindIp` / `-BattleAdvertiseIp` 双 IP 转发、`-AdminToken` 管理鉴权与 `-AcesPath` 自定义路径；也可设置环境变量 `WT_LOBBY_ADMIN_TOKEN`）：
   ```powershell
@@ -115,8 +116,8 @@
   - 启用 `-AdminToken` 时，全部管理 API 强制校验 `Authorization: Bearer <token>` 或 `X-API-Token`；`GET /health`、`/public-configs/production/network.blk`、`/admin` 与 `/api/admin/auth-info` 保持公开；`/api/internal/*` 仅放行本机回环或持有令牌的请求；`/account/rename` 仅放行合法玩家 `short_token` 或管理员令牌。
   - **跨公网安全提醒**：公网/VPS 转发部署时务必开启 `-AdminToken` 与 `-NoAutoRegister`。
 
-### 6.2 游玩端（`wt-aces-lobby-client-v2.63-*.zip`，约 `384 KB`，无私钥）
-- 压缩包仅含启动器、DLL、公共 `ca.pem` 与 RSA 公钥、默认配置与启动脚本，**不含任何私钥文件**。
+### 6.2 游玩端（`wt-aces-lobby-client-v2.63.0-*.zip`，约 `409 KB`，零私钥）
+- 压缩包仅含启动器、DLL、公共 `ca.pem` 与 RSA 公钥、默认配置与启动脚本，**不含任何私钥文件**（如连接自建新服务端，请用该服务端生成的 `ca.pem`、`test-rsa-public.pem`、`test-rsa-public.der` 替换 `lobby/data/certs/` 下对应公钥）。
 - 玩家需自备官方未修改版 **`2.63.0.47`**（请勿双击官方 `launcher.exe` 触发升级）。
 - 解压后直接双击 **`tools\Launch-LobbyClient.bat`**（零 Python 依赖，自动记住上次服务器 IP 与 `aces.exe` 路径），或命令行运行：
   ```powershell
