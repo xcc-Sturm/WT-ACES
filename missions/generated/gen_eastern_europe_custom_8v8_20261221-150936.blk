@@ -1,0 +1,690 @@
+selected_tag:t=""
+bin_dump_file:t=""
+
+mission_settings{
+  player{
+    army:i=1
+    wing:t="t1_player01"
+    wing:t="t1_player02"
+    wing:t="t1_player03"
+    wing:t="t1_player04"
+    wing:t="t1_player05"
+    wing:t="t1_player06"
+    wing:t="t1_player07"
+    wing:t="t1_player08"
+    wing:t="t1_player09"
+  }
+
+  player_teamB{
+    army:i=2
+    wing:t="t2_player01"
+    wing:t="t2_player02"
+    wing:t="t2_player03"
+    wing:t="t2_player04"
+    wing:t="t2_player05"
+    wing:t="t2_player06"
+    wing:t="t2_player07"
+    wing:t="t2_player08"
+  }
+
+  mission{
+    type:t="domination"
+    level:t="levels/avg_eastern_europe.bin"
+    environment:t="Day"
+    weather:t="clear"
+    restoreType:t="attempts"
+    optionalTakeOff:b=no
+    isBotsAllowed:b=no
+    timeLimit:i=15
+  }
+
+  spectator_points{}
+}
+
+imports{}
+
+triggers{
+  isCategory:b=yes
+  is_enabled:b=yes
+
+  init_tickets{
+    is_enabled:b=yes
+    comments:t=""
+
+    props{
+      actionsType:t="PERFORM_ONE_BY_ONE"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=no
+    }
+
+    events{
+      initMission{}
+    }
+
+    conditions{}
+
+    actions{
+      gameMPChangeScore{
+        team:t="Both"
+        valueSystem:t="amount"
+        value:i=0
+      }
+    }
+
+    else_actions{}
+  }
+}
+
+mission_objectives{}
+
+variables{
+  mpTi0:i=0
+  mpTi1:i=1000
+  mpTi2:i=1000
+}
+
+dialogs{}
+airfields{}
+effects{}
+
+units{
+  tankModels{
+    name:t="t1_player01"
+    tm:m=[[-0.9481, 0, -0.3179] [0, 1, 0] [0.3179, 0, -0.9481] [2673.92, 6.40, 1789.11]]
+    unit_class:t="germ_pzkpfw_v_ausf_d_panther"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=1
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t1_player02"
+    tm:m=[[-0.9481, 0, -0.3179] [0, 1, 0] [0.3179, 0, -0.9481] [2678.37, 6.40, 1775.84]]
+    unit_class:t="germ_pzkpfw_v_ausf_d_panther"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=1
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t1_player03"
+    tm:m=[[-0.9481, 0, -0.3179] [0, 1, 0] [0.3179, 0, -0.9481] [2682.83, 6.40, 1762.56]]
+    unit_class:t="germ_pzkpfw_v_ausf_d_panther"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=1
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t1_player04"
+    tm:m=[[-0.9481, 0, -0.3179] [0, 1, 0] [0.3179, 0, -0.9481] [2687.28, 6.40, 1749.29]]
+    unit_class:t="germ_pzkpfw_v_ausf_d_panther"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=1
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t1_player05"
+    tm:m=[[-0.9481, 0, -0.3179] [0, 1, 0] [0.3179, 0, -0.9481] [2687.20, 6.40, 1793.56]]
+    unit_class:t="germ_pzkpfw_v_ausf_d_panther"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=1
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t1_player06"
+    tm:m=[[-0.9481, 0, -0.3179] [0, 1, 0] [0.3179, 0, -0.9481] [2691.65, 6.40, 1780.29]]
+    unit_class:t="germ_pzkpfw_v_ausf_d_panther"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=1
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t1_player07"
+    tm:m=[[-0.9481, 0, -0.3179] [0, 1, 0] [0.3179, 0, -0.9481] [2696.10, 6.40, 1767.01]]
+    unit_class:t="germ_pzkpfw_v_ausf_d_panther"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=1
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t1_player08"
+    tm:m=[[-0.9481, 0, -0.3179] [0, 1, 0] [0.3179, 0, -0.9481] [2700.55, 6.40, 1753.74]]
+    unit_class:t="germ_pzkpfw_v_ausf_d_panther"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=1
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t1_player09"
+    tm:m=[[-0.9481, 0, -0.3179] [0, 1, 0] [0.3179, 0, -0.9481] [2707.15, 6.40, 1778.10]]
+    unit_class:t="germ_pzkpfw_v_ausf_d_panther"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=1
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t2_player01"
+    tm:m=[[0.9481, 0, 0.3179] [0, 1, 0] [-0.3179, 0, 0.9481] [1582.24, 4.26, 1378.80]]
+    unit_class:t="germ_pzkpfw_iv_ausf_h"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=2
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t2_player02"
+    tm:m=[[0.9481, 0, 0.3179] [0, 1, 0] [-0.3179, 0, 0.9481] [1577.79, 4.26, 1392.07]]
+    unit_class:t="germ_pzkpfw_iv_ausf_h"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=2
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t2_player03"
+    tm:m=[[0.9481, 0, 0.3179] [0, 1, 0] [-0.3179, 0, 0.9481] [1573.33, 4.26, 1405.35]]
+    unit_class:t="germ_pzkpfw_iv_ausf_h"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=2
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t2_player04"
+    tm:m=[[0.9481, 0, 0.3179] [0, 1, 0] [-0.3179, 0, 0.9481] [1568.88, 4.26, 1418.62]]
+    unit_class:t="germ_pzkpfw_iv_ausf_h"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=2
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t2_player05"
+    tm:m=[[0.9481, 0, 0.3179] [0, 1, 0] [-0.3179, 0, 0.9481] [1568.96, 4.26, 1374.35]]
+    unit_class:t="germ_pzkpfw_iv_ausf_h"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=2
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t2_player06"
+    tm:m=[[0.9481, 0, 0.3179] [0, 1, 0] [-0.3179, 0, 0.9481] [1564.51, 4.26, 1387.62]]
+    unit_class:t="germ_pzkpfw_iv_ausf_h"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=2
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t2_player07"
+    tm:m=[[0.9481, 0, 0.3179] [0, 1, 0] [-0.3179, 0, 0.9481] [1560.06, 4.26, 1400.90]]
+    unit_class:t="germ_pzkpfw_iv_ausf_h"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=2
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+
+  tankModels{
+    name:t="t2_player08"
+    tm:m=[[0.9481, 0, 0.3179] [0, 1, 0] [-0.3179, 0, 0.9481] [1555.61, 4.26, 1414.17]]
+    unit_class:t="germ_pzkpfw_iv_ausf_h"
+    objLayer:i=1
+    closed_waypoints:b=no
+    isShipSpline:b=no
+    shipTurnRadius:r=100
+    weapons:t=""
+    bullets0:t=""
+    bullets1:t=""
+    bullets2:t=""
+    bullets3:t=""
+    bulletsCount0:i=30
+    bulletsCount1:i=0
+    bulletsCount2:i=0
+    bulletsCount3:i=0
+    crewSkillK:r=0
+    applyAllMods:b=no
+
+    props{
+      army:i=2
+      count:i=1
+      formation_type:t="rows"
+      formation_div:i=3
+      formation_step:p2=2.5, 2
+      formation_noise:p2=0.1, 0.1
+      uniqueName:t=""
+      attack_type:t="dont_aim"
+    }
+
+    way{}
+  }
+}
+
+areas{}
+
+objLayers{
+  layer{
+    enabled:b=yes
+  }
+
+  layer{
+    enabled:b=yes
+  }
+
+  layer{
+    enabled:b=yes
+  }
+
+  layer{
+    enabled:b=no
+  }
+}
+
+wayPoints{}

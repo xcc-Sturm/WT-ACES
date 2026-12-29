@@ -1,0 +1,1929 @@
+{
+  "version": "2.63.0.47",
+  "generated_utc": "2026-12-25T18:05:52.621Z",
+  "count": 62,
+  "maps": [
+    {
+      "id": "abandoned_factory",
+      "name": "Abandoned Factory",
+      "level": "levels/avg_abandoned_factory.bin",
+      "source_mission": "gamedata/missions/cta/tanks/abandoned_factory/abandoned_factory_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1870.94,
+        8.06,
+        1481.36
+      ],
+      "t2_spawn": [
+        1904.36,
+        8.06,
+        2428.79
+      ],
+      "distance_m": 948.02,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "abandoned_town",
+      "name": "Abandoned Town",
+      "level": "levels/avg_abandoned_town.bin",
+      "source_mission": "gamedata/missions/cta/tanks/abandoned_town/abandoned_town_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        -10.05,
+        151.85,
+        693.1
+      ],
+      "t2_spawn": [
+        891.95,
+        156.4,
+        -99.1
+      ],
+      "distance_m": 1200.49,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "africa_desert",
+      "name": "Africa Desert",
+      "level": "levels/avg_africa_desert.bin",
+      "source_mission": "gamedata/missions/cta/tanks/africa_desert/africa_desert_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        779.17,
+        61.48,
+        3695.1
+      ],
+      "t2_spawn": [
+        1910.85,
+        15.85,
+        1015.95
+      ],
+      "distance_m": 2908.36,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "alaska_town",
+      "name": "Alaska Town",
+      "level": "levels/avg_alaska_town.bin",
+      "source_mission": "gamedata/missions/cta/tanks/alaska_town/alaska_town_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2089.05,
+        32.8,
+        1401.6
+      ],
+      "t2_spawn": [
+        2076.76,
+        0.84,
+        2574.37
+      ],
+      "distance_m": 1172.83,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "alps",
+      "name": "Alps",
+      "level": "levels/avg_snow_alps.bin",
+      "source_mission": "gamedata/missions/cta/tanks/alps/alps_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1112.0,
+        230.78,
+        605.04
+      ],
+      "t2_spawn": [
+        610.34,
+        209.54,
+        1199.87
+      ],
+      "distance_m": 778.13,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "american_valley",
+      "name": "American Valley",
+      "level": "levels/avg_american_valley.bin",
+      "source_mission": "gamedata/missions/cta/tanks/american_valley/american_valley_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2598.32,
+        44.64,
+        1788.8
+      ],
+      "t2_spawn": [
+        1776.15,
+        47.15,
+        2503.6
+      ],
+      "distance_m": 1089.45,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "aral_sea",
+      "name": "Aral Sea",
+      "level": "levels/avg_aral_sea.bin",
+      "source_mission": "gamedata/missions/cta/tanks/aral_sea/aral_sea_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1137.77,
+        57.39,
+        1206.08
+      ],
+      "t2_spawn": [
+        1109.83,
+        60.83,
+        2462.7
+      ],
+      "distance_m": 1256.93,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "arctic",
+      "name": "Arctic",
+      "level": "levels/avg_arctic.bin",
+      "source_mission": "gamedata/missions/cta/tanks/arctic/arctic_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2261.6,
+        6.0,
+        2384.6
+      ],
+      "t2_spawn": [
+        1743.82,
+        1.21,
+        3725.5
+      ],
+      "distance_m": 1437.4,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "ardennes",
+      "name": "Ardennes",
+      "level": "levels/avg_ardennes.bin",
+      "source_mission": "gamedata/missions/cta/tanks/ardennes/ardennes_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        511.72,
+        290.84,
+        1958.81
+      ],
+      "t2_spawn": [
+        1662.83,
+        285.04,
+        3016.25
+      ],
+      "distance_m": 1563.08,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "ardennes_snow",
+      "name": "Ardennes Snow",
+      "level": "levels/avg_ardennes_snow.bin",
+      "source_mission": "gamedata/missions/cta/tanks/ardennes_snow/ardennes_snow_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        511.72,
+        290.84,
+        1958.81
+      ],
+      "t2_spawn": [
+        1662.83,
+        285.04,
+        3016.25
+      ],
+      "distance_m": 1563.08,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "avg_rheinland_snow",
+      "name": "Avg Rheinland Snow",
+      "level": "levels/avg_rheinland_snow.bin",
+      "source_mission": "gamedata/missions/cta/tanks/avg_rheinland_snow/rheinland_snow_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        3796.99,
+        11.94,
+        1704.82
+      ],
+      "t2_spawn": [
+        3097.05,
+        6.84,
+        2166.9
+      ],
+      "distance_m": 838.71,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "level": "levels/avg_berlin.bin",
+      "source_mission": "gamedata/missions/cta/tanks/berlin/berlin_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2437.05,
+        42.15,
+        1595.1
+      ],
+      "t2_spawn": [
+        2367.14,
+        41.26,
+        628.95
+      ],
+      "distance_m": 968.68,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "breslau",
+      "name": "Breslau",
+      "level": "levels/avg_breslau.bin",
+      "source_mission": "gamedata/missions/cta/tanks/breslau/breslau_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1229.17,
+        11.54,
+        -374.5
+      ],
+      "t2_spawn": [
+        -378.21,
+        11.46,
+        442.83
+      ],
+      "distance_m": 1803.25,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "container_port",
+      "name": "Container Port",
+      "level": "levels/avg_container_port.bin",
+      "source_mission": "gamedata/missions/cta/tanks/container_port/container_port_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        759.1,
+        5.8,
+        -716.3
+      ],
+      "t2_spawn": [
+        213.76,
+        6.45,
+        763.43
+      ],
+      "distance_m": 1577.02,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "eastern_europe",
+      "name": "Eastern Europe",
+      "level": "levels/avg_eastern_europe.bin",
+      "source_mission": "gamedata/missions/cta/tanks/eastern_europe/eastern_europe_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2680.6,
+        5.9,
+        1769.2
+      ],
+      "t2_spawn": [
+        1575.56,
+        3.76,
+        1398.71
+      ],
+      "distance_m": 1165.49,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "eastern_europe_province",
+      "name": "Eastern Europe Province",
+      "level": "levels/avg_eastern_europe.bin",
+      "source_mission": "gamedata/missions/cta/tanks/eastern_europe_province/european_province_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        481.41,
+        20.33,
+        2386.59
+      ],
+      "t2_spawn": [
+        2539.43,
+        23.54,
+        3251.03
+      ],
+      "distance_m": 2232.2,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "falklands",
+      "name": "Falklands",
+      "level": "levels/avg_falklands.bin",
+      "source_mission": "gamedata/missions/cta/tanks/falklands/falklands_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2207.0,
+        6.14,
+        3605.25
+      ],
+      "t2_spawn": [
+        2403.26,
+        11.02,
+        2002.64
+      ],
+      "distance_m": 1614.58,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "finland",
+      "name": "Finland",
+      "level": "levels/avg_finland.bin",
+      "source_mission": "gamedata/missions/cta/tanks/finland/finland_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1050.8,
+        30.7,
+        1719.03
+      ],
+      "t2_spawn": [
+        1064.92,
+        25.95,
+        398.83
+      ],
+      "distance_m": 1320.28,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "fortress",
+      "name": "Fortress",
+      "level": "levels/avg_european_fortress.bin",
+      "source_mission": "gamedata/missions/cta/tanks/fortress/fortress_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        314.99,
+        31.11,
+        -1511.54
+      ],
+      "t2_spawn": [
+        -122.04,
+        35.7,
+        -2464.27
+      ],
+      "distance_m": 1048.18,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "fulda",
+      "name": "Fulda",
+      "level": "levels/avg_fulda.bin",
+      "source_mission": "gamedata/missions/cta/tanks/fulda/fulda_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1380.01,
+        215.83,
+        1545.28
+      ],
+      "t2_spawn": [
+        2401.52,
+        204.7,
+        2976.8
+      ],
+      "distance_m": 1758.62,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "greece",
+      "name": "Greece",
+      "level": "levels/avg_greece.bin",
+      "source_mission": "gamedata/missions/cta/tanks/greece/greece_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        -392.31,
+        77.65,
+        -647.68
+      ],
+      "t2_spawn": [
+        -327.21,
+        73.39,
+        677.38
+      ],
+      "distance_m": 1326.66,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "guadalcanal",
+      "name": "Guadalcanal",
+      "level": "levels/avg_guadalcanal.bin",
+      "source_mission": "gamedata/missions/cta/tanks/guadalcanal/guadalcanal_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        435.01,
+        2.0,
+        2736.57
+      ],
+      "t2_spawn": [
+        1426.8,
+        8.38,
+        2485.55
+      ],
+      "distance_m": 1023.06,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "hurtgen",
+      "name": "Hurtgen",
+      "level": "levels/avg_hurtgen.bin",
+      "source_mission": "gamedata/missions/cta/tanks/hurtgen/hurtgen_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1657.87,
+        19.75,
+        2472.12
+      ],
+      "t2_spawn": [
+        3196.09,
+        9.91,
+        2712.44
+      ],
+      "distance_m": 1556.88,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "iberian_castle",
+      "name": "Iberian Castle",
+      "level": "levels/avg_iberian_castle.bin",
+      "source_mission": "gamedata/missions/cta/tanks/iberian_castle/iberian_castle_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1993.48,
+        71.67,
+        1167.72
+      ],
+      "t2_spawn": [
+        1210.89,
+        69.42,
+        2009.35
+      ],
+      "distance_m": 1149.26,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "level": "levels/avg_ireland.bin",
+      "source_mission": "gamedata/missions/cta/tanks/ireland/ireland_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1420.8,
+        93.6,
+        566.85
+      ],
+      "t2_spawn": [
+        622.45,
+        91.9,
+        621.6
+      ],
+      "distance_m": 800.23,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "israel",
+      "name": "Israel",
+      "level": "levels/avg_israel.bin",
+      "source_mission": "gamedata/missions/cta/tanks/israel/israel_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1473.67,
+        57.39,
+        1206.08
+      ],
+      "t2_spawn": [
+        1451.49,
+        60.83,
+        2462.7
+      ],
+      "distance_m": 1256.82,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "level": "levels/avg_japan.bin",
+      "source_mission": "gamedata/missions/cta/tanks/japan/japan_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1642.46,
+        362.51,
+        1563.13
+      ],
+      "t2_spawn": [
+        2404.07,
+        344.43,
+        2655.28
+      ],
+      "distance_m": 1331.48,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "karelia",
+      "name": "Karelia",
+      "level": "levels/avg_karelia_forest_a.bin",
+      "source_mission": "gamedata/missions/cta/tanks/karelia/karelia_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        4744.05,
+        174.7,
+        -1467.0
+      ],
+      "t2_spawn": [
+        4767.7,
+        174.77,
+        -542.4
+      ],
+      "distance_m": 924.9,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "karpaty",
+      "name": "Karpaty",
+      "level": "levels/avg_karpaty_passage.bin",
+      "source_mission": "gamedata/missions/cta/tanks/karpaty/karpaty_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        809.9,
+        376.85,
+        512.0
+      ],
+      "t2_spawn": [
+        1529.7,
+        375.55,
+        1323.55
+      ],
+      "distance_m": 1084.77,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "korea",
+      "name": "Korea",
+      "level": "levels/avg_korea_lake.bin",
+      "source_mission": "gamedata/missions/cta/tanks/korea/korea_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1036.35,
+        356.6,
+        1656.92
+      ],
+      "t2_spawn": [
+        1010.55,
+        356.5,
+        350.47
+      ],
+      "distance_m": 1306.7,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "krymsk",
+      "name": "Krymsk",
+      "level": "levels/avg_krymsk.bin",
+      "source_mission": "gamedata/missions/cta/tanks/krymsk/krymsk_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2789.0,
+        194.31,
+        2145.09
+      ],
+      "t2_spawn": [
+        1731.05,
+        215.59,
+        1225.19
+      ],
+      "distance_m": 1401.95,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "kursk_villages",
+      "name": "Kursk Villages",
+      "level": "levels/avg_kursk_villages.bin",
+      "source_mission": "gamedata/missions/cta/tanks/kursk_villages/kursk_villages_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1665.7,
+        69.7,
+        3011.15
+      ],
+      "t2_spawn": [
+        2667.2,
+        55.64,
+        1697.75
+      ],
+      "distance_m": 1651.67,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "lazzaro_italy_new_city",
+      "name": "Lazzaro Italy New City",
+      "level": "levels/avg_lazzaro_italy_new_city.bin",
+      "source_mission": "gamedata/missions/cta/tanks/lazzaro_italy_new_city/lazzaro_italy_new_city_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        736.18,
+        391.58,
+        -749.03
+      ],
+      "t2_spawn": [
+        -643.85,
+        391.45,
+        -705.6
+      ],
+      "distance_m": 1380.71,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "middle_east",
+      "name": "Middle East",
+      "level": "levels/avg_syria.bin",
+      "source_mission": "gamedata/missions/cta/tanks/middle_east/middle_east_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1413.84,
+        120.74,
+        -773.96
+      ],
+      "t2_spawn": [
+        257.69,
+        118.55,
+        -788.9
+      ],
+      "distance_m": 1156.25,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "mozdok",
+      "name": "Mozdok",
+      "level": "levels/avg_mozdok.bin",
+      "source_mission": "gamedata/missions/cta/tanks/mozdok/mozdok_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1447.15,
+        7.65,
+        2480.2
+      ],
+      "t2_spawn": [
+        2593.2,
+        5.95,
+        3508.45
+      ],
+      "distance_m": 1539.72,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "netherlands",
+      "name": "Netherlands",
+      "level": "levels/avg_netherlands.bin",
+      "source_mission": "gamedata/missions/cta/tanks/netherlands/netherlands_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        -270.75,
+        5.9,
+        -588.5
+      ],
+      "t2_spawn": [
+        -665.24,
+        3.76,
+        480.04
+      ],
+      "distance_m": 1139.03,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "normandy",
+      "name": "Normandy",
+      "level": "levels/avg_normandy.bin",
+      "source_mission": "gamedata/missions/cta/tanks/normandy/normandy_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2878.44,
+        41.78,
+        3360.92
+      ],
+      "t2_spawn": [
+        1679.97,
+        29.16,
+        3444.97
+      ],
+      "distance_m": 1201.41,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "northern_india",
+      "name": "Northern India",
+      "level": "levels/avg_northern_india.bin",
+      "source_mission": "gamedata/missions/cta/tanks/northern_india/northern_india_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        -1912.1,
+        963.19,
+        -644.64
+      ],
+      "t2_spawn": [
+        -1771.62,
+        967.76,
+        -3260.5
+      ],
+      "distance_m": 2619.63,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "northern_valley",
+      "name": "Northern Valley",
+      "level": "levels/avg_northern_valley.bin",
+      "source_mission": "gamedata/missions/cta/tanks/northern_valley/northern_valley_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        591.45,
+        19.86,
+        -359.67
+      ],
+      "t2_spawn": [
+        -696.4,
+        4.8,
+        -402.85
+      ],
+      "distance_m": 1288.57,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "nuclear_incident",
+      "name": "Nuclear Incident",
+      "level": "levels/avg_nuclear_incident.bin",
+      "source_mission": "gamedata/missions/cta/tanks/nuclear_incident/nuclear_incident_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2089.05,
+        32.8,
+        1401.6
+      ],
+      "t2_spawn": [
+        2076.76,
+        0.84,
+        2574.37
+      ],
+      "distance_m": 1172.83,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "poland",
+      "name": "Poland",
+      "level": "levels/avg_poland.bin",
+      "source_mission": "gamedata/missions/cta/tanks/poland/poland_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2584.91,
+        3.83,
+        1898.72
+      ],
+      "t2_spawn": [
+        1354.25,
+        12.45,
+        1909.45
+      ],
+      "distance_m": 1230.71,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "poland_fields",
+      "name": "Poland Fields",
+      "level": "levels/avg_poland.bin",
+      "source_mission": "gamedata/missions/cta/tanks/poland_fields/poland_02_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        3656.55,
+        6.85,
+        1050.35
+      ],
+      "t2_spawn": [
+        429.94,
+        9.25,
+        2960.38
+      ],
+      "distance_m": 3749.56,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "poland_snow",
+      "name": "Poland Snow",
+      "level": "levels/avg_poland_snow.bin",
+      "source_mission": "gamedata/missions/cta/tanks/poland_snow/poland_snow_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2584.91,
+        3.83,
+        1898.72
+      ],
+      "t2_spawn": [
+        1354.25,
+        12.45,
+        1909.45
+      ],
+      "distance_m": 1230.71,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "poland_snow_fields",
+      "name": "Poland Snow Fields",
+      "level": "levels/avg_poland_snow.bin",
+      "source_mission": "gamedata/missions/cta/tanks/poland_snow_fields/poland_snow_02_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        3656.55,
+        6.85,
+        1050.35
+      ],
+      "t2_spawn": [
+        429.94,
+        9.25,
+        2960.38
+      ],
+      "distance_m": 3749.56,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "port_novorossiysk",
+      "name": "Port Novorossiysk",
+      "level": "levels/avg_port_novorossiysk.bin",
+      "source_mission": "gamedata/missions/cta/tanks/port_novorossiysk/port_novorossiysk_aslt_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1432.9,
+        14.8,
+        566.5
+      ],
+      "t2_spawn": [
+        956.66,
+        6.99,
+        1325.85
+      ],
+      "distance_m": 896.34,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "red_desert",
+      "name": "Red Desert",
+      "level": "levels/avg_red_desert.bin",
+      "source_mission": "gamedata/missions/cta/tanks/red_desert/red_desert_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        924.99,
+        212.42,
+        629.14
+      ],
+      "t2_spawn": [
+        930.77,
+        215.33,
+        3500.97
+      ],
+      "distance_m": 2871.84,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "rheinland",
+      "name": "Rheinland",
+      "level": "levels/avg_rheinland.bin",
+      "source_mission": "gamedata/missions/cta/tanks/rheinland/rheinland_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        3193.57,
+        11.94,
+        1845.21
+      ],
+      "t2_spawn": [
+        3102.55,
+        9.6,
+        2371.98
+      ],
+      "distance_m": 534.58,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "sector_montmedy",
+      "name": "Sector Montmedy",
+      "level": "levels/avg_sector_montmedy.bin",
+      "source_mission": "gamedata/missions/cta/tanks/sector_montmedy/sector_montmedy_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        -2477.01,
+        10.22,
+        1623.93
+      ],
+      "t2_spawn": [
+        -2695.13,
+        24.62,
+        2975.1
+      ],
+      "distance_m": 1368.66,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "sector_montmedy_snow",
+      "name": "Sector Montmedy Snow",
+      "level": "levels/avg_sector_montmedy_snow.bin",
+      "source_mission": "gamedata/missions/cta/tanks/sector_montmedy_snow/sector_montmedy_snow_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        -2477.01,
+        10.22,
+        1623.93
+      ],
+      "t2_spawn": [
+        -2695.13,
+        24.62,
+        2975.1
+      ],
+      "distance_m": 1368.66,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "sinai",
+      "name": "Sinai",
+      "level": "levels/avg_egypt_sinai.bin",
+      "source_mission": "gamedata/missions/cta/tanks/sinai/sinai_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        3388.0,
+        681.4,
+        2725.8
+      ],
+      "t2_spawn": [
+        3334.81,
+        678.96,
+        1691.73
+      ],
+      "distance_m": 1035.44,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "sinai_sands",
+      "name": "Sinai Sands",
+      "level": "levels/avg_egypt_sinai.bin",
+      "source_mission": "gamedata/missions/cta/tanks/sinai_sands/sinai_02_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1077.48,
+        627.5,
+        3471.56
+      ],
+      "t2_spawn": [
+        736.55,
+        627.5,
+        1238.69
+      ],
+      "distance_m": 2258.75,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "soviet_range",
+      "name": "Soviet Range",
+      "level": "levels/avg_soviet_range.bin",
+      "source_mission": "gamedata/missions/cta/tanks/soviet_range/soviet_range_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1518.7,
+        2.7,
+        1317.35
+      ],
+      "t2_spawn": [
+        2388.86,
+        2.7,
+        2694.74
+      ],
+      "distance_m": 1629.23,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "soviet_suburban",
+      "name": "Soviet Suburban",
+      "level": "levels/avg_soviet_suburban.bin",
+      "source_mission": "gamedata/missions/cta/tanks/soviet_suburban/soviet_suburban_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2313.45,
+        14.96,
+        1336.4
+      ],
+      "t2_spawn": [
+        1519.72,
+        5.9,
+        2782.37
+      ],
+      "distance_m": 1649.5,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "soviet_suburban_snow",
+      "name": "Soviet Suburban Snow",
+      "level": "levels/avg_soviet_suburban_snow.bin",
+      "source_mission": "gamedata/missions/cta/tanks/soviet_suburban_snow/soviet_suburban_snow_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2313.45,
+        14.96,
+        1336.4
+      ],
+      "t2_spawn": [
+        1519.72,
+        5.9,
+        2782.37
+      ],
+      "distance_m": 1649.5,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "stalingrad_factory",
+      "name": "Stalingrad Factory",
+      "level": "levels/avg_stalingrad_factory.bin",
+      "source_mission": "gamedata/missions/cta/tanks/stalingrad_factory/stalingrad_factory_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        3853.55,
+        19.65,
+        2248.45
+      ],
+      "t2_spawn": [
+        2734.2,
+        17.9,
+        2041.35
+      ],
+      "distance_m": 1138.35,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "sweden",
+      "name": "Sweden",
+      "level": "levels/avg_sweden.bin",
+      "source_mission": "gamedata/missions/cta/tanks/sweden/sweden_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        81.07,
+        4.15,
+        -697.71
+      ],
+      "t2_spawn": [
+        -438.78,
+        4.35,
+        527.96
+      ],
+      "distance_m": 1331.36,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "tunisia",
+      "name": "Tunisia",
+      "level": "levels/avg_tunisia_desert.bin",
+      "source_mission": "gamedata/missions/cta/tanks/tunisia/tunisia_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        2791.45,
+        4.89,
+        1533.55
+      ],
+      "t2_spawn": [
+        2662.5,
+        6.5,
+        2794.5
+      ],
+      "distance_m": 1267.53,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "vietnam_hills",
+      "name": "Vietnam Hills",
+      "level": "levels/avg_vietnam_hills.bin",
+      "source_mission": "gamedata/missions/cta/tanks/vietnam_hills/vietnam_hills_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        929.37,
+        2.63,
+        -1114.11
+      ],
+      "t2_spawn": [
+        -442.04,
+        1.2,
+        -1132.34
+      ],
+      "distance_m": 1371.53,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "vlaanderen",
+      "name": "Vlaanderen",
+      "level": "levels/avg_vlaanderen.bin",
+      "source_mission": "gamedata/missions/cta/tanks/vlaanderen/vlaanderen_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1501.11,
+        6.0,
+        191.7
+      ],
+      "t2_spawn": [
+        375.85,
+        1.2,
+        1796.65
+      ],
+      "distance_m": 1960.12,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "volokolamsk",
+      "name": "Volokolamsk",
+      "level": "levels/avg_volokolamsk.bin",
+      "source_mission": "gamedata/missions/cta/tanks/volokolamsk/volokolamsk_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        -1458.92,
+        63.9,
+        -141.14
+      ],
+      "t2_spawn": [
+        -1408.86,
+        63.67,
+        1001.58
+      ],
+      "distance_m": 1143.82,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "volokolamsk_surroundings",
+      "name": "Volokolamsk Surroundings",
+      "level": "levels/avg_volokolamsk.bin",
+      "source_mission": "gamedata/missions/cta/tanks/volokolamsk_surroundings/volokolamsk_02_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1365.79,
+        62.25,
+        -886.17
+      ],
+      "t2_spawn": [
+        -1672.62,
+        64.92,
+        1749.94
+      ],
+      "distance_m": 4022.56,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    },
+    {
+      "id": "western_europe",
+      "name": "Western Europe",
+      "level": "levels/avg_western_europe.bin",
+      "source_mission": "gamedata/missions/cta/tanks/western_europe/western_europe_dom.blk",
+      "default_mode": "domination",
+      "t1_spawn": [
+        1211.6,
+        19.87,
+        -159.03
+      ],
+      "t2_spawn": [
+        89.76,
+        4.8,
+        -1206.13
+      ],
+      "distance_m": 1534.58,
+      "environments": [
+        "Day",
+        "Morning",
+        "Evening",
+        "Noon"
+      ],
+      "weathers": [
+        "clear",
+        "good",
+        "hazy",
+        "cloudy",
+        "overcast"
+      ]
+    }
+  ]
+}

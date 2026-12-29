@@ -1,0 +1,415 @@
+version:i=3
+
+content{
+  profile{
+    scoutTargetSuccess:i=0
+    scoutBinocularSuccess:i=0
+    footballTargetLockShown:i=0
+    automaticExtinguisher:b=no
+    automaticRepair:b=no
+    automaticPump:b=no
+    globalSaveVersion:i=0
+    saveVersion:i=2
+    countryId2:i=1
+    firstFreeFlight:b=no
+    completedOneMission:i=1
+    seenNuclearEvent:b=no
+    seenBackgroundNuclearEvent:b=no
+    battleCntWithSupportPlane:i=0
+    enableAutoHealing:b=yes
+
+    warpoints_stat{}
+    last_played{}
+    pedia_hints{}
+    seen_video{}
+    hints_count{}
+  }
+
+  settings{
+    speed:t="kmh"
+    alt:t="meters_alt"
+    dist:t="km_dist"
+    climbSpeed:t="metersPerSecond_climbSpeed"
+    temperature:t="celsius_temperature"
+    wingLoading:t="kg_per_sq_meters_wing_loading"
+    powerToWeightRatio:t="hp_per_kg_power_to_weight_ratio"
+    radialSpeed:t="metersPerSecond_climbSpeed"
+    distShort:t="meters_dist_short"
+    grassInTankVision:b=yes
+    selectedOnce:b=yes
+    indicatedSpeedType:i=0
+    indicatedAltitudeType:i=0
+    radarAltitudeAlert:r=60
+    horizontalSpeed:b=no
+    autoShowChat:b=yes
+    chatMessages:i=1
+    tacticalMapScale:i=1
+    chatFilter:b=yes
+    showPilot:b=yes
+    showDeviceHints:b=yes
+    gunVerticalTargeting:b=no
+    showDeflection:b=yes
+    showGyroSightDeflection:b=no
+    hudScreenshotLogo:b=yes
+    showIndicatorsMode:i=505
+    showIndicatorsModeTitle:b=yes
+    hudShowFuel:i=1
+    hudShowAmmo:i=2
+    hudShowTemperature:i=0
+    hudTpsCrosshairType:i=0
+    hudCrosshairColorPreset:i=0
+    autoPilotOnBombAndGunnerView:i=1
+    autoRearmOnAirfield:b=yes
+    enableLaserDesignatorBeforeLaunch:b=yes
+    seekerAutoStabilization:b=yes
+    activateAirborneRadarOnSpawn:b=yes
+    useRectangularRadarIndicator:b=no
+    useRectangularRadarIndicatorForTanks:b=no
+    useRectangularRadarIndicatorForShips:b=no
+    radarTargetCycling:b=yes
+    useRadarAimElevationControl:b=yes
+    rwrSensitivity:r=1
+    rwrFriendlyTargetsIndication:i=0
+    useRadarHudInCockpit:b=yes
+    useTwsHudInCockpit:b=yes
+    slaveCountermeasureToMlwsOnSpawn:b=yes
+    activateAirborneActiveCounterMeasuresOnSpawn:b=yes
+    activateAirborneWeaponSelectionOnSpawn:b=yes
+    automaticEmptyContainersJettison:b=yes
+    hintsMask:i=0
+    autosaveReplays:b=yes
+    showAttachables:b=yes
+    enableXrayDeath:b=yes
+    enableXrayKill:b=yes
+    isSubtitles:i=1
+    isSubtitlesRadio:i=0
+    vwsOnlyInCockpit:b=no
+    usePTT:b=yes
+    useVoiceChat:b=no
+    voiceMessageVoice:i=-1
+    viewType:i=0
+    enableControllerLight:b=yes
+    useOculusToAimHelicopter:b=no
+    heliMouseAimRollOverrideEnabled:b=no
+    autoPilotOnGunnerViewHelicopter:i=1
+    hideMouseInSpectator:b=no
+    fixGunInMouseLook:b=no
+    delayedDownloadContent:b=no
+    replaySnapshotsEnabled:b=no
+    recordSnapshotPeriod:i=60
+    preferredDifficulty:i=-1
+    preferredTeam:i=0
+    voiceLanguageType:i=0
+    aerobaticsSmokeType:i=1
+    aerobaticsSmokeColors:i=0
+    gunConvergenceDistance:i=400
+    bombDelayExplosion:r=0
+    depthChargeDelayExplosion:r=3
+    bombActivationType:i=0
+    rocketFuseDist:r=0
+    torpedoDiveDepth:r=1
+    countermeasuresSeries:i=5
+    countermeasuresPeriods:r=0.1
+    countermeasuresSeriesPeriods:r=0.1
+    bombSeries:i=0
+    hudColor:i=0
+    hudIndicators:i=0
+    hangarSound:b=yes
+    useSpecialSpeechLanguage:b=yes
+    usePerfectRangefinder:b=yes
+    saveAiTargetType:b=yes
+    defaultAiTargetType:i=1
+    enableSoundSpeed:b=no
+    allowRwrCustomSfx:b=no
+    aiGunnerTime:i=1
+    favoriteVoiceMessage1:i=-1
+    favoriteVoiceMessage2:i=-1
+    favoriteVoiceMessage3:i=-1
+    favoriteVoiceMessage4:i=-1
+    favoriteVoiceMessage5:i=-1
+    favoriteVoiceMessage6:i=-1
+    favoriteVoiceMessage7:i=-1
+    favoriteVoiceMessage8:i=-1
+    favoriteVoiceMessage9:i=-1
+    favoriteVoiceMessage10:i=-1
+    favoriteVoiceMessage11:i=-1
+    favoriteVoiceMessage12:i=-1
+    timesIntroVideoPlayed:i=1
+    graphicsAutodetectGpuTimeAvg:r=0
+    graphicsAutodetectGpuInfo:t=""
+    graphicsAutodetectTimestamp:r=0
+    enableInstructorGroundAvoidance:b=yes
+    enableInstructorGearControl:b=yes
+    enableInstructorFlapsControl:b=yes
+    enableInstructorEngineControl:b=yes
+    enableInstructorSimpleJoy:b=yes
+    storeZoomMapByLevel:b=no
+    needShowCompassInTankHud:b=no
+    needShowCompassInAircraftHud:b=no
+    needShowCompassInHelicopterHud:b=no
+    pitchBlockerWhileBraking:b=no
+    commanderCameraInViews:i=0
+    saveDirWhileSwitchTrigger:b=no
+    hudArcade:t="default"
+    hudRealistic:t="default"
+    hudHardcore:t="default"
+    showDestroyedParts:b=yes
+    activateGroundRadarOnSpawn:b=yes
+    groundRadarTargetCycling:b=yes
+    activateGroundActiveCounterMeasuresOnSpawn:b=yes
+    tankGunnerCameraFromSight:b=no
+    saveZoomCameraSetting:i=0
+    playInactiveWindowSound:b=yes
+    advancedHitIndicatorSimplified:b=no
+    lwsAzimuthIndicatorTimeout:i=2
+    lwsAzimuthIndicatorTimeoutHelicopter:i=2
+    freeCameraZoomSpeed:i=50
+    replayCameraFov:i=90
+
+    customSettings{
+      sendNuclearStatistic:b=no
+      need_show_msg_graphic_aa_settings_was_modified:b=no
+
+      accounts{
+        150226579.production{
+          "statistic:new_player_tutorial_choice":b=yes
+          skip_tutorial_bitmask:i=32767
+
+          slotbar_presets{
+            presetsVersion:i=1
+
+            country_usa{
+              preset:t="0|0,1,20|us_m2a4,us_lvt_a_1,us_m2a4_1st_armor_div|编​组​方​案 #1||0,1,20"
+              selected:i=0
+            }
+
+            country_germany{
+              preset:t="2|2,3|germ_pzkpfw_III_ausf_E,germ_pzkpfw_35t|编​组​方​案 #1||2,3"
+              selected:i=0
+            }
+
+            country_ussr{
+              preset:t="4|4,5|ussr_t_26_1940,ussr_bt_5|编​组​方​案 #1||4,5"
+              selected:i=0
+            }
+
+            country_britain{
+              preset:t="6|6,7|uk_a_13_mk1,uk_a17_mk_1_tetrarch|编​组​方​案 #1||6,7"
+              selected:i=0
+            }
+
+            country_japan{
+              preset:t="8|8,9|jp_type_98_ke_ni,jp_type_89b_i_go_otsu|编​组​方​案 #1||8,9"
+              selected:i=0
+            }
+
+            country_china{
+              preset:t="14|14,15|cn_m8_greyhound,cn_t_26_1940|编​组​方​案 #1||14,15"
+              selected:i=0
+            }
+
+            country_italy{
+              preset:t="10|10,11|it_ab_41,it_l6|编​组​方​案 #1||10,11"
+              selected:i=0
+            }
+
+            country_france{
+              preset:t="12|12,13|fr_amd_35,fr_hotchkiss_h39|编​组​方​案 #1||12,13"
+              selected:i=0
+            }
+
+            country_sweden{
+              preset:t="16|16,17|sw_strv_m31,sw_strv_m38|编​组​方​案 #1||16,17"
+              selected:i=0
+            }
+
+            country_israel{
+              preset:t="18|18,19|il_merkava_mk_4m,il_merkava_mk_4m|编​组​方​案 #1||18,19"
+              selected:i=0
+            }
+          }
+
+          tutor{
+            tutorialVersion:i=1
+            toBattle:b=yes
+            slotBar:b=yes
+            research:b=yes
+          }
+        }
+      }
+
+      show_slot_info_panel_tab{
+        infantry_camouflage:i=0
+      }
+
+      myStats{
+        newbieEndedByArmyId{
+          aviation:b=no
+          army:b=no
+          ships:b=no
+        }
+      }
+
+      tutor{
+        fontChange:b=yes
+      }
+
+      voted_polls{}
+    }
+
+    internetRadioSettings{}
+    unitsSettings{
+      us_m2a4_1st_armor_div{
+        USEROPT_WEAPONS:t="tank_weapon_preset_default"
+      }
+    }
+
+    userSkins{}
+    tankAltCrosshair{}
+    forbid_visual_tags{}
+    hitIndicator{
+      radius:i=100
+      scale:i=100
+      alpha:i=100
+      timeout:i=2
+    }
+
+    lwsIndicator{
+      radius:i=100
+      scale:i=100
+      alpha:i=100
+      timeout:i=2
+    }
+
+    lwsIndicatorHelicopter{
+      radius:i=100
+      scale:i=100
+      alpha:i=100
+      timeout:i=2
+    }
+
+    sensorViewFilters{
+      hero:b=yes
+      squad:b=yes
+      ally:b=yes
+      enemy:b=yes
+      ground:b=yes
+      air:b=yes
+      dead:b=yes
+      weapon:b=yes
+      weapon_ally:b=yes
+      weapon_enemy:b=yes
+      selected:b=no
+      rkt_speed:b=yes
+      rkt_distance:b=yes
+      rkt_lifetime:b=yes
+      rkt_traveled:b=yes
+      rkt_overload:b=yes
+      rkt_aoa:b=yes
+      rkt_mach:b=yes
+      rkt_state:b=yes
+      sensor_hero:b=yes
+      sensor_squad:b=yes
+      sensor_ally:b=yes
+      sensor_enemy:b=yes
+      sensor_track:b=yes
+      sensor_interest:b=yes
+    }
+  }
+
+  selectedAir{
+    current_model:t="us_m2a4"
+    usa:t="us_m2a4"
+  }
+
+  customDifficultyBlk{
+    setDifficulty:i=3
+    baseDifficulty:i=1
+    baseDifficultyPreset:i=3
+    engineControl:i=1
+    realGunnery:i=1
+    realDamageModels:b=yes
+    stallsAndSpins:b=yes
+    redOuts:b=yes
+    mortalPilots:b=yes
+    manualTrimming:b=no
+    torqueAndGyro:b=no
+    flutter:b=yes
+    limitedBombsMissiles:b=yes
+    sensor:i=1
+    seeker:i=1
+    radarAssist:b=yes
+    radar:i=0
+    rwr:i=1
+    noArcadeBoost:i=1
+    limitViews:i=0
+    airplaneLimitViews:i=3
+    droneLimitViews:i=3
+    tankLimitViews:i=3
+    shipLimitViews:i=3
+    humanLimitViews:i=3
+    hudAimPrediction:b=no
+    hudMarkers:i=2
+    hudMarkerArrows:b=yes
+    hudAircraftMarkersMaxDist:i=3
+    hudIndicators:b=yes
+    hudShowTankDistance:b=no
+    hudTankRangefinder:i=1
+    hudMapAircraftMarkers:i=2
+    hudMapGroundMarkers:i=2
+    hudMapProjectileMarkers:b=yes
+    hudMarkersBlink:b=yes
+    hudShowAttentionMarkForAircraft:b=no
+    hudRadar:b=yes
+    hudDamageModel:i=1
+    hudDamageIndicator:b=yes
+    hudLargeAwardMessages:b=yes
+    hudWarnings:b=yes
+    noRespawns:b=no
+    respDifficulty:i=1
+    aircraftHelpers:b=no
+    collectiveDetection:b=yes
+    serverSideCollectiveDetectionUseWhiteList:b=no
+    forceAircraftVisibleOnMap:b=no
+    detectTanksFromCamPos:b=no
+    distDetection:i=1
+    allowControlHelpers:i=0
+    forceInstructor:b=no
+    allowWebUi:b=yes
+    playerTurretDeviation:i=1
+    hudOutline:b=no
+    ctaCaptureMul:i=1
+    damageModel:i=1
+    hudSpawnShotMarkers:b=no
+    hudShowEnemyDamageLog:b=yes
+    bombAssaultFuseTimeOverride:b=no
+    noviceDM:b=no
+    crewHealingOnlyOnCaptureZone:b=yes
+    showBombSight:b=no
+    showRadarGunSight:b=no
+    visibleNotTraceableIndicators:b=yes
+    checkTreesForIndicators:b=no
+    drawShipBulletFallIndicator:b=no
+    showShipBulletTimer:b=yes
+    ignoreReplenishment:b=no
+    aircraftFriendlyFireForBanOnly:b=no
+    enableLeaveKills:b=yes
+    enableCrashKills:b=yes
+    airToAirMissileDetection:b=no
+    missileEvasionMessage:b=yes
+    rocketSpotting:b=yes
+    nightVisionInTPS:b=yes
+    hudDetectAlly:b=no
+    keepDeadTankOnMap:b=yes
+    keepDeadShipOnMap:b=yes
+    hudSendSquare:b=yes
+    shipSupportPlanes:b=no
+    lightDM:b=no
+    checkActivityByPlayerDamage:b=no
+    shipGunsRearm:b=no
+    opticalAgmArcadeControl:b=no
+    independentRestock:b=no
+    submarineNoise:b=yes
+    showCompartmentHpIndicator:b=no
+  }
+}

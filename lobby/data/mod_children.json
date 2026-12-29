@@ -1,0 +1,7155 @@
+{
+  "100mm_3BK17M_ammo_pack": [
+    {
+      "mod": "100mm_ussr_3BK17M",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_3BK25_ammo_pack": [
+    {
+      "mod": "100mm_ussr_3BK25",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_45_fr_navy_ap_ammo_pack": [
+    {
+      "mod": "100mm_45_fr_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_9m117m1_ammo_pack": [
+    {
+      "mod": "100mm_9m117m1",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_APCBC_ammo_pack": [
+    {
+      "mod": "100mm_ussr_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_APCR_ammo_pack": [
+    {
+      "mod": "100mm_ussr_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_APDS_ammo_pack": [
+    {
+      "mod": "100mm_ussr_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_APHE_ammo_pack": [
+    {
+      "mod": "100mm_ussr_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_BR412D_ammo_pack": [
+    {
+      "mod": "100mm_ussr_BR412D",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_HEAT_ammo_pack": [
+    {
+      "mod": "100mm_ussr_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_M1000_ammo_pack": [
+    {
+      "mod": "100mm_ussr_M1000",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_Perforante_APC_ammo_pack": [
+    {
+      "mod": "100mm_Perforante_APC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_china_APDS_ammo_pack": [
+    {
+      "mod": "100mm_china_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_cn_APFSDS_ammo_pack": [
+    {
+      "mod": "100mm_cn_APFSDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_cn_HEAT_ammo_pack": [
+    {
+      "mod": "100mm_cn_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_ep_HESH_ammo_pack": [
+    {
+      "mod": "100mm_ep_HESH",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_eps_HEAT_ammo_pack": [
+    {
+      "mod": "100mm_eps_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_fr_mle1928_navy_he_df_ammo_pack": [
+    {
+      "mod": "100mm_fr_mle1928_navy_he_df",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_ger_mle53_f4_navy_hevt_ammo_pack": [
+    {
+      "mod": "100mm_ger_mle53_f4_navy_hevt",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_it_dirompente_contro_aerea_navy_he_df_ammo_pack": [
+    {
+      "mod": "100mm_it_dirompente_contro_aerea_navy_he_df",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_it_perforante_navy_ap_ammo_pack": [
+    {
+      "mod": "100mm_it_perforante_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_japan_navy_he_dist_fuse_ammo_pack": [
+    {
+      "mod": "100mm_japan_navy_he_dist_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_ussr_ATGM_ammo_pack": [
+    {
+      "mod": "100mm_ussr_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_ussr_Smoke_ammo_pack": [
+    {
+      "mod": "100mm_ussr_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_ussr_b34_navy_dist_he_ammo_pack": [
+    {
+      "mod": "100mm_ussr_b34_navy_dist_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_ussr_b34_navy_radio_aa_ammo_pack": [
+    {
+      "mod": "100mm_ussr_b34_navy_radio_aa",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_ussr_navy_aa_ammo_pack": [
+    {
+      "mod": "100mm_ussr_navy_aa",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_ussr_sm5_1_navy_base_fuse_he_ammo_pack": [
+    {
+      "mod": "100mm_ussr_sm5_1_navy_base_fuse_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_ussr_sm5_1_navy_dist_he_ammo_pack": [
+    {
+      "mod": "100mm_ussr_sm5_1_navy_dist_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "100mm_ussr_sm5_1_navy_radio_aa_ammo_pack": [
+    {
+      "mod": "100mm_ussr_sm5_1_navy_radio_aa",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "102mm_uk_bl_mk7_navy_cpc_ammo_pack": [
+    {
+      "mod": "102mm_uk_bl_mk7_navy_cpc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "102mm_uk_mkxvi_navy_SAP_ammo_pack": [
+    {
+      "mod": "102mm_uk_mkxvi_navy_SAP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "102mm_uk_mkxvi_navy_he_dist_fuse_ammo_pack": [
+    {
+      "mod": "102mm_uk_mkxvi_navy_he_dist_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "102mm_uk_mkxvi_navy_he_radio_fuse_ammo_pack": [
+    {
+      "mod": "102mm_uk_mkxvi_navy_he_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "102mm_uk_mkxvi_navy_shrapnel_ammo_pack": [
+    {
+      "mod": "102mm_uk_mkxvi_navy_shrapnel",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "102mm_usa_navy_mk15_base_fuze_ammo_pack": [
+    {
+      "mod": "102mm_usa_navy_mk15_base_fuze",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "102mm_usa_navy_mk16_special_common_ammo_pack": [
+    {
+      "mod": "102mm_usa_navy_mk16_special_common",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "102mm_ussr_navy_shrapnel_ammo_pack": [
+    {
+      "mod": "102mm_ussr_navy_shrapnel",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_DM33_APDS_FS_ammo_pack": [
+    {
+      "mod": "105mm_DM33_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_DM63_APDS_FS_ammo_pack": [
+    {
+      "mod": "105mm_DM63_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_NATO_APDS_FS_ammo_pack": [
+    {
+      "mod": "105mm_NATO_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_SAP_ammo_pack": [
+    {
+      "mod": "105mm_SAP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_TYPE83_HEAT_ammo_pack": [
+    {
+      "mod": "105mm_TYPE83_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_TYPE83_HESH_ammo_pack": [
+    {
+      "mod": "105mm_TYPE83_HESH",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_bolide_aam_ammo_pack": [
+    {
+      "mod": "105mm_bolide_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_china_APDS_FS_ammo_pack": [
+    {
+      "mod": "105mm_china_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_china_ATGM_ammo_pack": [
+    {
+      "mod": "105mm_china_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_china_DTW_APDS_FS_ammo_pack": [
+    {
+      "mod": "105mm_china_DTW_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_china_HE_VT_ammo_pack": [
+    {
+      "mod": "105mm_china_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_ep_m43_HEAT_ammo_pack": [
+    {
+      "mod": "105mm_ep_m43_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_fr_CN105_APDSFS_ammo_pack": [
+    {
+      "mod": "105mm_fr_CN105_APDSFS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_fr_CN105_Smoke_ammo_pack": [
+    {
+      "mod": "105mm_fr_CN105_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_fr_F2_APDSFS_ammo_pack": [
+    {
+      "mod": "105mm_fr_F2_APDSFS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_fr_F2_Smoke_ammo_pack": [
+    {
+      "mod": "105mm_fr_F2_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_ger_Smoke_ammo_pack": [
+    {
+      "mod": "105mm_ger_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_germany_HEAT_B_ammo_pack": [
+    {
+      "mod": "105mm_germany_HEAT_B",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_germany_HEAT_C_ammo_pack": [
+    {
+      "mod": "105mm_germany_HEAT_C",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_germany_skc32_navy_AP_ammo_pack": [
+    {
+      "mod": "105mm_germany_skc32_navy_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_germany_skc32_navy_base_fuse_he_ammo_pack": [
+    {
+      "mod": "105mm_germany_skc32_navy_base_fuse_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_germany_skc32_navy_dist_fuse_he_ammo_pack": [
+    {
+      "mod": "105mm_germany_skc32_navy_dist_fuse_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_jp_HEAT_ammo_pack": [
+    {
+      "mod": "105mm_jp_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_jp_Type93_APDS_FS_ammo_pack": [
+    {
+      "mod": "105mm_jp_Type93_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_kwk_46_APCBC_ammo_pack": [
+    {
+      "mod": "105mm_germany_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_kwk_46_APCR_ammo_pack": [
+    {
+      "mod": "105mm_germany_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_nato_ATGM_ammo_pack": [
+    {
+      "mod": "105mm_nato_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_rb_70_2_aam_ammo_pack": [
+    {
+      "mod": "105mm_rb_70_2_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_sw_kan_HEAT_ammo_pack": [
+    {
+      "mod": "105mm_sw_kan_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_sw_kan_Smoke_ammo_pack": [
+    {
+      "mod": "105mm_sw_kan_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_sweden_APDS_ammo_pack": [
+    {
+      "mod": "105mm_sweden_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_us_M416_Smoke_ammo_pack": [
+    {
+      "mod": "105mm_us_M416_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_us_M84_Smoke_ammo_pack": [
+    {
+      "mod": "105mm_us_M84_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_us_T13_APCBC_ammo_pack": [
+    {
+      "mod": "105mm_us_T13_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_us_T279_APDS_ammo_pack": [
+    {
+      "mod": "105mm_us_T279_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_us_T298E1_HEAT_ammo_pack": [
+    {
+      "mod": "105mm_us_T298E1_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_us_T29E3_APCR_ammo_pack": [
+    {
+      "mod": "105mm_us_T29E3_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_usa_HEAT_FS_ammo_pack": [
+    {
+      "mod": "105mm_usa_HEAT_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_usa_HEAT_ammo_pack": [
+    {
+      "mod": "105mm_usa_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_usa_HESH_ammo_pack": [
+    {
+      "mod": "105mm_usa_HESH",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_usa_M735_APDS_FS_ammo_pack": [
+    {
+      "mod": "105mm_usa_M735_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_usa_M774_APDS_FS_ammo_pack": [
+    {
+      "mod": "105mm_usa_M774_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_usa_M833_APDS_FS_ammo_pack": [
+    {
+      "mod": "105mm_usa_M833_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "105mm_usa_M900_APDS_FS_ammo_pack": [
+    {
+      "mod": "105mm_usa_M900_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "114mm_fin_HEAT_ammo_pack": [
+    {
+      "mod": "114mm_fin_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "114mm_uk_aa_distant_fuse_ammo_pack": [
+    {
+      "mod": "114mm_uk_aa_distant_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "114mm_uk_aa_radio_fuse_ammo_pack": [
+    {
+      "mod": "114mm_uk_aa_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "114mm_uk_sap_ammo_pack": [
+    {
+      "mod": "114mm_uk_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "115mm_APDS_FS_ammo_pack": [
+    {
+      "mod": "115mm_ussr_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "115mm_HEAT_FS_ammo_pack": [
+    {
+      "mod": "115mm_ussr_HEAT_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "115mm_ussr_3BM_21_APDS_FS_ammo_pack": [
+    {
+      "mod": "115mm_ussr_3BM_21_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "115mm_ussr_ATGM_ammo_pack": [
+    {
+      "mod": "115mm_ussr_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_DM53_APDS_FS_ammo_pack": [
+    {
+      "mod": "120mm_DM53_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_DM_APDS_FS_ammo_pack": [
+    {
+      "mod": "120mm_DM_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_DM_HEAT_FS_ammo_pack": [
+    {
+      "mod": "120mm_DM_HEAT_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_DM_HE_FS_ammo_pack": [
+    {
+      "mod": "120mm_DM_HE_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_M829A_APDS_FS_ammo_pack": [
+    {
+      "mod": "120mm_M829A_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_M908_HE_OR_ammo_pack": [
+    {
+      "mod": "120mm_M908_HE_OR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_NATO_APDS_FS_ammo_pack": [
+    {
+      "mod": "120mm_NATO_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_arjun_mk2_APDSFS_ammo_pack": [
+    {
+      "mod": "120mm_arjun_mk2_APDSFS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_arjun_pcb_HE_ammo_pack": [
+    {
+      "mod": "120mm_arjun_pcb_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_britain_L23A1_APDSFS_ammo_pack": [
+    {
+      "mod": "120mm_britain_L23A1_APDSFS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_britain_L23_APDSFS_ammo_pack": [
+    {
+      "mod": "120mm_britain_L23_APDSFS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_britain_L26_APDSFS_ammo_pack": [
+    {
+      "mod": "120mm_britain_L26_APDSFS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_britain_L27_APDSFS_ammo_pack": [
+    {
+      "mod": "120mm_britain_L27_APDSFS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_britain_Smoke_ammo_pack": [
+    {
+      "mod": "120mm_britain_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_china_APDS_FS_ammo_pack": [
+    {
+      "mod": "120mm_china_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_china_HEAT_FS_ammo_pack": [
+    {
+      "mod": "120mm_china_HEAT_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_it_45cal_ansaldo_ap_ammo_pack": [
+    {
+      "mod": "120mm_it_45cal_ansaldo_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_it_45cal_ansaldo_he_df_ammo_pack": [
+    {
+      "mod": "120mm_it_45cal_ansaldo_he_df",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_it_50cal_ansaldo_ap_ammo_pack": [
+    {
+      "mod": "120mm_it_50cal_ansaldo_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_it_50cal_ansaldo_he_df_ammo_pack": [
+    {
+      "mod": "120mm_it_50cal_ansaldo_he_df",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_it_AP_ammo_pack": [
+    {
+      "mod": "120mm_it_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_jp_type0_distant_fuse_naval_he_ammo_pack": [
+    {
+      "mod": "120mm_jp_type0_distant_fuse_naval_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_jp_type1_base_fuse_naval_he_ammo_pack": [
+    {
+      "mod": "120mm_jp_type1_base_fuse_naval_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_uk_navy_AP_ammo_pack": [
+    {
+      "mod": "120mm_uk_navy_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_uk_navy_dist_fuse_he_ammo_pack": [
+    {
+      "mod": "120mm_uk_navy_dist_fuse_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_uk_navy_radio_fuse_he_ammo_pack": [
+    {
+      "mod": "120mm_uk_navy_radio_fuse_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_us_M357_Smoke_ammo_pack": [
+    {
+      "mod": "120mm_us_M357_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_usa_HVAP_ammo_pack": [
+    {
+      "mod": "120mm_usa_HVAP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_usa_M469_HEAT_ammo_pack": [
+    {
+      "mod": "120mm_usa_M469_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_usa_T17E1_HVAP_ammo_pack": [
+    {
+      "mod": "120mm_usa_T17E1_HVAP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_ussr_50_bofors_sap_ammo_pack": [
+    {
+      "mod": "120mm_ussr_50_bofors_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_ussr_obr1911_sap_ammo_pack": [
+    {
+      "mod": "120mm_ussr_obr1911_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "120mm_xm1147_HE_ammo_pack": [
+    {
+      "mod": "120mm_xm1147_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "122mm_APCBC_ammo_pack": [
+    {
+      "mod": "122mm_ussr_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "122mm_APDS_ammo_pack": [
+    {
+      "mod": "122mm_ussr_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "122mm_APHE_ammo_pack": [
+    {
+      "mod": "122mm_ussr_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "122mm_HEAT_ZBK_ammo_pack": [
+    {
+      "mod": "122mm_ussr_HEAT_ZBK",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "122mm_HEAT_ammo_pack": [
+    {
+      "mod": "122mm_ussr_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "122mm_ussr_3OF_56_HE_ammo_pack": [
+    {
+      "mod": "122mm_ussr_3OF_56_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "122mm_ussr_HE_VT_ammo_pack": [
+    {
+      "mod": "122mm_ussr_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "122mm_ussr_Smoke_ammo_pack": [
+    {
+      "mod": "122mm_ussr_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_china_APDS_FS_ammo_pack": [
+    {
+      "mod": "125mm_china_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_china_ATGM_ammo_pack": [
+    {
+      "mod": "125mm_china_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_china_DTC10_APDS_FS_ammo_pack": [
+    {
+      "mod": "125mm_china_DTC10_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_china_DTW_APDS_FS_ammo_pack": [
+    {
+      "mod": "125mm_china_DTW_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_china_HEAT_FS_ammo_pack": [
+    {
+      "mod": "125mm_china_HEAT_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_china_HE_VT_ammo_pack": [
+    {
+      "mod": "125mm_china_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_cn_HJ73E_ATGM_ammo_pack": [
+    {
+      "mod": "125mm_cn_HJ73E_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_ussr_3BK12_HEAT_FS_ammo_pack": [
+    {
+      "mod": "125mm_ussr_3BK12_HEAT_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_ussr_3BK18M_HEAT_FS_ammo_pack": [
+    {
+      "mod": "125mm_ussr_3BK18M_HEAT_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_ussr_3BM12_APDS_FS_ammo_pack": [
+    {
+      "mod": "125mm_ussr_3BM12_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_ussr_3BM15_APDS_FS_ammo_pack": [
+    {
+      "mod": "125mm_ussr_3BM15_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_ussr_3BM22_APDS_FS_ammo_pack": [
+    {
+      "mod": "125mm_ussr_3BM22_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_ussr_3BM42_APDS_FS_ammo_pack": [
+    {
+      "mod": "125mm_ussr_3BM42_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_ussr_3OF26_HE_ammo_pack": [
+    {
+      "mod": "125mm_ussr_3OF26_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_ussr_3OF82_HE_VT_ammo_pack": [
+    {
+      "mod": "125mm_ussr_3OF82_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_ussr_APDS_FS_ammo_pack": [
+    {
+      "mod": "125mm_ussr_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "125mm_ussr_ATGM_ammo_pack": [
+    {
+      "mod": "125mm_ussr_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_MIM72C_aam_ammo_pack": [
+    {
+      "mod": "127mm_MIM72C_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_MIM72G_aam_ammo_pack": [
+    {
+      "mod": "127mm_MIM72G_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_it_mk31_aavt_radio_fuse_ammo_pack": [
+    {
+      "mod": "127mm_it_mk31_aavt_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_it_mk32_common_sap_ammo_pack": [
+    {
+      "mod": "127mm_it_mk32_common_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_it_mk41_mod0_he_vt_ammo_pack": [
+    {
+      "mod": "127mm_it_mk41_mod0_he_vt",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_it_mk42_mod0_common_sap_ammo_pack": [
+    {
+      "mod": "127mm_it_mk42_mod0_common_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_it_mk46_special_common_sap_ammo_pack": [
+    {
+      "mod": "127mm_it_mk46_special_common_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_jp_type1_naval_aa_distant_fuse_he_ammo_pack": [
+    {
+      "mod": "127mm_jp_type1_naval_aa_distant_fuse_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_uk_zt3_ingwe_ammo_pack": [
+    {
+      "mod": "127mm_uk_zt3_ingwe",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_us_itow_ammo_pack": [
+    {
+      "mod": "127mm_us_itow",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_usa_50_apc_ammo_pack": [
+    {
+      "mod": "127mm_usa_50_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_usa_51_ap_ammo_pack": [
+    {
+      "mod": "127mm_usa_51_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_usa_mk31_aavt_radio_fuse_ammo_pack": [
+    {
+      "mod": "127mm_usa_mk31_aavt_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_usa_mk32_common_sap_ammo_pack": [
+    {
+      "mod": "127mm_usa_mk32_common_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_usa_mk36_navy_radio_fuse_ammo_pack": [
+    {
+      "mod": "127mm_usa_mk36_navy_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_usa_mk41_mod0_he_vt_ammo_pack": [
+    {
+      "mod": "127mm_usa_mk41_mod0_he_vt",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_usa_mk42_mod0_common_sap_ammo_pack": [
+    {
+      "mod": "127mm_usa_mk42_mod0_common_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "127mm_usa_mk46_special_common_sap_ammo_pack": [
+    {
+      "mod": "127mm_usa_mk46_special_common_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "128mm_ger_APCBC_ammo_pack": [
+    {
+      "mod": "128mm_ger_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "128mm_ger_HE_naval_base_fuze_ammo_pack": [
+    {
+      "mod": "128mm_ger_HE_naval_base_fuze",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "128mm_ger_TS_ammo_pack": [
+    {
+      "mod": "128mm_ger_TS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "128mm_ger_c41_naval_HE_base_fuze_ammo_pack": [
+    {
+      "mod": "128mm_ger_c41_naval_HE_base_fuze",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "128mm_ger_c41_naval_HE_dist_fuze_ammo_pack": [
+    {
+      "mod": "128mm_ger_c41_naval_HE_dist_fuze",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "128mm_ger_he_naval_dist_fuze_ammo_pack": [
+    {
+      "mod": "128mm_ger_he_naval_dist_fuze",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "128mm_ger_naval_APCBC_ammo_pack": [
+    {
+      "mod": "128mm_ger_naval_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_breda_safat_ap_ammo_pack": [
+    {
+      "mod": "12mm_breda_safat_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_breda_safat_incendiary_ammo_pack": [
+    {
+      "mod": "12mm_breda_safat_incendiary",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_dshk_navy_ap_ammo_pack": [
+    {
+      "mod": "12mm_dshk_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_dshk_navy_he_ammo_pack": [
+    {
+      "mod": "12mm_dshk_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_usa_M2HB_APIT_ammo_pack": [
+    {
+      "mod": "12mm_usa_M2HB_APIT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_usa_M2HB_APIT_navy_ammo_pack": [
+    {
+      "mod": "12mm_usa_M2HB_APIT_navy",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_usa_M2HB_API_ammo_pack": [
+    {
+      "mod": "12mm_usa_M2HB_API",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_usa_M2HB_API_navy_ammo_pack": [
+    {
+      "mod": "12mm_usa_M2HB_API_navy",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_usa_M2HB_AP_ammo_pack": [
+    {
+      "mod": "12mm_usa_M2HB_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_usa_M2HB_AP_navy_ammo_pack": [
+    {
+      "mod": "12mm_usa_M2HB_AP_navy",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_ussr_dshk_APIT_ammo_pack": [
+    {
+      "mod": "12mm_ussr_dshk_APIT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_ussr_dshk_API_ammo_pack": [
+    {
+      "mod": "12mm_ussr_dshk_API",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_ussr_dshk_AP_ammo_pack": [
+    {
+      "mod": "12mm_ussr_dshk_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_vickers_mk5_navy_API_ammo_pack": [
+    {
+      "mod": "12mm_vickers_mk5_navy_API",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "12mm_vickers_mk5_navy_HEI_ammo_pack": [
+    {
+      "mod": "12mm_vickers_mk5_navy_HEI",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_9m120_ATGM_ammo_pack": [
+    {
+      "mod": "130mm_9m120_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_9m120f_1_ATGM_ammo_pack": [
+    {
+      "mod": "130mm_9m120f_1_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_9m220o_ATGM_ammo_pack": [
+    {
+      "mod": "130mm_9m220o_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_fb_10a_aam_ammo_pack": [
+    {
+      "mod": "130mm_fb_10a_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_fr_40_1923_navy_sap_ammo_pack": [
+    {
+      "mod": "130mm_fr_40_1923_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_fr_45_1933_navy_sap_ammo_pack": [
+    {
+      "mod": "130mm_fr_45_1933_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_fr_45_1934_navy_he_df_ammo_pack": [
+    {
+      "mod": "130mm_fr_45_1934_navy_he_df",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_rapier_mk_2_aam_ammo_pack": [
+    {
+      "mod": "130mm_rapier_mk_2_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_ussr_HE_VT_ammo_pack": [
+    {
+      "mod": "130mm_ussr_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_ussr_SAP_ammo_pack": [
+    {
+      "mod": "130mm_ussr_SAP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_ussr_Smoke_ammo_pack": [
+    {
+      "mod": "130mm_ussr_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_ussr_aa_radiofuse_ammo_pack": [
+    {
+      "mod": "130mm_ussr_aa_radiofuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_ussr_obr1911_sap_ammo_pack": [
+    {
+      "mod": "130mm_ussr_obr1911_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_ussr_sm2_1_pb42_navy_sap_ammo_pack": [
+    {
+      "mod": "130mm_ussr_sm2_1_pb42_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "130mm_ussr_sm2_1_zs42r_navy_radio_aa_ammo_pack": [
+    {
+      "mod": "130mm_ussr_sm2_1_zs42r_navy_radio_aa",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "133mm_uk_qf_mk1_SAP_ammo_pack": [
+    {
+      "mod": "133mm_uk_qf_mk1_SAP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "133mm_uk_qf_mk1_aa_radiofuse_ammo_pack": [
+    {
+      "mod": "133mm_uk_qf_mk1_aa_radiofuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "135mm_it_45cal_oto_ap_ammo_pack": [
+    {
+      "mod": "135mm_it_45cal_oto_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "135mm_it_45cal_oto_he_df_ammo_pack": [
+    {
+      "mod": "135mm_it_45cal_oto_he_df",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "138mm_fr_40_1927_sap_ammo_pack": [
+    {
+      "mod": "138mm_fr_40_1927_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "138mm_fr_55_1910_sap_ammo_pack": [
+    {
+      "mod": "138mm_fr_55_1910_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "138mm_fr_55_1921_sap_ammo_pack": [
+    {
+      "mod": "138mm_fr_55_1921_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "13_2_akan_m39_belt_pack": [
+    {
+      "mod": "13_2_akan_m39_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "13_2_akan_m39_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "13_2_akan_m39_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "13_2_akan_m39_turret_belt_pack": [
+    {
+      "mod": "13_2_akan_m39_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "13_2_akan_m39_turret_apit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "13mm_type93_naval_apt_ammo_pack": [
+    {
+      "mod": "13mm_type93_naval_apt",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "13mm_type93_naval_heit_ammo_pack": [
+    {
+      "mod": "13mm_type93_naval_heit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "140mm_GM_ammo_pack": [
+    {
+      "mod": "140mm_GM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "140mm_MPHE_ammo_pack": [
+    {
+      "mod": "140mm_MPHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "140mm_jp_1940_mod1_naval_sap_ammo_pack": [
+    {
+      "mod": "140mm_jp_1940_mod1_naval_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "140mm_jp_1940_type0_aa_distant_fuse_naval_he_ammo_pack": [
+    {
+      "mod": "140mm_jp_1940_type0_aa_distant_fuse_naval_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "140mm_jp_1940_type1_naval_sap_ammo_pack": [
+    {
+      "mod": "140mm_jp_1940_type1_naval_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "14mm_ussr_KPVT_API_ammo_pack": [
+    {
+      "mod": "14mm_ussr_KPVT_API",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "14mm_ussr_KPVT_HEI_ammo_pack": [
+    {
+      "mod": "14mm_ussr_KPVT_HEI",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_Gr_36_HE_ammo_pack": [
+    {
+      "mod": "150mm_Gr_36_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_HOT_2_ATGM_ammo_pack": [
+    {
+      "mod": "150mm_HOT_2_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_ger_SAP_ammo_pack": [
+    {
+      "mod": "150mm_ger_SAP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_ger_Smoke_ammo_pack": [
+    {
+      "mod": "150mm_ger_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_ger_TS_ammo_pack": [
+    {
+      "mod": "150mm_ger_TS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_ger_c36_naval_apc_ammo_pack": [
+    {
+      "mod": "150mm_ger_c36_naval_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_ger_c36_naval_he_base_fuse_ammo_pack": [
+    {
+      "mod": "150mm_ger_c36_naval_he_base_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_ger_c36_naval_he_dist_fuse_ammo_pack": [
+    {
+      "mod": "150mm_ger_c36_naval_he_dist_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_ger_skl45_l_3_7_naval_ap_ammo_pack": [
+    {
+      "mod": "150mm_ger_skl45_l_3_7_naval_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_ger_skl45_naval_sap_ammo_pack": [
+    {
+      "mod": "150mm_ger_skl45_naval_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "150mm_sw_bill_2_ammo_pack": [
+    {
+      "mod": "150mm_sw_bill_2",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_9M123F_ATGM_ammo_pack": [
+    {
+      "mod": "152mm_9M123F_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_9M133FM_3_ATGM_ammo_pack": [
+    {
+      "mod": "152mm_9M133FM_3_ATGM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_M69_APDS_FS_ammo_pack": [
+    {
+      "mod": "152mm_M69_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_XM410E1_Smoke_ammo_pack": [
+    {
+      "mod": "152mm_XM410E1_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_china_HE_VT_ammo_pack": [
+    {
+      "mod": "152mm_china_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_china_HE_ammo_pack": [
+    {
+      "mod": "152mm_china_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_fr_m1936_navy_he_tf_ammo_pack": [
+    {
+      "mod": "152mm_fr_m1936_navy_he_tf",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_fr_m1937_naval_sap_ammo_pack": [
+    {
+      "mod": "152mm_fr_m1937_naval_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_fr_us_navy_apcbc_ammo_pack": [
+    {
+      "mod": "152mm_fr_us_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_it_45cal_schneider_mod1916_naval_ap_ammo_pack": [
+    {
+      "mod": "152mm_it_45cal_schneider_mod1916_naval_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_it_45cal_schneider_naval_ap_ammo_pack": [
+    {
+      "mod": "152mm_it_45cal_schneider_naval_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_it_contro_aerea_naval_he_ammo_pack": [
+    {
+      "mod": "152mm_it_contro_aerea_naval_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_it_palla_naval_ap_ammo_pack": [
+    {
+      "mod": "152mm_it_palla_naval_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_it_saphe_perforante_naval_sap_ammo_pack": [
+    {
+      "mod": "152mm_it_saphe_perforante_naval_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_jp_45_41st_yt_navy_apc_ammo_pack": [
+    {
+      "mod": "152mm_jp_45_41st_yt_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_jp_common_type0_aa_navy_he_ammo_pack": [
+    {
+      "mod": "152mm_jp_common_type0_aa_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_jp_common_type4_navy_sap_ammo_pack": [
+    {
+      "mod": "152mm_jp_common_type4_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_jp_type_79_ASM_ammo_pack": [
+    {
+      "mod": "152mm_jp_type_79_ASM",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_uk_mk5_navy_ap_ammo_pack": [
+    {
+      "mod": "152mm_uk_mk5_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_uk_mk5_navy_he_vt_ammo_pack": [
+    {
+      "mod": "152mm_uk_mk5_navy_he_vt",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_uk_navy_5_10crh_cpbc_ammo_pack": [
+    {
+      "mod": "152mm_uk_navy_5_10crh_cpbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_uk_navy_5_10crh_dist_fuse_ammo_pack": [
+    {
+      "mod": "152mm_uk_navy_5_10crh_dist_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_uk_navy_5_10crh_radio_fuse_ammo_pack": [
+    {
+      "mod": "152mm_uk_navy_5_10crh_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_uk_navy_cpbc_ammo_pack": [
+    {
+      "mod": "152mm_uk_navy_cpbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_uk_navy_cpc_ammo_pack": [
+    {
+      "mod": "152mm_uk_navy_cpc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_uk_navy_dist_fuse_ammo_pack": [
+    {
+      "mod": "152mm_uk_navy_dist_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_us_mk27_navy_special_common_ammo_pack": [
+    {
+      "mod": "152mm_us_mk27_navy_special_common",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_us_mk34_base_fuse_navy_he_ammo_pack": [
+    {
+      "mod": "152mm_us_mk34_base_fuse_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_us_mk34_radio_fuse_navy_he_ammo_pack": [
+    {
+      "mod": "152mm_us_mk34_radio_fuse_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_us_mk35_navy_ap_ammo_pack": [
+    {
+      "mod": "152mm_us_mk35_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_us_tow_2_ammo_pack": [
+    {
+      "mod": "152mm_us_tow_2",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_us_tow_2a_ammo_pack": [
+    {
+      "mod": "152mm_us_tow_2a",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_usa_MGM61B_HEAT_ammo_pack": [
+    {
+      "mod": "152mm_usa_MGM61B_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_usa_XM578E1_APDS_FS_ammo_pack": [
+    {
+      "mod": "152mm_usa_XM578E1_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_APCBC_ammo_pack": [
+    {
+      "mod": "152mm_ussr_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_APHEBC_ammo_pack": [
+    {
+      "mod": "152mm_ussr_APHEBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_HEAT_ammo_pack": [
+    {
+      "mod": "152mm_ussr_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_HE_3OF25_ammo_pack": [
+    {
+      "mod": "152mm_ussr_HE_3OF25",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_HE_3OF45_ammo_pack": [
+    {
+      "mod": "152mm_ussr_HE_3OF45",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_HE_VT_3OF25_ammo_pack": [
+    {
+      "mod": "152mm_ussr_HE_VT_3OF25",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_HE_VT_3OF45_ammo_pack": [
+    {
+      "mod": "152mm_ussr_HE_VT_3OF45",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_M64_HEAT_ammo_pack": [
+    {
+      "mod": "152mm_ussr_M64_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_b38_navy_ap_ammo_pack": [
+    {
+      "mod": "152mm_ussr_b38_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_b38_navy_sap_ammo_pack": [
+    {
+      "mod": "152mm_ussr_b38_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "152mm_ussr_b38_navy_zs_ammo_pack": [
+    {
+      "mod": "152mm_ussr_b38_navy_zs",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_G6_Smoke_ammo_pack": [
+    {
+      "mod": "155mm_G6_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_M107_HE_PF_ammo_pack": [
+    {
+      "mod": "155mm_M107_HE_PF",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_M110_Smoke_ammo_pack": [
+    {
+      "mod": "155mm_M110_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_M1_HE_PF_ammo_pack": [
+    {
+      "mod": "155mm_M1_HE_PF",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_NATO_HE_ammo_pack": [
+    {
+      "mod": "155mm_NATO_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_P3_HE_ammo_pack": [
+    {
+      "mod": "155mm_P3_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_P5_Smoke_ammo_pack": [
+    {
+      "mod": "155mm_P5_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_T7_APCBC_ammo_pack": [
+    {
+      "mod": "155mm_T7_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_T7_Smoke_ammo_pack": [
+    {
+      "mod": "155mm_T7_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_Type_75_HE_ammo_pack": [
+    {
+      "mod": "155mm_Type_75_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_fr_m1924_naval_he_base_fuse_ammo_pack": [
+    {
+      "mod": "155mm_fr_m1924_naval_he_base_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_fr_m1924_navy_sap_ammo_pack": [
+    {
+      "mod": "155mm_fr_m1924_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_jp_type91_navy_ap_ammo_pack": [
+    {
+      "mod": "155mm_jp_type91_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_jp_type91_navy_he_tf_ammo_pack": [
+    {
+      "mod": "155mm_jp_type91_navy_he_tf",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "155mm_us_hesh_ammo_pack": [
+    {
+      "mod": "155mm_us_hesh",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "15mm_ger_ap_ammo_pack": [
+    {
+      "mod": "15mm_ger_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "15mm_ger_ap_navy_ammo_pack": [
+    {
+      "mod": "15mm_ger_ap_navy",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "15mm_ger_apcr_ammo_pack": [
+    {
+      "mod": "15mm_ger_apcr",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "15mm_ger_he_ammo_pack": [
+    {
+      "mod": "15mm_ger_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "15mm_ger_he_navy_ammo_pack": [
+    {
+      "mod": "15mm_ger_he_navy",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "160mm_derby_er_aam_ammo_pack": [
+    {
+      "mod": "160mm_derby_er_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "163mm_roland_3_aam_ammo_pack": [
+    {
+      "mod": "163mm_roland_3_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "163mm_vt_1_aam_ammo_pack": [
+    {
+      "mod": "163mm_vt_1_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "164mm_ss11_b1_atgm_ammo_pack": [
+    {
+      "mod": "164mm_ss11_b1_atgm",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "166mm_camm_er_aam_ammo_pack": [
+    {
+      "mod": "166mm_camm_er_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "170mm_57e6m_aam_ammo_pack": [
+    {
+      "mod": "170mm_57e6m_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "170mm_tkb_1055_aam_ammo_pack": [
+    {
+      "mod": "170mm_tkb_1055_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "170mm_uk_swingfire_mk_2_ammo_pack": [
+    {
+      "mod": "170mm_uk_swingfire_mk_2",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "180mm_ussr_b1k_navy_ap_ammo_pack": [
+    {
+      "mod": "180mm_ussr_b1k_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "180mm_ussr_b1k_navy_sap_ammo_pack": [
+    {
+      "mod": "180mm_ussr_b1k_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "180mm_ussr_b1k_navy_zs_ammo_pack": [
+    {
+      "mod": "180mm_ussr_b1k_navy_zs",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "190mm_uk_bl_mk6_navy_sapc_ammo_pack": [
+    {
+      "mod": "190mm_uk_bl_mk6_navy_sapc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "200mm_jp_type0_aa_distant_fuse_navy_he_ammo_pack": [
+    {
+      "mod": "200mm_jp_type0_aa_distant_fuse_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "200mm_jp_type3_navy_apc_ammo_pack": [
+    {
+      "mod": "200mm_jp_type3_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "200mm_jp_type88_navy_apc_ammo_pack": [
+    {
+      "mod": "200mm_jp_type88_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_ansaldo_50_53_navy_aphebc_ammo_pack": [
+    {
+      "mod": "203mm_ansaldo_50_53_navy_aphebc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_ansaldo_50_53_navy_he_df_ammo_pack": [
+    {
+      "mod": "203mm_ansaldo_50_53_navy_he_df",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_ger_skc34_pzgr_navy_apc_ammo_pack": [
+    {
+      "mod": "203mm_ger_skc34_pzgr_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_ger_skc34_sprgr_bdz_navy_he_base_fuze_ammo_pack": [
+    {
+      "mod": "203mm_ger_skc34_sprgr_bdz_navy_he_base_fuze",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_opf_mle1927_navy_sapc_ammo_pack": [
+    {
+      "mod": "203mm_opf_mle1927_navy_sapc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_opf_mle1936_navy_apcbc_ammo_pack": [
+    {
+      "mod": "203mm_opf_mle1936_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_uk_mk8_mark_ib_sapc_ammo_pack": [
+    {
+      "mod": "203mm_uk_mk8_mark_ib_sapc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_us_mk17_navy_special_common_ammo_pack": [
+    {
+      "mod": "203mm_us_mk17_navy_special_common",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_us_mk19_navy_ap_ammo_pack": [
+    {
+      "mod": "203mm_us_mk19_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_us_mk21_navy_ap_ammo_pack": [
+    {
+      "mod": "203mm_us_mk21_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "203mm_us_mk25_navy_hc_ammo_pack": [
+    {
+      "mod": "203mm_us_mk25_navy_hc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_Breda_APHE_ammo_pack": [
+    {
+      "mod": "20mm_Breda_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_Breda_HE_ammo_pack": [
+    {
+      "mod": "20mm_Breda_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_Oerlikon_AP_ammo_pack": [
+    {
+      "mod": "20mm_Oerlikon_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_Oerlikon_HE_ammo_pack": [
+    {
+      "mod": "20mm_Oerlikon_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_Vulcan_API_ammo_pack": [
+    {
+      "mod": "20mm_Vulcan_API",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_Vulcan_HEI_ammo_pack": [
+    {
+      "mod": "20mm_Vulcan_HEI",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_ger_c38_navy_ap_ammo_pack": [
+    {
+      "mod": "20mm_ger_c38_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_ger_c38_navy_he_ammo_pack": [
+    {
+      "mod": "20mm_ger_c38_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_ger_flak38_AP_ammo_pack": [
+    {
+      "mod": "20mm_ger_flak38_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_ger_flak38_HE_ammo_pack": [
+    {
+      "mod": "20mm_ger_flak38_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_ger_mg151_20_navy_ap_ammo_pack": [
+    {
+      "mod": "20mm_ger_mg151_20_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_ger_mg151_20_navy_he_ammo_pack": [
+    {
+      "mod": "20mm_ger_mg151_20_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_it_breda_ap_ammo_pack": [
+    {
+      "mod": "20mm_it_breda_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_it_breda_he_ammo_pack": [
+    {
+      "mod": "20mm_it_breda_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_jm61_rfs_naval_apds_ammo_pack": [
+    {
+      "mod": "20mm_jm61_rfs_naval_apds",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_jm61_rfs_naval_apit_ammo_pack": [
+    {
+      "mod": "20mm_jm61_rfs_naval_apit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_jp_type100_AP_ammo_pack": [
+    {
+      "mod": "20mm_jp_type100_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_jp_type100_HE_ammo_pack": [
+    {
+      "mod": "20mm_jp_type100_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_jp_type98_naval_ap_ammo_pack": [
+    {
+      "mod": "20mm_jp_type98_naval_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_jp_type98_naval_he_ammo_pack": [
+    {
+      "mod": "20mm_jp_type98_naval_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_kwk_30_APCR_ammo_pack": [
+    {
+      "mod": "20mm_ger_kwk30_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_kwk_30_AP_ammo_pack": [
+    {
+      "mod": "20mm_ger_kwk30_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_kwk_30_HE_ammo_pack": [
+    {
+      "mod": "20mm_ger_kwk30_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_oerlikon_navy_ap_ammo_pack": [
+    {
+      "mod": "20mm_oerlikon_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_oerlikon_navy_he_ammo_pack": [
+    {
+      "mod": "20mm_oerlikon_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_rh202_APDS_ammo_pack": [
+    {
+      "mod": "20mm_rh202_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_rh202_AP_ammo_pack": [
+    {
+      "mod": "20mm_rh202_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_rh202_naval_apds_ammo_pack": [
+    {
+      "mod": "20mm_rh202_naval_apds",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_rh202_naval_apit_ammo_pack": [
+    {
+      "mod": "20mm_rh202_naval_apit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_rh202_naval_heit_ammo_pack": [
+    {
+      "mod": "20mm_rh202_naval_heit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_shvak_navy_ap_ammo_pack": [
+    {
+      "mod": "20mm_shvak_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_shvak_navy_he_ammo_pack": [
+    {
+      "mod": "20mm_shvak_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_sw_kan_AP_ammo_pack": [
+    {
+      "mod": "20mm_sw_kan_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_sw_kan_HE_ammo_pack": [
+    {
+      "mod": "20mm_sw_kan_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_ussr_TNSh_APCR_ammo_pack": [
+    {
+      "mod": "20mm_ussr_TNSh_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_ussr_TNSh_AP_ammo_pack": [
+    {
+      "mod": "20mm_ussr_TNSh_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "20mm_ussr_TNSh_HE_ammo_pack": [
+    {
+      "mod": "20mm_ussr_TNSh_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "23mm_2a14_naval_apit_ammo_pack": [
+    {
+      "mod": "23mm_2a14_naval_apit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "23mm_2a14_naval_hei_ammo_pack": [
+    {
+      "mod": "23mm_2a14_naval_hei",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "23mm_ussr_APIT_ammo_pack": [
+    {
+      "mod": "23mm_ussr_APIT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "23mm_ussr_HEIT_ammo_pack": [
+    {
+      "mod": "23mm_ussr_HEIT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "254mm_amraam_er_aam_ammo_pack": [
+    {
+      "mod": "254mm_amraam_er_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_2m3_ap_navy_ammo_pack": [
+    {
+      "mod": "25mm_2m3_ap_navy",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_2m3_he_navy_ammo_pack": [
+    {
+      "mod": "25mm_2m3_he_navy",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_M242_APDS_FS_ammo_pack": [
+    {
+      "mod": "25mm_M242_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_M242_APDS_ammo_pack": [
+    {
+      "mod": "25mm_M242_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_M242_HE_ammo_pack": [
+    {
+      "mod": "25mm_M242_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_PGU_AP_ammo_pack": [
+    {
+      "mod": "25mm_PGU_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_PGU_HE_ammo_pack": [
+    {
+      "mod": "25mm_PGU_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_cn_AP_ammo_pack": [
+    {
+      "mod": "25mm_cn_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_cn_HE_ammo_pack": [
+    {
+      "mod": "25mm_cn_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_kba_APDS_ammo_pack": [
+    {
+      "mod": "25mm_kba_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_mk38_naval_apds_ammo_pack": [
+    {
+      "mod": "25mm_mk38_naval_apds",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_type96_naval_ap_ammo_pack": [
+    {
+      "mod": "25mm_type96_naval_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_type96_naval_incendiary_ammo_pack": [
+    {
+      "mod": "25mm_type96_naval_incendiary",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_ussr_72K_AP_ammo_pack": [
+    {
+      "mod": "25mm_ussr_72K_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "25mm_ussr_72K_HE_ammo_pack": [
+    {
+      "mod": "25mm_ussr_72K_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "280mm_ger_skc28_pzgr_navy_apc_ammo_pack": [
+    {
+      "mod": "280mm_ger_skc28_pzgr_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "280mm_ger_skc28_spgr_bdz_navy_sap_ammo_pack": [
+    {
+      "mod": "280mm_ger_skc28_spgr_bdz_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "280mm_ger_skc34_aa_distant_fuse_navy_he_ammo_pack": [
+    {
+      "mod": "280mm_ger_skc34_aa_distant_fuse_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "280mm_ger_skc34_pzgr_navy_apc_ammo_pack": [
+    {
+      "mod": "280mm_ger_skc34_pzgr_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "280mm_ger_skc34_spgr_bdz_navy_sap_ammo_pack": [
+    {
+      "mod": "280mm_ger_skc34_spgr_bdz_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "283mm_ger_skl45_pzgr_navy_apc_ammo_pack": [
+    {
+      "mod": "283mm_ger_skl45_pzgr_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "2A42_belt_pack": [
+    {
+      "mod": "2A42_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "2A42_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "2A42_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "303cal_turret_belt_pack": [
+    {
+      "mod": "303cal_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "303cal_turret_api",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_fr_45_opf_mle1910_navy_apc_ammo_pack": [
+    {
+      "mod": "305mm_fr_45_opf_mle1910_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_ger_l_3_3_navy_sap_ammo_pack": [
+    {
+      "mod": "305mm_ger_l_3_3_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_ger_l_3_4_navy_apc_ammo_pack": [
+    {
+      "mod": "305mm_ger_l_3_4_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_it_armstrong_navy_ap_ammo_pack": [
+    {
+      "mod": "305mm_it_armstrong_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_jp_50_41st_yt_navy_apc_ammo_pack": [
+    {
+      "mod": "305mm_jp_50_41st_yt_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_uk_4crh_mk6a_navy_apc_ammo_pack": [
+    {
+      "mod": "305mm_uk_4crh_mk6a_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_uk_4crh_mk7a_navy_cpc_ammo_pack": [
+    {
+      "mod": "305mm_uk_4crh_mk7a_navy_cpc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_us_45_mk15_navy_apc_ammo_pack": [
+    {
+      "mod": "305mm_us_45_mk15_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_us_mk15_navy_ap_ammo_pack": [
+    {
+      "mod": "305mm_us_mk15_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_us_mk8_navy_ap_ammo_pack": [
+    {
+      "mod": "305mm_us_mk8_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_ussr_52_obr1907_1941_navy_he_ammo_pack": [
+    {
+      "mod": "305mm_ussr_52_obr1907_1941_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_ussr_52_obr1907_navy_ap_ammo_pack": [
+    {
+      "mod": "305mm_ussr_52_obr1907_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_ussr_52_obr1907_navy_sap_ammo_pack": [
+    {
+      "mod": "305mm_ussr_52_obr1907_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_ussr_54_b_50_navy_ap_ammo_pack": [
+    {
+      "mod": "305mm_ussr_54_b_50_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "305mm_ussr_64_sm_33_navy_ap_ammo_pack": [
+    {
+      "mod": "305mm_ussr_64_sm_33_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_173_AHEAD_ammo_pack": [
+    {
+      "mod": "30mm_173_AHEAD",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_173_APDS_FS_ammo_pack": [
+    {
+      "mod": "30mm_173_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_173_HEI_ammo_pack": [
+    {
+      "mod": "30mm_173_HEI",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_173_HE_VT_ammo_pack": [
+    {
+      "mod": "30mm_173_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_2a38_HE_ammo_pack": [
+    {
+      "mod": "30mm_2a38_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_2a42_APDS_FS_ammo_pack": [
+    {
+      "mod": "30mm_2a42_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_2a42_APDS_ammo_pack": [
+    {
+      "mod": "30mm_2a42_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_2a42_AP_ammo_pack": [
+    {
+      "mod": "30mm_2a42_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_2a42_HE_VT_ammo_pack": [
+    {
+      "mod": "30mm_2a42_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_2a72_BTR_AP_ammo_pack": [
+    {
+      "mod": "30mm_2a72_BTR_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_2a72_BTR_HE_ammo_pack": [
+    {
+      "mod": "30mm_2a72_BTR_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_air_burst_ammo_pack": [
+    {
+      "mod": "30mm_air_burst",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_hs_831_APDS_ammo_pack": [
+    {
+      "mod": "30mm_hs_831_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_hs_831_APHEI_ammo_pack": [
+    {
+      "mod": "30mm_hs_831_APHEI",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_hs_831_HE_ammo_pack": [
+    {
+      "mod": "30mm_hs_831_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_mk_103_38_APCR_ammo_pack": [
+    {
+      "mod": "30mm_mk_103_38_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_mk_103_38_APCR_navy_ammo_pack": [
+    {
+      "mod": "30mm_mk_103_38_APCR_navy",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_mk_103_38_AP_ammo_pack": [
+    {
+      "mod": "30mm_mk_103_38_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_mk_103_38_AP_navy_ammo_pack": [
+    {
+      "mod": "30mm_mk_103_38_AP_navy",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_mk_103_38_HE_ammo_pack": [
+    {
+      "mod": "30mm_mk_103_38_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_mk_103_38_SAPHEI_ammo_pack": [
+    {
+      "mod": "30mm_mk_103_38_SAPHEI",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_rarden_apdsfs_ammo_pack": [
+    {
+      "mod": "30mm_rarden_apdsfs",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_ussr_AP_ammo_pack": [
+    {
+      "mod": "30mm_ussr_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_ussr_HE_ammo_pack": [
+    {
+      "mod": "30mm_ussr_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "30mm_ussr_naval_he_frag_ammo_pack": [
+    {
+      "mod": "30mm_ussr_naval_he_frag",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "320mm_it_40_palla_navy_apcbc_ammo_pack": [
+    {
+      "mod": "320mm_it_40_palla_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "330mm_fr_mle_1935_navy_sapcbc_ammo_pack": [
+    {
+      "mod": "330mm_fr_mle_1935_navy_sapcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "340mm_fr_mle_1912_navy_apc_ammo_pack": [
+    {
+      "mod": "340mm_fr_mle_1912_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "340mm_fr_mle_1921_navy_apc_ammo_pack": [
+    {
+      "mod": "340mm_fr_mle_1921_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "343mm_uk_mark1a_navy_apc_ammo_pack": [
+    {
+      "mod": "343mm_uk_mark1a_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "343mm_uk_mark2a_navy_apc_ammo_pack": [
+    {
+      "mod": "343mm_uk_mark2a_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "343mm_uk_mark3a_navy_apc_ammo_pack": [
+    {
+      "mod": "343mm_uk_mark3a_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "343mm_uk_navy_cpc_h_ammo_pack": [
+    {
+      "mod": "343mm_uk_navy_cpc_h",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "343mm_uk_navy_cpc_l_ammo_pack": [
+    {
+      "mod": "343mm_uk_navy_cpc_l",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "350mm_germ_skl_45_navy_apcbc_ammo_pack": [
+    {
+      "mod": "350mm_germ_skl_45_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "356mm_jp_ordinary_type0_navy_sap_ammo_pack": [
+    {
+      "mod": "356mm_jp_ordinary_type0_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "356mm_jp_type3_navy_apc_ammo_pack": [
+    {
+      "mod": "356mm_jp_type3_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "356mm_jp_type5_navy_apc_ammo_pack": [
+    {
+      "mod": "356mm_jp_type5_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "356mm_jp_type91_navy_apc_ammo_pack": [
+    {
+      "mod": "356mm_jp_type91_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "356mm_uk_45_mark1b_navy_apcbc_ammo_pack": [
+    {
+      "mod": "356mm_uk_45_mark1b_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "356mm_us_45_mk11_navy_he_ammo_pack": [
+    {
+      "mod": "356mm_us_45_mk11_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "356mm_us_45_mk16_navy_apcbc_ammo_pack": [
+    {
+      "mod": "356mm_us_45_mk16_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "356mm_us_45_mk8_navy_apcbc_ammo_pack": [
+    {
+      "mod": "356mm_us_45_mk8_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "356mm_ussr_52_obr1911_navy_apcbc_ammo_pack": [
+    {
+      "mod": "356mm_ussr_52_obr1911_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "35mm_kda_AHEAD_ammo_pack": [
+    {
+      "mod": "35mm_kda_AHEAD",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "35mm_kda_APDS_ammo_pack": [
+    {
+      "mod": "35mm_kda_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "35mm_kda_APFSDS_ammo_pack": [
+    {
+      "mod": "35mm_kda_APFSDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "35mm_kda_APHEI_ammo_pack": [
+    {
+      "mod": "35mm_kda_APHEI",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "35mm_kda_HE_ammo_pack": [
+    {
+      "mod": "35mm_kda_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "35mm_kde_APDS_ammo_pack": [
+    {
+      "mod": "35mm_kde_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_AN_M4_naval_AP_ammo_pack": [
+    {
+      "mod": "37mm_AN_M4_naval_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_SA18_APHE_ammo_pack": [
+    {
+      "mod": "37mm_SA18_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ger_flak36_AP_ammo_pack": [
+    {
+      "mod": "37mm_ger_flak36_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ger_flak36_HE_ammo_pack": [
+    {
+      "mod": "37mm_ger_flak36_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ger_flak_navy_ap_ammo_pack": [
+    {
+      "mod": "37mm_ger_flak_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ger_flak_navy_he_ammo_pack": [
+    {
+      "mod": "37mm_ger_flak_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ger_mgr_HE_ammo_pack": [
+    {
+      "mod": "37mm_ger_mgr_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ger_skc30_APHE_ammo_pack": [
+    {
+      "mod": "37mm_ger_skc30_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_japan_type94_naval_ap_ammo_pack": [
+    {
+      "mod": "37mm_japan_type94_naval_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_kwk_36_APCR_ammo_pack": [
+    {
+      "mod": "37mm_ger_kwk36_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_kwk_38_t_APCBC_ammo_pack": [
+    {
+      "mod": "37mm_ger_kwk38_t_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_sw_kan_APDS_ammo_pack": [
+    {
+      "mod": "37mm_sw_kan_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_sw_m39_APHE_ammo_pack": [
+    {
+      "mod": "37mm_sw_m39_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_type_1_APHE_ammo_pack": [
+    {
+      "mod": "37mm_type_1_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_usa_m3_APC_ammo_pack": [
+    {
+      "mod": "37mm_usa_m3_APC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_usa_m54_HE_ammo_pack": [
+    {
+      "mod": "37mm_usa_m54_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_usa_m59a1_AP_ammo_pack": [
+    {
+      "mod": "37mm_usa_m59a1_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ussr_61K_APCR_ammo_pack": [
+    {
+      "mod": "37mm_ussr_61K_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ussr_61K_AP_ammo_pack": [
+    {
+      "mod": "37mm_ussr_61K_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ussr_61K_HE_ammo_pack": [
+    {
+      "mod": "37mm_ussr_61K_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ussr_70K_naval_AP_ammo_pack": [
+    {
+      "mod": "37mm_ussr_70K_naval_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ussr_70K_naval_HE_ammo_pack": [
+    {
+      "mod": "37mm_ussr_70K_naval_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ussr_Sh37_AP_ammo_pack": [
+    {
+      "mod": "37mm_ussr_Sh37_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "37mm_ussr_Sh37_HE_ammo_pack": [
+    {
+      "mod": "37mm_ussr_Sh37_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "380mm_45_fr_mle1936_navy_apcbc_ammo_pack": [
+    {
+      "mod": "380mm_45_fr_mle1936_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "380mm_45_fr_mle1943_navy_apcbc_ammo_pack": [
+    {
+      "mod": "380mm_45_fr_mle1943_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "380mm_ger_skc34_aa_distant_fuse_navy_he_ammo_pack": [
+    {
+      "mod": "380mm_ger_skc34_aa_distant_fuse_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "380mm_germ_skl_45_navy_apcbc_ammo_pack": [
+    {
+      "mod": "380mm_germ_skl_45_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "380mm_skc34_base_fuse_navy_he_ammo_pack": [
+    {
+      "mod": "380mm_skc34_base_fuse_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "380mm_skc34_navy_ap_ammo_pack": [
+    {
+      "mod": "380mm_skc34_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "381mm_50_it_navy_apcbc_ammo_pack": [
+    {
+      "mod": "381mm_50_it_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "381mm_uk_bl_mk1_4crh_mk1a_navy_apc_ammo_pack": [
+    {
+      "mod": "381mm_uk_bl_mk1_4crh_mk1a_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "381mm_uk_bl_mk1_4crh_navy_apc_ammo_pack": [
+    {
+      "mod": "381mm_uk_bl_mk1_4crh_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "381mm_uk_bl_mk1_6crh_22b_navy_apc_ammo_pack": [
+    {
+      "mod": "381mm_uk_bl_mk1_6crh_22b_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "381mm_uk_bl_mk1_6crh_navy_apc_ammo_pack": [
+    {
+      "mod": "381mm_uk_bl_mk1_6crh_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "406m_uk_bl_mk1_4crh_mk1a_navy_apc_ammo_pack": [
+    {
+      "mod": "406m_uk_bl_mk1_4crh_mk1a_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "406mm_germ_navy_ap_ammo_pack": [
+    {
+      "mod": "406mm_germ_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "406mm_germ_navy_sap_ammo_pack": [
+    {
+      "mod": "406mm_germ_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "406mm_uk_bl_mk2_navy_apc_ammo_pack": [
+    {
+      "mod": "406mm_uk_bl_mk2_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "406mm_us_mk3_navy_apcbc_ammo_pack": [
+    {
+      "mod": "406mm_us_mk3_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "406mm_us_mk5_navy_apcbc_ammo_pack": [
+    {
+      "mod": "406mm_us_mk5_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "406mm_us_mk8_mod0_navy_apcbc_ammo_pack": [
+    {
+      "mod": "406mm_us_mk8_mod0_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "406mm_us_mk8_mod6_navy_apcbc_ammo_pack": [
+    {
+      "mod": "406mm_us_mk8_mod6_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "406mm_ussr_navy_apcbc_ammo_pack": [
+    {
+      "mod": "406mm_ussr_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_L70_AP_ammo_pack": [
+    {
+      "mod": "40mm_L70_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_L70_HE_ammo_pack": [
+    {
+      "mod": "40mm_L70_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_SGT_YORK_AP_ammo_pack": [
+    {
+      "mod": "40mm_SGT_YORK_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_SGT_YORK_HE_ammo_pack": [
+    {
+      "mod": "40mm_SGT_YORK_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_SGT_YORK_HE_prox_ammo_pack": [
+    {
+      "mod": "40mm_SGT_YORK_HE_prox",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_bofors_breda_l70_apfsds_ammo_pack": [
+    {
+      "mod": "40mm_bofors_breda_l70_apfsds",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_bofors_breda_l70_he_radio_fuse_ammo_pack": [
+    {
+      "mod": "40mm_bofors_breda_l70_he_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_bofors_l60_navy_ap_ammo_pack": [
+    {
+      "mod": "40mm_bofors_l60_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_bofors_l60_navy_he_ammo_pack": [
+    {
+      "mod": "40mm_bofors_l60_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_bofors_mel58_navy_ap_ammo_pack": [
+    {
+      "mod": "40mm_bofors_mel58_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_bofors_mel58_navy_he_tf_ammo_pack": [
+    {
+      "mod": "40mm_bofors_mel58_navy_he_tf",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_ctc_ahead_ammo_pack": [
+    {
+      "mod": "40mm_ctc_ahead",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_ctc_he_ab_ammo_pack": [
+    {
+      "mod": "40mm_ctc_he_ab",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_hung_APBC_ammo_pack": [
+    {
+      "mod": "40mm_hung_APBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_qf_mkxv_ap_ammo_pack": [
+    {
+      "mod": "40mm_qf_mkxv_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_qf_mkxv_he_ammo_pack": [
+    {
+      "mod": "40mm_qf_mkxv_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_sw_kan_APC_ammo_pack": [
+    {
+      "mod": "40mm_sw_kan_APC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_sw_kan_APDSFS_ammo_pack": [
+    {
+      "mod": "40mm_sw_kan_APDSFS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_sw_kan_HE_VT_ammo_pack": [
+    {
+      "mod": "40mm_sw_kan_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_sw_kan_HE_ammo_pack": [
+    {
+      "mod": "40mm_sw_kan_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_type91_naval_dist_fuse_ammo_pack": [
+    {
+      "mod": "40mm_type91_naval_dist_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_type91_naval_he_ammo_pack": [
+    {
+      "mod": "40mm_type91_naval_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_type91_naval_sap_ammo_pack": [
+    {
+      "mod": "40mm_type91_naval_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_uk_2pdr_APCBC_ammo_pack": [
+    {
+      "mod": "40mm_uk_2pdr_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_uk_2pdr_APHE_ammo_pack": [
+    {
+      "mod": "40mm_uk_2pdr_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_uk_2pdr_APHV_ammo_pack": [
+    {
+      "mod": "40mm_uk_2pdr_APHV",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_uk_2pdr_navy_apcbc_ammo_pack": [
+    {
+      "mod": "40mm_uk_2pdr_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_uk_2pdr_navy_aphe_ammo_pack": [
+    {
+      "mod": "40mm_uk_2pdr_navy_aphe",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_usa_M2_AP_ammo_pack": [
+    {
+      "mod": "40mm_usa_M2_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "40mm_usa_M2_HE_ammo_pack": [
+    {
+      "mod": "40mm_usa_M2_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "410mm_jp_no3_navy_apc_ammo_pack": [
+    {
+      "mod": "410mm_jp_no3_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "410mm_jp_no5_navy_apc_ammo_pack": [
+    {
+      "mod": "410mm_jp_no5_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "410mm_jp_type91_navy_apc_ammo_pack": [
+    {
+      "mod": "410mm_jp_type91_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "45mm_APCR_ammo_pack": [
+    {
+      "mod": "45mm_ussr_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "45mm_AP_1942_ammo_pack": [
+    {
+      "mod": "45mm_ussr_AP_1942",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "45mm_ussr_21k_naval_ap_ammo_pack": [
+    {
+      "mod": "45mm_ussr_21k_naval_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "45mm_ussr_21k_naval_base_fuse_he_ammo_pack": [
+    {
+      "mod": "45mm_ussr_21k_naval_base_fuse_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "45mm_ussr_21k_o240_naval_he_ammo_pack": [
+    {
+      "mod": "45mm_ussr_21k_o240_naval_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "460mm_jp_type91_navy_apc_ammo_pack": [
+    {
+      "mod": "460mm_jp_type91_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "47mm_ger_pak_t_sf_APCR_ammo_pack": [
+    {
+      "mod": "47mm_ger_pak_t_sf_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "47mm_m39_APBC_ammo_pack": [
+    {
+      "mod": "47mm_m39_APBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "50mm_kwk_38_39_APCR1_ammo_pack": [
+    {
+      "mod": "50mm_ger_kwk38_APCR1",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "50mm_ger_kwk39_APCR1",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "50mm_kwk_38_39_APCR2_ammo_pack": [
+    {
+      "mod": "50mm_ger_kwk38_APCR2",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "50mm_ger_kwk39_APCR2",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_APCBC_ammo_pack": [
+    {
+      "mod": "57mm_ussr_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_APCR_ammo_pack": [
+    {
+      "mod": "57mm_ussr_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_APFSDS_ammo_pack": [
+    {
+      "mod": "57mm_APFSDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_AP_ammo_pack": [
+    {
+      "mod": "57mm_ussr_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_HE_VT_ammo_pack": [
+    {
+      "mod": "57mm_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_britain_6pdr_APCBC_ammo_pack": [
+    {
+      "mod": "57mm_britain_6pdr_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_britain_6pdr_APC_ammo_pack": [
+    {
+      "mod": "57mm_britain_6pdr_APC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_britain_6pdr_APDS_ammo_pack": [
+    {
+      "mod": "57mm_britain_6pdr_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_britain_6pdr_AP_HV_ammo_pack": [
+    {
+      "mod": "57mm_britain_6pdr_AP_HV",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_britain_6pdr_apc_navy_ammo_pack": [
+    {
+      "mod": "57mm_britain_6pdr_apc_navy",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_germ_Bofors_HE_VT_ammo_pack": [
+    {
+      "mod": "57mm_germ_Bofors_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_germ_Bofors_SAP_ammo_pack": [
+    {
+      "mod": "57mm_germ_Bofors_SAP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_jp_type_97_naval_ap_ammo_pack": [
+    {
+      "mod": "57mm_jp_type_97_naval_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_jp_type_97_naval_heat_ammo_pack": [
+    {
+      "mod": "57mm_jp_type_97_naval_heat",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_sw_kan_APCBC_ammo_pack": [
+    {
+      "mod": "57mm_sw_kan_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_sw_kan_APDS_ammo_pack": [
+    {
+      "mod": "57mm_sw_kan_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_us_APCBC_ammo_pack": [
+    {
+      "mod": "57mm_us_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "57mm_ussr_navy_apt_ammo_pack": [
+    {
+      "mod": "57mm_ussr_navy_apt",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "60mm_clgp_ammo_pack": [
+    {
+      "mod": "60mm_clgp",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "60mm_it_OTO_HE_VT_ammo_pack": [
+    {
+      "mod": "60mm_it_OTO_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "60mm_ke_ammo_pack": [
+    {
+      "mod": "60mm_ke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "65mm_50_navy_ap_ammo_pack": [
+    {
+      "mod": "65mm_50_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "65mm_asnalso_terni_navy_he_ammo_pack": [
+    {
+      "mod": "65mm_asnalso_terni_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "70mm_stinger_block2_aam_ammo_pack": [
+    {
+      "mod": "70mm_stinger_block2_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "72mm_9m342_aam_ammo_pack": [
+    {
+      "mod": "72mm_9m342_aam",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_Gr_Perforante_APCBC_ammo_pack": [
+    {
+      "mod": "75mm_Gr_Perforante_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_M42_EPS_HEAT_ammo_pack": [
+    {
+      "mod": "75mm_M42_EPS_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_SA50_APCBC_ammo_pack": [
+    {
+      "mod": "75mm_SA50_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_britain_APCBC_ammo_pack": [
+    {
+      "mod": "75mm_britain_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_ger_Smoke_ammo_pack": [
+    {
+      "mod": "75mm_ger_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_ger_kwk37_Hl_C_HEAT_ammo_pack": [
+    {
+      "mod": "75mm_ger_kwk37_Hl_C_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_ger_kwk44_Hl_C_HEAT_ammo_pack": [
+    {
+      "mod": "75mm_ger_kwk44_Hl_C_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_hung_HEAT_ammo_pack": [
+    {
+      "mod": "75mm_hung_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_it_Smoke_ammo_pack": [
+    {
+      "mod": "75mm_it_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_jp_Smoke_ammo_pack": [
+    {
+      "mod": "75mm_jp_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_kwk_37_40_HEAT_ammo_pack": [
+    {
+      "mod": "75mm_ger_kwk37_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "75mm_ger_kwk40_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_kwk_40_APCR_ammo_pack": [
+    {
+      "mod": "75mm_ger_kwk40_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_kwk_42_APCR_ammo_pack": [
+    {
+      "mod": "75mm_ger_kwk42_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_oea_mle1917_navy_he_time_fuse_ammo_pack": [
+    {
+      "mod": "75mm_oea_mle1917_navy_he_time_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_oea_mle1925_navy_he_time_fuse_ammo_pack": [
+    {
+      "mod": "75mm_oea_mle1925_navy_he_time_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_opf_mle1917_navy_sap_ammo_pack": [
+    {
+      "mod": "75mm_opf_mle1917_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_sw_kan_APBC_ammo_pack": [
+    {
+      "mod": "75mm_sw_kan_APBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_sw_kan_APCBC_ammo_pack": [
+    {
+      "mod": "75mm_sw_kan_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_sw_kan_APDS_ammo_pack": [
+    {
+      "mod": "75mm_sw_kan_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_sw_kan_APHE_ammo_pack": [
+    {
+      "mod": "75mm_sw_kan_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_sw_kan_Smoke_ammo_pack": [
+    {
+      "mod": "75mm_sw_kan_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_type2_HEAT_ammo_pack": [
+    {
+      "mod": "75mm_type2_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_type4_APCR_ammo_pack": [
+    {
+      "mod": "75mm_type4_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_type4_APHE_ammo_pack": [
+    {
+      "mod": "75mm_type4_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_type88_aa_navy_aphe_ammo_pack": [
+    {
+      "mod": "75mm_type88_aa_navy_aphe",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_type88_aa_navy_he_dist_fuse_ammo_pack": [
+    {
+      "mod": "75mm_type88_aa_navy_he_dist_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_us_M89_Smoke_ammo_pack": [
+    {
+      "mod": "75mm_us_M89_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_us_m3_naval_apcbc_ammo_pack": [
+    {
+      "mod": "75mm_us_m3_naval_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_usa_APCBC_ammo_pack": [
+    {
+      "mod": "75mm_usa_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_usa_APCR_ammo_pack": [
+    {
+      "mod": "75mm_usa_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "75mm_usa_HE_VT_ammo_pack": [
+    {
+      "mod": "75mm_usa_HE_VT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_APCR_1943_ammo_pack": [
+    {
+      "mod": "76mm_APCR_1943",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_AP_1941_ammo_pack": [
+    {
+      "mod": "76mm_AP_1941",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_AP_1942_ammo_pack": [
+    {
+      "mod": "76mm_AP_1942",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_HEAT_1944_ammo_pack": [
+    {
+      "mod": "76mm_HEAT_1944",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_britain_17pdr_APCBC_ammo_pack": [
+    {
+      "mod": "76mm_britain_17pdr_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_britain_17pdr_APC_ammo_pack": [
+    {
+      "mod": "76mm_britain_17pdr_APC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_britain_17pdr_APDS_ammo_pack": [
+    {
+      "mod": "76mm_britain_17pdr_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_britain_Smoke_ammo_pack": [
+    {
+      "mod": "76mm_britain_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_britain_howitzer_Smoke_ammo_pack": [
+    {
+      "mod": "76mm_britain_howitzer_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_britain_naval_shrapnell_ammo_pack": [
+    {
+      "mod": "76mm_britain_naval_shrapnell",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ger_dm261_HE_radio_fuse_ammo_pack": [
+    {
+      "mod": "76mm_ger_dm261_HE_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ger_pak36r_APCR_ammo_pack": [
+    {
+      "mod": "76mm_ger_pak36r_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ger_pak36r_HEAT_ammo_pack": [
+    {
+      "mod": "76mm_ger_pak36r_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_it_ansaldo_navy_aphe_ammo_pack": [
+    {
+      "mod": "76mm_it_ansaldo_navy_aphe",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_it_ansaldo_navy_he_df_ammo_pack": [
+    {
+      "mod": "76mm_it_ansaldo_navy_he_df",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_it_om2_he_ammo_pack": [
+    {
+      "mod": "76mm_it_om2_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_it_om2_he_radio_fuse_ammo_pack": [
+    {
+      "mod": "76mm_it_om2_he_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_it_oto_mom_navy_he_vt_ammo_pack": [
+    {
+      "mod": "76mm_it_oto_mom_navy_he_vt",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_it_oto_navy_apdsfs_ammo_pack": [
+    {
+      "mod": "76mm_it_oto_navy_apdsfs",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_it_oto_sapom_navy_sap_ammo_pack": [
+    {
+      "mod": "76mm_it_oto_sapom_navy_sap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_jp_type88_navy_he_tf_ammo_pack": [
+    {
+      "mod": "76mm_jp_type88_navy_he_tf",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_oto_APDSFS_ammo_pack": [
+    {
+      "mod": "76mm_oto_APDSFS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_us_M361_Smoke_ammo_pack": [
+    {
+      "mod": "76mm_us_M361_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_us_M464_APFSDS_ammo_pack": [
+    {
+      "mod": "76mm_us_M464_APFSDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_us_M88_Smoke_ammo_pack": [
+    {
+      "mod": "76mm_us_M88_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_us_mk34_navy_he_radio_fuse_ammo_pack": [
+    {
+      "mod": "76mm_us_mk34_navy_he_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_usa_AA_radio_fuze_ammo_pack": [
+    {
+      "mod": "76mm_usa_AA_radio_fuze",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_usa_APCBC_ammo_pack": [
+    {
+      "mod": "76mm_usa_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_usa_M32_APCR_ammo_pack": [
+    {
+      "mod": "76mm_usa_M32_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_usa_M32_APDS_ammo_pack": [
+    {
+      "mod": "76mm_usa_M32_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_usa_M32_HEAT_ammo_pack": [
+    {
+      "mod": "76mm_usa_M32_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_usa_M79_AP_ammo_pack": [
+    {
+      "mod": "76mm_usa_M79_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_usa_M93_APCR_ammo_pack": [
+    {
+      "mod": "76mm_usa_M93_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_usa_mk34_navy_AP_ammo_pack": [
+    {
+      "mod": "76mm_usa_mk34_navy_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_usa_navy_AP_ammo_pack": [
+    {
+      "mod": "76mm_usa_navy_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ussr_34k_distant_fuse_navy_HE_ammo_pack": [
+    {
+      "mod": "76mm_ussr_34k_distant_fuse_navy_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ussr_34k_navy_AP_ammo_pack": [
+    {
+      "mod": "76mm_ussr_34k_navy_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ussr_AP_53_ammo_pack": [
+    {
+      "mod": "76mm_ussr_AP_53",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ussr_HEAT_53_ammo_pack": [
+    {
+      "mod": "76mm_ussr_HEAT_53",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ussr_KT28_AP_ammo_pack": [
+    {
+      "mod": "76mm_ussr_KT28_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ussr_Smoke_ammo_pack": [
+    {
+      "mod": "76mm_ussr_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ussr_ak726_navy_HE_radio_fuse_ammo_pack": [
+    {
+      "mod": "76mm_ussr_ak726_navy_HE_radio_fuse",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ussr_d56_navy_AP_ammo_pack": [
+    {
+      "mod": "76mm_ussr_d56_navy_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ussr_leander_navy_he_ammo_pack": [
+    {
+      "mod": "76mm_ussr_leander_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "76mm_ussr_navy_AP_ammo_pack": [
+    {
+      "mod": "76mm_ussr_navy_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "7_5mm_belt_pack": [
+    {
+      "mod": "7_5mm_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "7_5mm_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "7_5mm_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "7_5mm_turret_belt_pack": [
+    {
+      "mod": "7_5mm_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "7_5mm_turret_ap_t",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "7_5mm_turret_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "7_62mm_DT_APIT_ammo_pack": [
+    {
+      "mod": "7_62mm_DT_APIT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "7_62mm_DT_API_ammo_pack": [
+    {
+      "mod": "7_62mm_DT_API",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "7_62mm_DT_universal_ammo_pack": [
+    {
+      "mod": "7_62mm_DT_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "7_7mm_lewis_navy_ap_ammo_pack": [
+    {
+      "mod": "7_7mm_lewis_navy_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "7_7mm_lewis_navy_incendiary_ammo_pack": [
+    {
+      "mod": "7_7mm_lewis_navy_incendiary",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "7_92mm_BESA_API_ammo_pack": [
+    {
+      "mod": "7_92mm_BESA_API",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "7_92mm_BESA_AP_ammo_pack": [
+    {
+      "mod": "7_92mm_BESA_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "7_92mm_BESA_universal_ammo_pack": [
+    {
+      "mod": "7_92mm_BESA_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "80mm_jp_type98_distant_fuse_navy_he_ammo_pack": [
+    {
+      "mod": "80mm_jp_type98_distant_fuse_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "84mm_britain_20pdr_APDS_ammo_pack": [
+    {
+      "mod": "84mm_britain_20pdr_APDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "84mm_britain_Smoke_ammo_pack": [
+    {
+      "mod": "84mm_britain_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "85mm_APCBC_ammo_pack": [
+    {
+      "mod": "85mm_ussr_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "85mm_APCR_ammo_pack": [
+    {
+      "mod": "85mm_ussr_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "85mm_APHE_ammo_pack": [
+    {
+      "mod": "85mm_ussr_APHE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "85mm_HEAT_FS_ammo_pack": [
+    {
+      "mod": "85mm_ussr_HEAT_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "85mm_HVAP_ammo_pack": [
+    {
+      "mod": "85mm_ussr_HVAP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "85mm_cn_APFSDS_ammo_pack": [
+    {
+      "mod": "85mm_cn_APFSDS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "85mm_ussr_distant_fuse_navy_he_ammo_pack": [
+    {
+      "mod": "85mm_ussr_distant_fuse_navy_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "85mm_ussr_navy_AP_ammo_pack": [
+    {
+      "mod": "85mm_ussr_navy_AP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "87_6mm_uk_navy_apc_ammo_pack": [
+    {
+      "mod": "87_6mm_uk_navy_apc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "88mm_ger_flak36_navy_disnant_fuse_HE_ammo_pack": [
+    {
+      "mod": "88mm_ger_flak36_navy_disnant_fuse_HE",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "88mm_ger_kwk36_Pzgr_APCBC_ammo_pack": [
+    {
+      "mod": "88mm_ger_kwk36_Pzgr_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "88mm_kwk_36_43_APCR_ammo_pack": [
+    {
+      "mod": "88mm_ger_kwk36_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "88mm_ger_kwk43_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "88mm_kwk_36_43_HEAT_ammo_pack": [
+    {
+      "mod": "88mm_ger_kwk36_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "88mm_ger_kwk43_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "88mm_pzgr_39_navy_apcbc_ammo_pack": [
+    {
+      "mod": "88mm_pzgr_39_navy_apcbc",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "88mm_spgr_br_lh31_navy_hei_ammo_pack": [
+    {
+      "mod": "88mm_spgr_br_lh31_navy_hei",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "8_63_belt_pack": [
+    {
+      "mod": "8_63_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "8_63_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "8_63_cal_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "8_63_cal_tracer",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "8_63_cal_universal",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "8_63_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "8_63_turret_belt_pack": [
+    {
+      "mod": "8_63_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "8_63_turret_api_apt",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_50_fr_oea_mle1925_navy_he_df_ammo_pack": [
+    {
+      "mod": "90mm_50_fr_oea_mle1925_navy_he_df",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_CN90_APDS_FS_ammo_pack": [
+    {
+      "mod": "90mm_CN90_APDS_FS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_CN90_Smoke_ammo_pack": [
+    {
+      "mod": "90mm_CN90_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_Gr_Perforante_APCBC_ammo_pack": [
+    {
+      "mod": "90mm_Gr_Perforante_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_cockerill_APDSFS_ammo_pack": [
+    {
+      "mod": "90mm_cockerill_APDSFS",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_cockerill_HESH_ammo_pack": [
+    {
+      "mod": "90mm_cockerill_HESH",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_cockerill_Smoke_ammo_pack": [
+    {
+      "mod": "90mm_cockerill_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_ger_DM502_JPz_HESH_ammo_pack": [
+    {
+      "mod": "90mm_ger_DM502_JPz_HESH",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_germ_M304_APCR_ammo_pack": [
+    {
+      "mod": "90mm_germ_M304_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_jp_M431_HEAT_ammo_pack": [
+    {
+      "mod": "90mm_jp_M431_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_jp_M82_APCBC_ammo_pack": [
+    {
+      "mod": "90mm_jp_M82_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_us_M304_APCR_ammo_pack": [
+    {
+      "mod": "90mm_us_M304_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_us_M313_Smoke_ammo_pack": [
+    {
+      "mod": "90mm_us_M313_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_us_M332_APCR_ammo_pack": [
+    {
+      "mod": "90mm_us_M332_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_us_M431_HEAT_ammo_pack": [
+    {
+      "mod": "90mm_us_M431_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_us_M82_APCBC_ammo_pack": [
+    {
+      "mod": "90mm_us_M82_APCBC",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_us_M82_m48_ammo_pack": [
+    {
+      "mod": "90mm_us_M82_m48",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_us_T108_HEAT_ammo_pack": [
+    {
+      "mod": "90mm_us_T108_HEAT",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_us_T142E3_HESH_ammo_pack": [
+    {
+      "mod": "90mm_us_T142E3_HESH",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_us_T339E14_WP_ammo_pack": [
+    {
+      "mod": "90mm_us_T339E14_WP",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "90mm_us_T44_APCR_ammo_pack": [
+    {
+      "mod": "90mm_us_T44_APCR",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "95mm_howitzer_Smoke_ammo_pack": [
+    {
+      "mod": "95mm_howitzer_Smoke",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "GAU_13A_belt_pack": [
+    {
+      "mod": "GAU_13A_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GAU_13A_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GAU_13A_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "GAU_19_belt_pack": [
+    {
+      "mod": "GAU_19_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "GAU_8A_belt_pack": [
+    {
+      "mod": "GAU_8A_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GAU_8A_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GAU_8A_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "GI_2_belt_pack": [
+    {
+      "mod": "GI_2_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GI_2_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "GSh-30-2K_belt_pack": [
+    {
+      "mod": "GSh-30-2K_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh-30-2K_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh-30-2K_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh-30-2K_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "GSh-30-2_belt_pack": [
+    {
+      "mod": "GSh-30-2_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh-30-2_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh-30-2_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh-30-2_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "GSh_23L_belt_pack": [
+    {
+      "mod": "GSh_23L_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh_23L_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh_23L_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "GSh_301_belt_pack": [
+    {
+      "mod": "GSh_301_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh_301_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh_301_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "GSh_301_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "LKk_42_belt_pack": [
+    {
+      "mod": "LKk_42_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "LKk_42_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "LKk_42_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "LKk_42_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "LKk_42_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "M60_belt_pack": [
+    {
+      "mod": "M60_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "M60_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "M60_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "MAW_system_heli_false_thermal_targets": [
+    {
+      "mod": "maw_countermeasures_launcher_chaff_only",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "maw_countermeasures_launcher_chaff_priority",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "maw_countermeasures_launcher_flare_only",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "maw_countermeasures_launcher_flare_priority",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "MAW_system_heli_false_thermal_targets_large": [
+    {
+      "mod": "maw_countermeasures_launcher_chaff",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "maw_countermeasures_launcher_chaff_large",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "maw_countermeasures_launcher_chaff_only_large",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "maw_countermeasures_launcher_chaff_priority_large",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "maw_countermeasures_launcher_flare_only_large",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "maw_countermeasures_launcher_flare_priority_large",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "MAW_system_heli_false_thermal_targets_large_dircm": [
+    {
+      "mod": "maw_countermeasures_launcher_chaff",
+      "max_count": 30,
+      "is_bullet": false
+    }
+  ],
+  "Mk11_belt_pack": [
+    {
+      "mod": "Mk11_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "Mk11_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "NR_30_belt_pack": [
+    {
+      "mod": "NR_30_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "NR_30_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "NR_30_early_belt_pack": [
+    {
+      "mod": "NR_30_early_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "NR_30_early_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "Oerlikon_KAD_belt_pack": [
+    {
+      "mod": "Oerlikon_KAD_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "Oerlikon_KAD_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "RollsRoyceBH_belt_pack": [
+    {
+      "mod": "RollsRoyceBH_air_target",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "RollsRoyceBH_armor_target",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "SAA_belt_pack": [
+    {
+      "mod": "SAA_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "SAA_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "Type88_75mm_belt_pack": [
+    {
+      "mod": "type88_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type88_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type88_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "YaK-B_belt_pack": [
+    {
+      "mod": "YaK-B_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "YaK-B_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "YaK-B_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "aden_25_belt_pack": [
+    {
+      "mod": "aden_25_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "aden_25_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "aden_25_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "aden_belt_pack": [
+    {
+      "mod": "aden_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "aden_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "aden_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "aden_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "aden_gunpod_belt_pack": [
+    {
+      "mod": "aden_gunpod_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "aden_gunpod_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "aden_gunpod_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "aden_gunpod_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ah_1g_xm35_belt_pack": [
+    {
+      "mod": "M195_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "M195_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "akan_85_belt_pack": [
+    {
+      "mod": "akan_85_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "akan_85_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "akan_85_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "akan_85_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "akan_m40_belt_pack": [
+    {
+      "mod": "akan_m40_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "akan_m40_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "akan_m40_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "akan_m40_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "akan_m47_57mm_belt_pack": [
+    {
+      "mod": "akan_m47_57mm_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "akan_m47_57mm_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "akan_m47_belt_pack": [
+    {
+      "mod": "akan_m47_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "akan_m47_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "akan_m75_belt_pack": [
+    {
+      "mod": "akan_m75_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "akan_m75_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "anm2_belt_pack": [
+    {
+      "mod": "an_m2_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "an_m2_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "an_m2_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "an_m2_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "anm3_belt_pack": [
+    {
+      "mod": "anm3_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "anm3_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "anm3_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "anm3_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "bk37_belt_pack": [
+    {
+      "mod": "bk37_antibomber",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "bk37_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "bk37_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "bk37_light_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "bk5_belt_pack": [
+    {
+      "mod": "bk5_antibomber",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "bk5_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "bk5_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "bk5_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "bk75_belt_pack": [
+    {
+      "mod": "bk75_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "bk75_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "bk_27_belt_pack": [
+    {
+      "mod": "bk_27_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "bk_27_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "bk_27_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "bk_27_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "bmg303_belt_pack": [
+    {
+      "mod": "303_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "303_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "303_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "bmg303_turret_belt_pack": [
+    {
+      "mod": "303_turret",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "303_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "303_turret_api",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "bmg30_belt_pack": [
+    {
+      "mod": "30cal_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "30cal_tracer",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "30cal_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "bmg30_turret_belt_pack": [
+    {
+      "mod": "30cal_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "bmg50_belt_pack": [
+    {
+      "mod": "50cal_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "50cal_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "50cal_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "50cal_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "bmg50_turret_belt_pack": [
+    {
+      "mod": "50cal_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "50cal_turret_api",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "breda_model_39_belt_pack": [
+    {
+      "mod": "breda_model_39_air_target",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "breda_model_39_armor_target",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "breda_turret_belt_pack": [
+    {
+      "mod": "breda_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "breda_turret_api",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "breda_turret_apit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "cannon_ff_k_45_belt_pack": [
+    {
+      "mod": "cannon_ff_k_45_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "cannon_ff_k_45_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "cannon_ff_k_45_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "cannon_ff_k_45_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "cannon_ff_k_45_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "cannon_fm_k_45_belt_pack": [
+    {
+      "mod": "cannon_fm_k_45_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "cannon_fm_k_45_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "cannon_fm_k_45_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "cannon_fm_k_45_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "cannon_fm_k_45_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "countermeasures_belt_pack": [
+    {
+      "mod": "countermeasures_launcher_chaff",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_chaff_add_pod",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_chaff_bol_pod",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_chaff_large",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_chaff_large_add_pod",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_chaff_only",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_chaff_priority",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_flare_only",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_flare_priority",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "countermeasures_belt_pack_unchecked": [
+    {
+      "mod": "countermeasures_launcher_chaff_only_unchecked",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_chaff_priority_unchecked",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_chaff_unchecked",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_flare_only_unchecked",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "countermeasures_launcher_flare_priority_unchecked",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "fn_hmp400_lcc": [
+    {
+      "mod": "fn_hmp400_lcc_countermeasures_launcher_chaff_only",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "fn_hmp400_lcc_countermeasures_launcher_chaff_priority",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "fn_hmp400_lcc_countermeasures_launcher_flare_only",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "fn_hmp400_lcc_countermeasures_launcher_flare_priority",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "fn_hmp400_lcc_launcher_chaff",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "gau_12_belt_pack": [
+    {
+      "mod": "gau_12_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "gau_12_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "gau_12_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "gau_22_belt_pack": [
+    {
+      "mod": "gau_22_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "gau_22_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "gau_22_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "gsh_6_23_belt_pack": [
+    {
+      "mod": "gsh_6_23_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "gsh_6_23_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "gsh_6_23_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "gun_gebauer_1939m_belt_pack": [
+    {
+      "mod": "gun_gebauer_1939m_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "gun_gebauer_1939m_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "hispano_belt_pack": [
+    {
+      "mod": "hispano_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "hispano_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "hispano_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "hispano_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "hispano_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "hispano_mk5_turret_belt_pack": [
+    {
+      "mod": "hispano_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "hispano_turret_ap_he",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "hispano_turret_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ho155_belt_pack": [
+    {
+      "mod": "ho155_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho155_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho155_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho155_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ho1_belt_pack": [
+    {
+      "mod": "ho1_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho1_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho1_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho1_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ho1_turret_belt_pack": [
+    {
+      "mod": "ho1_turret_apt",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho1_turret_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ho5_belt_pack": [
+    {
+      "mod": "ho5_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho5_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho5_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho5_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ho5_turret_belt_pack": [
+    {
+      "mod": "ho5_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho5_turret_ap_he",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho5_turret_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ho_203_belt_pack": [
+    {
+      "mod": "ho_203_antibomber",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho_203_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ho_204_belt_pack": [
+    {
+      "mod": "ho_204_antibomber",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho_204_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ho_401_belt_pack": [
+    {
+      "mod": "ho_401_antibomber",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ho_401_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "kord_belt_pack": [
+    {
+      "mod": "kord_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "kord_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "kord_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "m4_75mm_belt_pack": [
+    {
+      "mod": "m4_75mm_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "m4_75mm_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "m4_belt_pack": [
+    {
+      "mod": "m4_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "m4_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "m4_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "m9_belt_pack": [
+    {
+      "mod": "m9_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "m9_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "m9_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "manual_extinguisher_test": [
+    {
+      "mod": "manual_extinguisher_expendable",
+      "max_count": 30,
+      "is_bullet": false
+    }
+  ],
+  "mavag_39m_belt_pack": [
+    {
+      "mod": "mavag_39m_antibomber",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mavag_39m_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mg131_belt_pack": [
+    {
+      "mod": "mg131_apt",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg131_fighter",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg131_heit",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg131_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg131_turret",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mg131_turret_belt_pack": [
+    {
+      "mod": "mg131_turret_apt",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mg15115_belt_pack": [
+    {
+      "mod": "mg15115_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg15115_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg15115_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg15115_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mg15120_belt_pack": [
+    {
+      "mod": "mg151_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg151_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg151_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg151_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg151_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mg15120_turret_belt_pack": [
+    {
+      "mod": "mg15120_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg15120_turret_ap_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mg_belt_pack": [
+    {
+      "mod": "mg_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg_turret",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mg_r_belt_pack": [
+    {
+      "mod": "mg_r_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg_r_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg_r_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mg_turret_belt_pack": [
+    {
+      "mod": "mg_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mg_turret_api_apt",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mgc30l_belt_pack": [
+    {
+      "mod": "mgc30l_apit",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mgc30l_heit",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mgc30l_mix",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mgff_belt_pack": [
+    {
+      "mod": "mgff_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mgff_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mgff_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mgff_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mgff_turret_belt_pack": [
+    {
+      "mod": "mgff_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mgff_turret_ap_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mk103_belt_pack": [
+    {
+      "mod": "mk_103_antibomber",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk_103_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk_103_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk_103_light_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk_103_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mk108_belt_pack": [
+    {
+      "mod": "mk_108_fighter_night",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk_108_fighter_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk_108_fighter_universal",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk_108_light_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mk214_belt_pack": [
+    {
+      "mod": "mk214_antibomber",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk214_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk214_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk214_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mk_12_mod3_belt_pack": [
+    {
+      "mod": "mk_12_mod3_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk_12_mod3_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk_12_mod3_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mk_12_mod3_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "mle33_turret_belt_pack": [
+    {
+      "mod": "mle33_ap_turret",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mle33_api_turret",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "mle33_universal_turret",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "nr23_turret_belt_pack": [
+    {
+      "mod": "nr23_turret_apit",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "nr23_turret_heit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ns23_belt_pack": [
+    {
+      "mod": "ns23_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ns23_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ns23_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ns37_belt_pack": [
+    {
+      "mod": "ns37_air_target",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ns37_armor_target",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ns45_belt_pack": [
+    {
+      "mod": "ns45_air_target",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ns45_armor_target",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ns45_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "pv1_belt_pack": [
+    {
+      "mod": "pv1_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "pv1_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "pv1_turret",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "pv1_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "q_5b_ltc": [
+    {
+      "mod": "q5_countermeasures_launcher_chaff_only",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "q5_countermeasures_launcher_chaff_priority",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "q5_countermeasures_launcher_flare_only",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "q5_countermeasures_launcher_flare_priority",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "qjk_99_belt_pack": [
+    {
+      "mod": "qjk_99_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "qjk_99_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "qjk_99_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "qjk_99_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "safat12_belt_pack": [
+    {
+      "mod": "breda12_7_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "breda12_7_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "breda12_7_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "breda12_7_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "safat12_turret_belt_pack": [
+    {
+      "mod": "breda12_7_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "breda12_7_turret_apit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "safat7_belt_pack": [
+    {
+      "mod": "breda_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "breda_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "breda_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "sh37_belt_pack": [
+    {
+      "mod": "sh37_air_target",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "sh37_armor_target",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "shkas_belt_pack": [
+    {
+      "mod": "shkas_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shkas_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shkas_turret",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shkas_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "shkas_turret_belt_pack": [
+    {
+      "mod": "shkas_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shkas_turret_apit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "shvak_belt_pack": [
+    {
+      "mod": "shvak_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_turret",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "shvak_early_belt_pack": [
+    {
+      "mod": "shvak_early_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_early_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_early_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "shvak_r_belt_pack": [
+    {
+      "mod": "shvak_r_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_r_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_r_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_r_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_r_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "shvak_turret_belt_pack": [
+    {
+      "mod": "shvak_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_turret_apit",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "shvak_turret_het",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "t_160_belt_pack": [
+    {
+      "mod": "t_160_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "t_160_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "t_160_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "t_160_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "tank_medical_kit": [
+    {
+      "mod": "tank_medical_kit_expendable",
+      "max_count": 30,
+      "is_bullet": false
+    }
+  ],
+  "tank_tool_kit_test": [
+    {
+      "mod": "tank_tool_kit_expendable",
+      "max_count": 30,
+      "is_bullet": false
+    }
+  ],
+  "type2_turret_belt_pack": [
+    {
+      "mod": "type2_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type2_turret_apit",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type3_belt_pack": [
+    {
+      "mod": "type3_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type3_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type3_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type3_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type5_belt_pack": [
+    {
+      "mod": "type5_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type5_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type5_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type5_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type89_belt_pack": [
+    {
+      "mod": "7_7_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "7_7_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "7_7mm_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type92_turret_belt_pack": [
+    {
+      "mod": "type92_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type92_turret_ap_t",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type94_belt_pack": [
+    {
+      "mod": "type94_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type97_turret_belt_pack": [
+    {
+      "mod": "7_7mm_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "7_7mm_turret_ap_t",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type98_belt_pack": [
+    {
+      "mod": "type98_antitank",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type99_turret_belt_pack": [
+    {
+      "mod": "type99mk1_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type99mk1_turret_he",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type99mk1_belt_pack": [
+    {
+      "mod": "type99mk1_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type99mk1_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type99mk1_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type99mk1_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type99mk2_belt_pack": [
+    {
+      "mod": "type99mk2_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type99mk2_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type99mk2_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type99mk2_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type_1_turret_belt_pack": [
+    {
+      "mod": "type_1_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type_1_turret_api",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type_23_1_belt_pack": [
+    {
+      "mod": "type_23_1_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type_23_1_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "type_23l_belt_pack": [
+    {
+      "mod": "type_23l_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "type_23l_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ub_belt_pack": [
+    {
+      "mod": "ub_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ub_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ub_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ub_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ub_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ub_r_belt_pack": [
+    {
+      "mod": "ub_r_air_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ub_r_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ub_r_ground_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ub_r_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ub_r_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "ub_turret_belt_pack": [
+    {
+      "mod": "ub_turret_ap",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "ub_turret_api",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "vickersS_belt_pack": [
+    {
+      "mod": "vickersS_air_target",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "vickersS_armor_target",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "vickers_S_belt_pack": [
+    {
+      "mod": "vickers_S_air_target",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "vickers_S_armor_target",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "vikkersmk1_belt_pack": [
+    {
+      "mod": "vikkersmk1_all_tracers",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "vikkersmk1_stealth",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "vikkersmk1_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ],
+  "vya_belt_pack": [
+    {
+      "mod": "vya_armor_targets",
+      "max_count": 30,
+      "is_bullet": true
+    },
+    {
+      "mod": "vya_universal",
+      "max_count": 30,
+      "is_bullet": true
+    }
+  ]
+}

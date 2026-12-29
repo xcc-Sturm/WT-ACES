@@ -1,0 +1,5557 @@
+{
+  "version": "2.63.0.47",
+  "generated_utc": "2026-12-25T18:05:52.706Z",
+  "count": 1378,
+  "presets": {
+    "poland_duel": {
+      "id": "poland_duel",
+      "label": "Poland Duel (Panther D vs Pz.IV H)",
+      "team1_vehicle": "germ_pzkpfw_v_ausf_d_panther",
+      "team2_vehicle": "germ_pzkpfw_iv_ausf_h"
+    },
+    "ww2_mid": {
+      "id": "ww2_mid",
+      "label": "WW2 Mid (Panther D vs T-34-85)",
+      "team1_vehicle": "germ_pzkpfw_v_ausf_d_panther",
+      "team2_vehicle": "ussr_t_34_85_zis_53"
+    },
+    "ww2_heavy": {
+      "id": "ww2_heavy",
+      "label": "WW2 Heavy (Tiger H1 vs IS-2)",
+      "team1_vehicle": "germ_pzkpfw_vi_ausf_h1_tiger",
+      "team2_vehicle": "ussr_is_2_1943"
+    },
+    "ww2_west": {
+      "id": "ww2_west",
+      "label": "WW2 West (Pz.IV H vs M4A3E8 Sherman)",
+      "team1_vehicle": "germ_pzkpfw_iv_ausf_h",
+      "team2_vehicle": "us_m4a3e8_76w_sherman"
+    },
+    "coldwar": {
+      "id": "coldwar",
+      "label": "Cold War (Leopard 1 vs T-54 1947)",
+      "team1_vehicle": "germ_leopard_i",
+      "team2_vehicle": "ussr_t_54_1947"
+    },
+    "modern": {
+      "id": "modern",
+      "label": "Modern (M1 Abrams vs T-72A)",
+      "team1_vehicle": "us_m1_abrams",
+      "team2_vehicle": "ussr_t_72a"
+    }
+  },
+  "vehicles": [
+    {
+      "id": "aaa_dummy",
+      "nation": "other"
+    },
+    {
+      "id": "cn_al_khalid_1",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_antelope_tc_1l_ads",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_bt_5",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_cm11",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_cm_25",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_cm_34",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_dodge_m37",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_fk_2000",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_gmc_cckw_353_m45_quad",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_hj_9",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_hq_11",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_hq_17",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_is_2_1943",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_is_2_1943_no402",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_is_2_1944",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_isu_122",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_isu_152",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_lvt_4_zis_2",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m10",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m113a1_tow",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m18_hellcat",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m1a2t",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m24_chaffee",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m36",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m3a3_stuart",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m3a3_stuart_1st_ptg",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m41_a3_walker_bulldog",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m42_duster",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m48a1_patton_iii",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m4a1_76w_sherman",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m4a4_sherman",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m4a4_sherman_1st_ptg",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m55",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m5a1_stuart",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m60a3_tts",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m8_greyhound",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m8_scott",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_m_41d",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_mbt2000",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_mbt2000_sm",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_object_122tm",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_object_211",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_oplot_t",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_pgz_04a",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_pgz_09",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_pgz_625_fb10",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_pgz_88",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_plz_05",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_plz_45",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_plz_83",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_plz_83_130",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_pt_76",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ptl_02",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ptz_89",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_qn506",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_sdkfz_222_early",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_su_100_1945",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_su_76m_1943",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_t_26_1940",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_t_26_no531",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_t_34_1942",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_t_34_85_d_5t",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_t_34_85_tpo_50",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_t_34_85_zis_53_no215",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_t_62",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_t_80ud_478be",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_tor_m1",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_58",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_59",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_59d",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_62",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_63_i",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_64",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_65_aa",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_69",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_69_2a",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_69_2g",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_86",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_95_ha_go",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_97_chi_ha",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_type_97_kai",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_vn_20",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_vt_4",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_vt_4b",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_vt_5",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_wma_301",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_wz_1001",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_wz_141",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_wz_305",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_zbd_04",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_zbd_04a",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_zsd63_pg87",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_zsl_92",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztl_11",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_zts_63_1980",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztz_59a",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztz_88a",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztz_88b",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztz_96",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztz_96a",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztz_96a_prot",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztz_96b",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztz_99",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztz_99_w",
+      "nation": "cn"
+    },
+    {
+      "id": "cn_ztz_99a",
+      "nation": "cn"
+    },
+    {
+      "id": "fr_amc_34",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amc_35",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amd_35",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amd_35_kwk39",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amd_35_sa35",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_aml_90",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amr_35_zt3",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_10m_acra",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_10p",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_10rc",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_13_75",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_13_75_ss11",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_13_90",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_13_chaffee",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_13_dca_40",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_13_fl_11",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_13_hot",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_30",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_30_1972",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_30_acra",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_30_auf_1",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_30_b2",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_30_b2_brenus",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_30_dca",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_30_roland",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_30_super",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_32",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_32_105",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_40",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_50",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_50_1950",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_50_foch",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_50_surbaisse",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_50_surblinde",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_elc_901",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_elc_bis",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_m4",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_amx_vtt_dca",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_arl_44",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_arl_44_acl1",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_arl_44_mod",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_b1_bis",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_b1_ter",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_bat_chat_25t",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_cckw_353_bofors",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_char_2c",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_char_2c_bis",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_citroen_kegresse_p4t",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_crotale_ng",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_crusader_mk_2",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_cv_9035_nl",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_embt",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_fcm_36",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_hotchkiss_h35",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_hotchkiss_h39",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_hotchkiss_h39_cambronne",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_jaguar_ebrc",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_leclerc_azur",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_leclerc_s1",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_leclerc_s2",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_leclerc_sxxi",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_leopard_1a5be",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_leopard_2a4nl",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_leopard_2a4nl_les",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_leopard_2a5nl",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_leopard_2a6nl",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_lorraine_100",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_lorraine_155",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_lorraine_37l",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_lorraine_40t",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_lvt_bofors",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m10",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m26_pershing",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m36b2_cefeo",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m3a3_stuart",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m44",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m46_patton",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m4a1_sherman",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m4a1_sherman_fl_10",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m4a3_105_sherman",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m4a3e2_sherman_jumbo",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m4a4_cn_75_50",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m4a4_sherman",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_m55",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_marder_clovis",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_marder_df_105",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_mars_15",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_msc",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_panhard_ebr_1951",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_panhard_ebr_1954",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_panhard_ebr_1963",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_prtl",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_pzkpfw_v_panther_dauphine",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_renault_d2",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_renault_r39",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_saint_chamond",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_samp_t_fcs",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_samp_t_launcher",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_sk105_a2",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_somua_s35",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_somua_sau40",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_somua_sm",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_tpk_641_vpc",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_vab_santal",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_vbci",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_vbci2_mct30",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_vbci_philoctetes",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_vcac_mephisto",
+      "nation": "fr"
+    },
+    {
+      "id": "fr_vextra_105",
+      "nation": "fr"
+    },
+    {
+      "id": "germ_9a33bm3",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_9a35_m",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_a7v",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_amd_35_kwk",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_amd_35_kwk39",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_apc_m113",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_at_gun_flak36",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_at_gun_pak36",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_at_gun_pak38",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_at_gun_pak40",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_begleitpanzer_57",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_beutepanzer_mk_iv",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_bmp_1_ddr",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_boxer_3105",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_boxer_swatrinf",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_embt",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_erprobungstrager_3_achs_turm",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpanzer_38t_gepard",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpanzer_i_ausf_a",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpanzer_iv_kugelblitz",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpanzer_iv_ostwind",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpanzer_iv_ostwind_2",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpanzer_iv_ostwind_2_net",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpanzer_iv_wirbelwind",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpanzer_v_coelian",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpanzer_zerstorer_45",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpz_1a2_gepard",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flakpz_i_gepard",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flarakpz_1",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_flarakrad",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_garford_putilov",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_hummel",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_infanterie_kampfpanzer_churchill",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_iris_slm_fcs",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_iris_slm_launcher",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_jaguar_2",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_jgdpz_38t",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_jgdpz_iv_l48",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_kanonenjagdpanzer",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_kpz_70",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_kpz_t72m1",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_kv_1_kwk_40",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_kv_1b_finland",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_kv_2_754r",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_launcher_vertical",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_le_kpz_m41",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leichter_ladungstrager_303a",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_1a3",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_1a5",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2_pt14",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2a4",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2a4_pzbtl_123",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2a4m_can",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2a4m_can_sm",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2a5",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2a5_pso",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2a5_yt_cup_2019",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2a6",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2a7v",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2a8",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2av",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2k",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_2pl",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_a1a1_120",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_c2_mexas",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_i",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_leopard_i_a1",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_m109g",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_m44",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_m55",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_machinegun_mg_08",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_marder_1a1",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_marder_1a3",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_marder_clovis",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_marder_df_105",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_mkpz_m47",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_mkpz_m48a2c",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_mkpz_m48a2ga2",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_mkpz_super_m48",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_nbfz_vi",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panther_ii",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerbefelhswagen_iv_ausf_j",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerbefelhswagen_jagdpanther",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerbefelhswagen_vi_p",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerjager_1",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerjager_nashorn",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerjager_panther",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerjager_panther_g2",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerjager_tiger",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerjager_tiger_p_elefant",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerjager_tiger_p_ferdinand",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerwerfer_42",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerzug_bp_44_locomotive",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerzug_bp_44_wagon_a",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerzug_bp_44_wagon_b",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_panzerzug_bp_44_wagon_c",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pz_iv_l70",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pz_iv_l70_a",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzh_2000",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_35t",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_35t_romania_mare",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_38t_aufklarungspanzer",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_38t_ausf_a",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_38t_ausf_f",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_38t_marder_iii",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_38t_marder_iii_ausf_h",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_38t_na",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_e_100",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_ii_ausf_c",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_ii_ausf_c_dak",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_ii_ausf_c_td",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_ii_ausf_f",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_ii_ausf_h",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iii_ausf_b",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iii_ausf_e",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iii_ausf_f",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iii_ausf_j",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iii_ausf_j_l42",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iii_ausf_j_td",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iii_ausf_l",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iii_ausf_m",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iii_ausf_n",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iv_ausf_c",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iv_ausf_e",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iv_ausf_f",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iv_ausf_f2",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iv_ausf_g",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iv_ausf_h",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_iv_ausf_j",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_maus",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_v_ausf_a_panther",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_v_ausf_d_panther",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_v_ausf_f_panther",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_v_ausf_g_panther",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_v_ersatz_m10",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_vi_ausf_b_tiger_iih",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_vi_ausf_b_tiger_iih_kwk46",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_vi_ausf_b_tiger_iih_sla",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_vi_ausf_b_tiger_iip",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_vi_ausf_e_tiger",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_vi_ausf_h1_tiger",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_vi_ausf_h1_tiger_animal_version",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_vi_ausf_h1_tiger_east",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_vi_ausf_h1_tiger_west",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzkpfw_vi_tiger_p",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzsfl_iva_dickermax",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_pzsflk40_sturer_emil",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_radpanzer_90",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_railway_european_passenger_a_cab",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_railway_european_passenger_a_trailer",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_railway_modern_tram_flex_a",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_railway_modern_tram_flex_b",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_railway_modern_tram_flex_c",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_railway_modern_tram_flex_d",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_railway_modern_tram_flex_e",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_railway_tram_a",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_raketenjagdpanzer_2",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_raketenjagdpanzer_2_hot",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_ru251",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_schutzenpanzer_puma",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_schutzenpanzer_puma_vjtf",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_schutzenpanzer_puma_vjtf_mod",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_221_s_pz_b_41",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_222",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_234_1",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_234_2",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_234_2_mod",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_234_2_td",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_234_3",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_234_4",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_251_10",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_251_21",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_251_22",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_251_9",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_6_2_flak36",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sdkfz_9_flak37",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sk105_a2",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sppz2_luchs_a2",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_spz_12_3",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_spz_oerlikon_raketenautomat",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_stug_iii_ausf_a",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_stug_iii_ausf_f",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_stug_iii_ausf_g",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_stuh_iii_ausf_g",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sturmmorser_sturmtiger",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sturmpanzer_ii",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_sturmpanzer_iv_brummbar",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_t_34_747",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_th_400",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_th_800_bismark",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_thyssen_henschel_tam",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_thyssen_henschel_tam_2c",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_thyssen_henschel_tam_2ip",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_truck_sdkfz_6_2_tent",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_vilkas",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_vk_3002m",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_vsw_flak_41",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_vt_1_2",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_waffentrager_krupp_steyr",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_wiesel_1_mk20",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_wiesel_1_tow",
+      "nation": "germ"
+    },
+    {
+      "id": "germ_wiesel_2_adwc",
+      "nation": "germ"
+    },
+    {
+      "id": "il_9a33bm3",
+      "nation": "il"
+    },
+    {
+      "id": "il_aml_90",
+      "nation": "il"
+    },
+    {
+      "id": "il_amx_13_75",
+      "nation": "il"
+    },
+    {
+      "id": "il_centurion_mk_5_shot",
+      "nation": "il"
+    },
+    {
+      "id": "il_centurion_shot_kal_alef",
+      "nation": "il"
+    },
+    {
+      "id": "il_centurion_shot_kal_d",
+      "nation": "il"
+    },
+    {
+      "id": "il_centurion_shot_kal_gimel",
+      "nation": "il"
+    },
+    {
+      "id": "il_eitan",
+      "nation": "il"
+    },
+    {
+      "id": "il_hunter_afv",
+      "nation": "il"
+    },
+    {
+      "id": "il_leopard_2a6_hel",
+      "nation": "il"
+    },
+    {
+      "id": "il_m109",
+      "nation": "il"
+    },
+    {
+      "id": "il_m109a1",
+      "nation": "il"
+    },
+    {
+      "id": "il_m113_hvms",
+      "nation": "il"
+    },
+    {
+      "id": "il_m113a1_tow",
+      "nation": "il"
+    },
+    {
+      "id": "il_m163_vulcan",
+      "nation": "il"
+    },
+    {
+      "id": "il_m48a1_patton_iii",
+      "nation": "il"
+    },
+    {
+      "id": "il_m_51",
+      "nation": "il"
+    },
+    {
+      "id": "il_m_51_w",
+      "nation": "il"
+    },
+    {
+      "id": "il_machbet",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_2",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_3",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_3_idf",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_5",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_6",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_6_rocket",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_6a",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_6b",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_6b_gal",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_6b_gal_batash",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_6c",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_6m",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_6r",
+      "nation": "il"
+    },
+    {
+      "id": "il_magach_7c",
+      "nation": "il"
+    },
+    {
+      "id": "il_merkava_mk_1",
+      "nation": "il"
+    },
+    {
+      "id": "il_merkava_mk_1b",
+      "nation": "il"
+    },
+    {
+      "id": "il_merkava_mk_2b_early",
+      "nation": "il"
+    },
+    {
+      "id": "il_merkava_mk_2d",
+      "nation": "il"
+    },
+    {
+      "id": "il_merkava_mk_3_raam_segol",
+      "nation": "il"
+    },
+    {
+      "id": "il_merkava_mk_3b",
+      "nation": "il"
+    },
+    {
+      "id": "il_merkava_mk_3c",
+      "nation": "il"
+    },
+    {
+      "id": "il_merkava_mk_4_lic",
+      "nation": "il"
+    },
+    {
+      "id": "il_merkava_mk_4b",
+      "nation": "il"
+    },
+    {
+      "id": "il_merkava_mk_4m",
+      "nation": "il"
+    },
+    {
+      "id": "il_mim_72_chaparral",
+      "nation": "il"
+    },
+    {
+      "id": "il_namer_rcws_30",
+      "nation": "il"
+    },
+    {
+      "id": "il_namer_tsrikhon",
+      "nation": "il"
+    },
+    {
+      "id": "il_sabra_mk1",
+      "nation": "il"
+    },
+    {
+      "id": "il_sholef",
+      "nation": "il"
+    },
+    {
+      "id": "il_spyder_aio",
+      "nation": "il"
+    },
+    {
+      "id": "il_ss_11_halftrack",
+      "nation": "il"
+    },
+    {
+      "id": "il_tcm_20",
+      "nation": "il"
+    },
+    {
+      "id": "il_tiran_4",
+      "nation": "il"
+    },
+    {
+      "id": "il_tiran_4_sh",
+      "nation": "il"
+    },
+    {
+      "id": "il_tiran_6",
+      "nation": "il"
+    },
+    {
+      "id": "il_tor_m1",
+      "nation": "il"
+    },
+    {
+      "id": "il_zsu_23_4",
+      "nation": "il"
+    },
+    {
+      "id": "il_zsu_57_2",
+      "nation": "il"
+    },
+    {
+      "id": "it_2s1",
+      "nation": "it"
+    },
+    {
+      "id": "it_39m_csaba",
+      "nation": "it"
+    },
+    {
+      "id": "it_40_43m_zrinyi_2",
+      "nation": "it"
+    },
+    {
+      "id": "it_40m_turan_1",
+      "nation": "it"
+    },
+    {
+      "id": "it_41m_turan_2",
+      "nation": "it"
+    },
+    {
+      "id": "it_43m_turan_3",
+      "nation": "it"
+    },
+    {
+      "id": "it_44m_zrinyi_1",
+      "nation": "it"
+    },
+    {
+      "id": "it_9a33bm3",
+      "nation": "it"
+    },
+    {
+      "id": "it_9a35_m",
+      "nation": "it"
+    },
+    {
+      "id": "it_ab_41",
+      "nation": "it"
+    },
+    {
+      "id": "it_ab_43",
+      "nation": "it"
+    },
+    {
+      "id": "it_ariete_amv_pt1",
+      "nation": "it"
+    },
+    {
+      "id": "it_as_42_47",
+      "nation": "it"
+    },
+    {
+      "id": "it_as_42_metropolitana",
+      "nation": "it"
+    },
+    {
+      "id": "it_aubl_74_60_70m",
+      "nation": "it"
+    },
+    {
+      "id": "it_b1_centauro",
+      "nation": "it"
+    },
+    {
+      "id": "it_b1_centauro_romor",
+      "nation": "it"
+    },
+    {
+      "id": "it_breda_52_autocannone",
+      "nation": "it"
+    },
+    {
+      "id": "it_btr_80a_hungary",
+      "nation": "it"
+    },
+    {
+      "id": "it_c13_t90",
+      "nation": "it"
+    },
+    {
+      "id": "it_c13_tua",
+      "nation": "it"
+    },
+    {
+      "id": "it_c1_ariete",
+      "nation": "it"
+    },
+    {
+      "id": "it_c1_ariete_certezza",
+      "nation": "it"
+    },
+    {
+      "id": "it_c1_ariete_hitfact_mk2",
+      "nation": "it"
+    },
+    {
+      "id": "it_c1_ariete_preserie",
+      "nation": "it"
+    },
+    {
+      "id": "it_c1_ariete_pso",
+      "nation": "it"
+    },
+    {
+      "id": "it_centauro_2",
+      "nation": "it"
+    },
+    {
+      "id": "it_centauro_mgs_120",
+      "nation": "it"
+    },
+    {
+      "id": "it_centauro_rgo_120",
+      "nation": "it"
+    },
+    {
+      "id": "it_dardo_vcc",
+      "nation": "it"
+    },
+    {
+      "id": "it_fiat_6614_106sr",
+      "nation": "it"
+    },
+    {
+      "id": "it_fiat_6614_firos",
+      "nation": "it"
+    },
+    {
+      "id": "it_fiat_6616_cockerill",
+      "nation": "it"
+    },
+    {
+      "id": "it_fiat_6616_ub",
+      "nation": "it"
+    },
+    {
+      "id": "it_fiat_cm52",
+      "nation": "it"
+    },
+    {
+      "id": "it_freccia",
+      "nation": "it"
+    },
+    {
+      "id": "it_freccia_hitfist_ows",
+      "nation": "it"
+    },
+    {
+      "id": "it_kf_41",
+      "nation": "it"
+    },
+    {
+      "id": "it_l3_cc",
+      "nation": "it"
+    },
+    {
+      "id": "it_l6",
+      "nation": "it"
+    },
+    {
+      "id": "it_l6_leone",
+      "nation": "it"
+    },
+    {
+      "id": "it_lancia3ro_100",
+      "nation": "it"
+    },
+    {
+      "id": "it_lancia_flak38",
+      "nation": "it"
+    },
+    {
+      "id": "it_leopard_1a2",
+      "nation": "it"
+    },
+    {
+      "id": "it_leopard_1a5",
+      "nation": "it"
+    },
+    {
+      "id": "it_leopard_2a4",
+      "nation": "it"
+    },
+    {
+      "id": "it_leopard_2a7_hungary",
+      "nation": "it"
+    },
+    {
+      "id": "it_leopard_bofors",
+      "nation": "it"
+    },
+    {
+      "id": "it_m109g",
+      "nation": "it"
+    },
+    {
+      "id": "it_m113a1_tow",
+      "nation": "it"
+    },
+    {
+      "id": "it_m11_39",
+      "nation": "it"
+    },
+    {
+      "id": "it_m13_40_serie_1",
+      "nation": "it"
+    },
+    {
+      "id": "it_m13_40_serie_2",
+      "nation": "it"
+    },
+    {
+      "id": "it_m13_40_serie_3",
+      "nation": "it"
+    },
+    {
+      "id": "it_m14_41",
+      "nation": "it"
+    },
+    {
+      "id": "it_m14_41_47_40",
+      "nation": "it"
+    },
+    {
+      "id": "it_m15_42",
+      "nation": "it"
+    },
+    {
+      "id": "it_m15_42_contraereo",
+      "nation": "it"
+    },
+    {
+      "id": "it_m18_hellcat",
+      "nation": "it"
+    },
+    {
+      "id": "it_m24_chaffee",
+      "nation": "it"
+    },
+    {
+      "id": "it_m26_ariete",
+      "nation": "it"
+    },
+    {
+      "id": "it_m26a1_pershing",
+      "nation": "it"
+    },
+    {
+      "id": "it_m36b1",
+      "nation": "it"
+    },
+    {
+      "id": "it_m3a3_stuart",
+      "nation": "it"
+    },
+    {
+      "id": "it_m44",
+      "nation": "it"
+    },
+    {
+      "id": "it_m47_105",
+      "nation": "it"
+    },
+    {
+      "id": "it_m4a4_sherman",
+      "nation": "it"
+    },
+    {
+      "id": "it_m55",
+      "nation": "it"
+    },
+    {
+      "id": "it_m60a1_ariete",
+      "nation": "it"
+    },
+    {
+      "id": "it_of_40_mk_1",
+      "nation": "it"
+    },
+    {
+      "id": "it_of_40_mk_2a",
+      "nation": "it"
+    },
+    {
+      "id": "it_of_40_mtca",
+      "nation": "it"
+    },
+    {
+      "id": "it_oto_r3_106sr",
+      "nation": "it"
+    },
+    {
+      "id": "it_oto_r3_t20_fa",
+      "nation": "it"
+    },
+    {
+      "id": "it_otobreda_sidam_25",
+      "nation": "it"
+    },
+    {
+      "id": "it_otobreda_sidam_25_mistral",
+      "nation": "it"
+    },
+    {
+      "id": "it_otomatic",
+      "nation": "it"
+    },
+    {
+      "id": "it_p_26_40",
+      "nation": "it"
+    },
+    {
+      "id": "it_p_40",
+      "nation": "it"
+    },
+    {
+      "id": "it_palmaria",
+      "nation": "it"
+    },
+    {
+      "id": "it_pzh_2000",
+      "nation": "it"
+    },
+    {
+      "id": "it_pzh_2000_hu",
+      "nation": "it"
+    },
+    {
+      "id": "it_pzkpfw_iii_ausf_n",
+      "nation": "it"
+    },
+    {
+      "id": "it_pzkpfw_iv_ausf_g",
+      "nation": "it"
+    },
+    {
+      "id": "it_pzkpfw_vi_ausf_e_tiger",
+      "nation": "it"
+    },
+    {
+      "id": "it_sahariano",
+      "nation": "it"
+    },
+    {
+      "id": "it_samp_t_fcs",
+      "nation": "it"
+    },
+    {
+      "id": "it_samp_t_launcher",
+      "nation": "it"
+    },
+    {
+      "id": "it_semovente_breda_501",
+      "nation": "it"
+    },
+    {
+      "id": "it_semovente_l40",
+      "nation": "it"
+    },
+    {
+      "id": "it_semovente_m41_75_18",
+      "nation": "it"
+    },
+    {
+      "id": "it_semovente_m41_75_32",
+      "nation": "it"
+    },
+    {
+      "id": "it_semovente_m41m_90",
+      "nation": "it"
+    },
+    {
+      "id": "it_semovente_m42_75_34",
+      "nation": "it"
+    },
+    {
+      "id": "it_semovente_m43_105",
+      "nation": "it"
+    },
+    {
+      "id": "it_semovente_m43_105_leoncello",
+      "nation": "it"
+    },
+    {
+      "id": "it_semovente_m43_75_34",
+      "nation": "it"
+    },
+    {
+      "id": "it_semovente_m43_75_46",
+      "nation": "it"
+    },
+    {
+      "id": "it_sherman_75_37",
+      "nation": "it"
+    },
+    {
+      "id": "it_sherman_vc_firefly",
+      "nation": "it"
+    },
+    {
+      "id": "it_sherman_vii",
+      "nation": "it"
+    },
+    {
+      "id": "it_stug_iii_ausf_g",
+      "nation": "it"
+    },
+    {
+      "id": "it_t_72m1",
+      "nation": "it"
+    },
+    {
+      "id": "it_toldi_ii_a",
+      "nation": "it"
+    },
+    {
+      "id": "it_v_4_straussler",
+      "nation": "it"
+    },
+    {
+      "id": "it_vbc_pt2",
+      "nation": "it"
+    },
+    {
+      "id": "it_vcc_80_hitfist_30",
+      "nation": "it"
+    },
+    {
+      "id": "it_vcc_80_hitfist_60",
+      "nation": "it"
+    },
+    {
+      "id": "it_vrcc_centauro",
+      "nation": "it"
+    },
+    {
+      "id": "it_zsu_23_4",
+      "nation": "it"
+    },
+    {
+      "id": "it_zsu_57_2",
+      "nation": "it"
+    },
+    {
+      "id": "jp_at_37mm_type_1",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_at_47mm_type_1",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_bmp_3f",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_btr_3e1",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_halftrack_m16",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_harimau",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_hiro_sha",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_icv_ifv_prototype",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_icv_prototype",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_leopard_2ri",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_m163_vulcan",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_m19",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_m24_chaffee",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_m36b2_jgsdf",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_m41_walker_bulldog",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_m42_duster",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_m44",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_m47_patton_ii",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_m4a3e8_76w_sherman",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_m60a3_tts",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_mmpm",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_navy_120mm_spg",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_oplot_t",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_pzkpfw_vi_ausf_e_tiger",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_st_a1",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_st_a2",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_st_a3",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_st_b1",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_stingray",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_sub_i_ii_20mm",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_tkx_prot",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_truck_type_94_isuzu",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_03_chusam_fcs",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_03_chusam_launcher",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_10",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_10_prototype",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_16",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_16_mcv_prot",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_16_mod",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_1_chi_he",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_1_chi_he_5th_regiment",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_2_ho_i",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_2_ho_ni_2",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_2_ka_mi",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_3_chi_nu",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_3_chi_nu_75cm_type_5",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_3_ho_ni_i",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_3_ho_ni_iii",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_3_ka_chi",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_4_chi_to",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_4_chi_to_late",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_4_ho_ro",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_5_chi_ri",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_5_ho_ri_production",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_5_ho_ri_prototype",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_5_na_to",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_60_atm",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_60_sprg",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_61",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_61_mod",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_74",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_74_c",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_74_f",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_74_mod_g_kai",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_74_red_star",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_75",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_75_mlrs",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_81_tansam",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_81_tansam_fcs",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_81_tansam_launcher",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_87",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_87_rcv",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_87_rcv_prot",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_89",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_89b_i_go_otsu",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_90",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_90b",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_90b_camo",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_90b_sm",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_93",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_94",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_95_ha_go",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_95_ha_go_commander",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_95_heavy",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_95_so_ki",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_97_chi_ha",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_97_chi_ha_12cm",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_97_kai",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_97_kai_td",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_98_ke_ni",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_98_ta_se",
+      "nation": "jp"
+    },
+    {
+      "id": "jp_type_99",
+      "nation": "jp"
+    },
+    {
+      "id": "railway_covered_bcna",
+      "nation": "other"
+    },
+    {
+      "id": "railway_diesel_locomotive_te1",
+      "nation": "other"
+    },
+    {
+      "id": "railway_hopper_bobr",
+      "nation": "other"
+    },
+    {
+      "id": "railway_wam_4_locomotive",
+      "nation": "other"
+    },
+    {
+      "id": "space_rocket_launcher",
+      "nation": "other"
+    },
+    {
+      "id": "sw_a_34_comet",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_aero_mr_vp",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_asrad_r",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_bkan_1c",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_bmp_2md",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_bt_42",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_charioteer_mk_7",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_crotale_ng",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_cv_90105",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_cv_90105_tml",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_cv_90120",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_cv_9030_fin",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_cv_9035_dk",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_cv_90_mk4",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_eldenhet_98",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_ikv_103",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_ikv_72",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_ikv_73",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_ikv_91",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_ikv_91_105",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_itpsv_90",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_k9_vidar",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_kungstiger",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_kv_1_1942_fin",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_l_62_anti_ii",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_lago_1",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_landsverk_ush_204_gk",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_landsverk_ush_405",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_leopard_1a5no",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_leopard_2a4_fin",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_leopard_2a6nl",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_leopard_2a8no",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_lvkv_42",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_lvkv_90c",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_lvrbv_701",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_m24_chaffee_dk",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_nasams_fcs",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_nasams_launcher",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_nomads",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_patria_amv_ctcv_105",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_patria_bmp_3",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pbil_m40",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pbv_301",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pbv_302_bill",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pbv_501",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pt_76b",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pv_m39",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pvkv_ii",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pvkv_iii",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pvkv_iv",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pvkv_m43_1946",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pvkv_m43_1963",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pvlvv_fm42",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pvrbv_551",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_pzkpfw_iv_ausf_j",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_sav_fm48",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_sav_m43_1944",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_sav_m43_1946",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_sherman_3_4",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_stormpjas_fm43_44",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strf_9056",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strf_90b",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strf_90c",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv121b_christian2",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_101",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_103_0",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_103a",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_103c",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_104",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_105",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_121",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_122",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_122b_plss",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_122b_plus",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_74",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_81",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_81_rb52",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_m31",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_m38",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_m39",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_m39_td",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_m40l",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_m41_s1",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_m41_s2",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_m42_delat_torn",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_strv_m42_eh",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_t_28",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_t_34_1941",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_t_34_85_zis_53",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_t_50_fin",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_t_54_1951",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_t_55m",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_t_72m1",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_t_80u",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_tgdgb_m40_lv",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_udes_33",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_veak_40",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_vickers_mk_e_37",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_vickers_mk_e_45",
+      "nation": "sw"
+    },
+    {
+      "id": "sw_zsu_57_2",
+      "nation": "sw"
+    },
+    {
+      "id": "uk_17_pdr_m10_achilles",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_17_pdr_m10_achilles_norfolk_yeomanry",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_3_inch_gun_carrier",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_9a33bm2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_9a35_m",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a17_mk_1_tetrarch",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a1e1_independent",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a25_mk_8",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a27m_cromwell_1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a27m_cromwell_5",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a27m_cromwell_5_rp3",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a30_challenger",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a30_sp_avenger",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a30_sp_avenger_kit_3rank",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a39_tortoise",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_12_mk_2_matilda_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_13_mk1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_13_mk1_3rd_rtr",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_13_mk2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_13_mk2_1939",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_22_mk_1_churchill_1941",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_22b_mk_3_churchill_1942",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_22f_mk_7_churchill_1944",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_22f_mk_7_churchill_crocodile",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_22f_mk_7_churchill_crocodile_trailer",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_33_excelsior",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_34_comet",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_34_comet_iron_duke",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_a_43_black_prince",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_ac1_sentinel",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_ac4_thunderbolt",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_adats_m113a3",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_ai_sam_rapier",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_ajax",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_alecto_mk_1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_arjun_mk1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_armored_car_aec_mk_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_armored_car_mk_2_aa",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_as_90_mk_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_at_gun_qf17pounder",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_at_gun_qf6pounder",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_badger",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_bosvark",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_boxer_crv_block2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_centurion_action_x",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_centurion_mk_1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_centurion_mk_10",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_centurion_mk_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_centurion_mk_3",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_centurion_mk_3_ss11",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_centurion_mk_5_avre_era",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_centurion_mk_5_raac",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_centurion_shot_kal_d",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_1_mk_3_gulf",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_2_bn",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_2_dorchester",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_2_lep",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_2_megatron",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_2_megatron_sm",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_2_tes",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_2e",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_ii",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_ii_yt_cup_2019",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_challenger_mk_3",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_charioteer_mk_7",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_chieftain_900",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_chieftain_marksman",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_chieftain_mk_10",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_chieftain_mk_3",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_chieftain_mk_5",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_churchill_avre",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_churchill_na75",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_concept3_ngac",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_conqueror_mk_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_cruiser_ram_1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_crusader_aa_mk_1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_crusader_aa_mk_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_crusader_aa_mk_2_kit_3rank",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_crusader_mk_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_crusader_mk_2_the_saint",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_crusader_mk_3",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_daimler_mk_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_desert_warrior",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_eland_90_mk_7",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_falcon",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_fv102_striker",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_fv107_scimitar",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_fv107_scimitar_mk2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_fv221_caernarvon",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_fv4004_conway",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_fv4005",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_fv4202",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_fv438_swingfire",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_fv510_isv",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_fv721_fox",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_g6_spg",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_khalid",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_m109a1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_m1a1_aim_abrams",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_m1a2_sep3_abrams",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_m3_stuart",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_m3a1_stuart",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_m44",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_m4a5_ram_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_machinegun_hotchkiss_mle_1914",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_mark_v",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_marmon_herrington_mk_6_2pdr",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_marmon_herrington_mk_6_6pdr",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_matilda_hedgehog",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_mk1_grant",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_olifant_mk_1a",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_olifant_mk_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_olifant_optimering",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_ram_90mm_aa",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_ratel_20",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_ratel_90",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_ratel_zt3",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_rooikat_105_td",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_rooikat_76",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_rooikat_mttd",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_rooikat_za_35",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_sarc_mk4_a",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_sherman_ic_firefly",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_sherman_ii",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_sherman_vc_firefly",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_sherman_vc_firefly_kit_3rank",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_shir_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_skink_aa",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_sky_sabre_fcs",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_sky_sabre_launcher",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_sp_17_pdr_valentine",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_stormer_air_defence",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_stormer_hvm",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_t17e2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_t_90s_bheeshma",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_tog_2",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_tracked_rapier",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_truck_us6_studebaker_board",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_truck_us6_studebaker_tent",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_ttd",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_valentine_mk_1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_valentine_mk_11",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_valentine_mk_9",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_vfm_5",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_vickers_gbt_155",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_vickers_mbt_mk_1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_vickers_mbt_mk_3",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_vickers_mk7",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_vickers_mk_11",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_vickers_mk_6_aa_mk_1",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_vijayanta",
+      "nation": "uk"
+    },
+    {
+      "id": "uk_ystervark_spaa",
+      "nation": "uk"
+    },
+    {
+      "id": "us_adats_bradley",
+      "nation": "us"
+    },
+    {
+      "id": "us_ags_teledyne",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_aew_radar_tps_59",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_coastal_asm_hcds_harpoon",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_mlrs_atacms_m270",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_mlrs_m270",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_sam_launcher_m192",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_sam_launcher_m192_early",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_sam_launcher_m901",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_sam_radar_an_mpq_33",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_sam_radar_an_mpq_34_cwar",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_sam_radar_an_mpq_46",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_sam_radar_an_mpq_53",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_sam_radar_cwar",
+      "nation": "us"
+    },
+    {
+      "id": "us_ai_tbm_m752_lance",
+      "nation": "us"
+    },
+    {
+      "id": "us_amx_13_75",
+      "nation": "us"
+    },
+    {
+      "id": "us_amx_13_90",
+      "nation": "us"
+    },
+    {
+      "id": "us_apc_m113",
+      "nation": "us"
+    },
+    {
+      "id": "us_at_gun_m1",
+      "nation": "us"
+    },
+    {
+      "id": "us_at_m40",
+      "nation": "us"
+    },
+    {
+      "id": "us_bulldozer_caterpillar_d7",
+      "nation": "us"
+    },
+    {
+      "id": "us_bulldozer_caterpillar_d7_armored",
+      "nation": "us"
+    },
+    {
+      "id": "us_bulldozer_caterpillar_d7_armored_snowed",
+      "nation": "us"
+    },
+    {
+      "id": "us_bulldozer_caterpillar_d7_snowed",
+      "nation": "us"
+    },
+    {
+      "id": "us_ccvl",
+      "nation": "us"
+    },
+    {
+      "id": "us_efv_p1",
+      "nation": "us"
+    },
+    {
+      "id": "us_halftrack_m13",
+      "nation": "us"
+    },
+    {
+      "id": "us_halftrack_m15",
+      "nation": "us"
+    },
+    {
+      "id": "us_halftrack_m16",
+      "nation": "us"
+    },
+    {
+      "id": "us_halftrack_m3_75mm_gmc",
+      "nation": "us"
+    },
+    {
+      "id": "us_himag",
+      "nation": "us"
+    },
+    {
+      "id": "us_hstv_l",
+      "nation": "us"
+    },
+    {
+      "id": "us_hummer_h1",
+      "nation": "us"
+    },
+    {
+      "id": "us_hummer_hmmwv_burned_b_destroyed_unit",
+      "nation": "us"
+    },
+    {
+      "id": "us_hummer_hmmwv_damaged_a_destroyed_unit",
+      "nation": "us"
+    },
+    {
+      "id": "us_lav_ad",
+      "nation": "us"
+    },
+    {
+      "id": "us_losat_ccv",
+      "nation": "us"
+    },
+    {
+      "id": "us_lvt_4_zis_2",
+      "nation": "us"
+    },
+    {
+      "id": "us_lvt_a1_m24",
+      "nation": "us"
+    },
+    {
+      "id": "us_lvt_a_1",
+      "nation": "us"
+    },
+    {
+      "id": "us_lvt_a_1_trb",
+      "nation": "us"
+    },
+    {
+      "id": "us_lvt_a_4",
+      "nation": "us"
+    },
+    {
+      "id": "us_m10",
+      "nation": "us"
+    },
+    {
+      "id": "us_m103",
+      "nation": "us"
+    },
+    {
+      "id": "us_m109a1",
+      "nation": "us"
+    },
+    {
+      "id": "us_m10_booker_late",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1128_mgs",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1128_wolfpack",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1134",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1296_dragoon",
+      "nation": "us"
+    },
+    {
+      "id": "us_m163_vulcan",
+      "nation": "us"
+    },
+    {
+      "id": "us_m18_hellcat",
+      "nation": "us"
+    },
+    {
+      "id": "us_m18_hellcat_black_cat",
+      "nation": "us"
+    },
+    {
+      "id": "us_m18_hellcat_kit_3rank",
+      "nation": "us"
+    },
+    {
+      "id": "us_m18_super_hellcat",
+      "nation": "us"
+    },
+    {
+      "id": "us_m19",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1_abrams",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1_abrams_kvt",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1_ip_abrams",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a1_abrams",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a1_abrams_destroyed_unit",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a1_abrams_yt_cup_2019",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a1_aim_abrams",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a1_hc_abrams",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a1_hc_usmc",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a1_hc_usmc_sm",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a2_abrams",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a2_sep2_abrams",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a2_sep2_abrams_trophy",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a2_sep3_abrams",
+      "nation": "us"
+    },
+    {
+      "id": "us_m1a2_sep_abrams",
+      "nation": "us"
+    },
+    {
+      "id": "us_m22_locust",
+      "nation": "us"
+    },
+    {
+      "id": "us_m247",
+      "nation": "us"
+    },
+    {
+      "id": "us_m24_chaffee",
+      "nation": "us"
+    },
+    {
+      "id": "us_m24_chaffee_tl",
+      "nation": "us"
+    },
+    {
+      "id": "us_m26_pershing",
+      "nation": "us"
+    },
+    {
+      "id": "us_m26_t99",
+      "nation": "us"
+    },
+    {
+      "id": "us_m26e1_pershing",
+      "nation": "us"
+    },
+    {
+      "id": "us_m2_medium",
+      "nation": "us"
+    },
+    {
+      "id": "us_m2a2",
+      "nation": "us"
+    },
+    {
+      "id": "us_m2a4",
+      "nation": "us"
+    },
+    {
+      "id": "us_m2a4_1st_armor_div",
+      "nation": "us"
+    },
+    {
+      "id": "us_m36",
+      "nation": "us"
+    },
+    {
+      "id": "us_m36b2",
+      "nation": "us"
+    },
+    {
+      "id": "us_m3_bradley",
+      "nation": "us"
+    },
+    {
+      "id": "us_m3_lee",
+      "nation": "us"
+    },
+    {
+      "id": "us_m3_stuart",
+      "nation": "us"
+    },
+    {
+      "id": "us_m3a1_stuart",
+      "nation": "us"
+    },
+    {
+      "id": "us_m3a1_stuart_nvidia",
+      "nation": "us"
+    },
+    {
+      "id": "us_m3a1_stuart_usmc",
+      "nation": "us"
+    },
+    {
+      "id": "us_m3a3_bradley",
+      "nation": "us"
+    },
+    {
+      "id": "us_m41_walker_bulldog",
+      "nation": "us"
+    },
+    {
+      "id": "us_m42_duster",
+      "nation": "us"
+    },
+    {
+      "id": "us_m44",
+      "nation": "us"
+    },
+    {
+      "id": "us_m46_patton",
+      "nation": "us"
+    },
+    {
+      "id": "us_m46_patton_73_armor_bat",
+      "nation": "us"
+    },
+    {
+      "id": "us_m47_patton_ii",
+      "nation": "us"
+    },
+    {
+      "id": "us_m48a1_patton_iii",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4_sherman",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4_sherman_calliope",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4_sherman_fake",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4_sherman_promo",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4_t26",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a1_1942_sherman",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a1_76w_sherman",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a2_1944",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a2_1944_germ",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a2_76w_sherman",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a2_sherman",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a3_105_sherman",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a3e2_76w_sherman_jumbo",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a3e2_sherman_jumbo",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a3e2_sherman_jumbo_cobra_king",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a3e8_76w_sherman",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a3e8_76w_sherman_kit_3rank",
+      "nation": "us"
+    },
+    {
+      "id": "us_m4a5_ram_2",
+      "nation": "us"
+    },
+    {
+      "id": "us_m50_ontos",
+      "nation": "us"
+    },
+    {
+      "id": "us_m55",
+      "nation": "us"
+    },
+    {
+      "id": "us_m551",
+      "nation": "us"
+    },
+    {
+      "id": "us_m551_76",
+      "nation": "us"
+    },
+    {
+      "id": "us_m56_scorpion",
+      "nation": "us"
+    },
+    {
+      "id": "us_m5a1_stuart",
+      "nation": "us"
+    },
+    {
+      "id": "us_m5a1_stuart_canadian_5st_arm",
+      "nation": "us"
+    },
+    {
+      "id": "us_m5a1_stuart_td",
+      "nation": "us"
+    },
+    {
+      "id": "us_m60",
+      "nation": "us"
+    },
+    {
+      "id": "us_m60_120s",
+      "nation": "us"
+    },
+    {
+      "id": "us_m60a1",
+      "nation": "us"
+    },
+    {
+      "id": "us_m60a1_rise_mod",
+      "nation": "us"
+    },
+    {
+      "id": "us_m60a1_rise_passive_era",
+      "nation": "us"
+    },
+    {
+      "id": "us_m60a2",
+      "nation": "us"
+    },
+    {
+      "id": "us_m60a3_slep",
+      "nation": "us"
+    },
+    {
+      "id": "us_m60a3_tts",
+      "nation": "us"
+    },
+    {
+      "id": "us_m6a1",
+      "nation": "us"
+    },
+    {
+      "id": "us_m6a2e1",
+      "nation": "us"
+    },
+    {
+      "id": "us_m7",
+      "nation": "us"
+    },
+    {
+      "id": "us_m728",
+      "nation": "us"
+    },
+    {
+      "id": "us_m8_greyhound",
+      "nation": "us"
+    },
+    {
+      "id": "us_m8_scott",
+      "nation": "us"
+    },
+    {
+      "id": "us_m8_scott_snowball",
+      "nation": "us"
+    },
+    {
+      "id": "us_m8a1",
+      "nation": "us"
+    },
+    {
+      "id": "us_m901_itv",
+      "nation": "us"
+    },
+    {
+      "id": "us_magach_3",
+      "nation": "us"
+    },
+    {
+      "id": "us_mbt_70",
+      "nation": "us"
+    },
+    {
+      "id": "us_merkava_mk_1",
+      "nation": "us"
+    },
+    {
+      "id": "us_merkava_mk_2b_late",
+      "nation": "us"
+    },
+    {
+      "id": "us_merkava_mk_3d",
+      "nation": "us"
+    },
+    {
+      "id": "us_mim_72_chaparral",
+      "nation": "us"
+    },
+    {
+      "id": "us_mk1_grant",
+      "nation": "us"
+    },
+    {
+      "id": "us_nasams_fcs",
+      "nation": "us"
+    },
+    {
+      "id": "us_nasams_launcher",
+      "nation": "us"
+    },
+    {
+      "id": "us_railway_boxcar_wagon",
+      "nation": "us"
+    },
+    {
+      "id": "us_railway_carriage",
+      "nation": "us"
+    },
+    {
+      "id": "us_railway_gondola_wagon",
+      "nation": "us"
+    },
+    {
+      "id": "us_railway_locomotive",
+      "nation": "us"
+    },
+    {
+      "id": "us_railway_passenger_wagon",
+      "nation": "us"
+    },
+    {
+      "id": "us_rdf_lt",
+      "nation": "us"
+    },
+    {
+      "id": "us_skink_aa",
+      "nation": "us"
+    },
+    {
+      "id": "us_skink_aa_kit_3rank",
+      "nation": "us"
+    },
+    {
+      "id": "us_sl_amraam_fcs",
+      "nation": "us"
+    },
+    {
+      "id": "us_sl_amraam_launcher",
+      "nation": "us"
+    },
+    {
+      "id": "us_stingray",
+      "nation": "us"
+    },
+    {
+      "id": "us_stingray_2",
+      "nation": "us"
+    },
+    {
+      "id": "us_t114",
+      "nation": "us"
+    },
+    {
+      "id": "us_t14",
+      "nation": "us"
+    },
+    {
+      "id": "us_t18_e2",
+      "nation": "us"
+    },
+    {
+      "id": "us_t1e1",
+      "nation": "us"
+    },
+    {
+      "id": "us_t1e1_90",
+      "nation": "us"
+    },
+    {
+      "id": "us_t20",
+      "nation": "us"
+    },
+    {
+      "id": "us_t25",
+      "nation": "us"
+    },
+    {
+      "id": "us_t26e4_superpershing",
+      "nation": "us"
+    },
+    {
+      "id": "us_t26e5",
+      "nation": "us"
+    },
+    {
+      "id": "us_t28",
+      "nation": "us"
+    },
+    {
+      "id": "us_t29",
+      "nation": "us"
+    },
+    {
+      "id": "us_t30",
+      "nation": "us"
+    },
+    {
+      "id": "us_t32",
+      "nation": "us"
+    },
+    {
+      "id": "us_t32e1",
+      "nation": "us"
+    },
+    {
+      "id": "us_t34",
+      "nation": "us"
+    },
+    {
+      "id": "us_t54e1",
+      "nation": "us"
+    },
+    {
+      "id": "us_t54e2",
+      "nation": "us"
+    },
+    {
+      "id": "us_t55e1",
+      "nation": "us"
+    },
+    {
+      "id": "us_t58",
+      "nation": "us"
+    },
+    {
+      "id": "us_t77e1",
+      "nation": "us"
+    },
+    {
+      "id": "us_t86",
+      "nation": "us"
+    },
+    {
+      "id": "us_t92",
+      "nation": "us"
+    },
+    {
+      "id": "us_t95",
+      "nation": "us"
+    },
+    {
+      "id": "us_t95e1",
+      "nation": "us"
+    },
+    {
+      "id": "us_truck_us6_studebaker_board",
+      "nation": "us"
+    },
+    {
+      "id": "us_truck_us6_studebaker_tent",
+      "nation": "us"
+    },
+    {
+      "id": "us_xm1_chrysler",
+      "nation": "us"
+    },
+    {
+      "id": "us_xm1_gm",
+      "nation": "us"
+    },
+    {
+      "id": "us_xm246",
+      "nation": "us"
+    },
+    {
+      "id": "us_xm_8",
+      "nation": "us"
+    },
+    {
+      "id": "us_xm_800t",
+      "nation": "us"
+    },
+    {
+      "id": "us_xm_803",
+      "nation": "us"
+    },
+    {
+      "id": "us_xm_975_roland",
+      "nation": "us"
+    },
+    {
+      "id": "ussr_2s1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_2s19_m1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_2s19_m2",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_2s25",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_2s25m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_2s38",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_2s3m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_9a33bm3",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_9a35_m2",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_9p149",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_9p157",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_a_12_mk_2_matilda_2a_f96",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_aero_nkl_26",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_aero_nkl_26_42",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_aew_radar_55j6",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_coastal_asm_3k60_bal",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_coastal_asm_4k51_rubezh",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_mlrs_9a52_2_smerch",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_sam_launcher_5p85se",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_sam_launcher_9a310",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_sam_launcher_9a310m1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_sam_launcher_s_75",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_sam_radar_5n63s",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_sam_radar_5n64s",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_sam_radar_9s18",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_sam_radar_9s18m1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_sam_radar_p_12",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_sam_radar_snr_75",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_tbm_9k720_k_iskander",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_tbm_9k720_m_iskander",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_tbm_9k72_elbrus",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ai_tbm_9k79_tochka",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_apc_bmp_1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_apc_btr_152",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_asu_57",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_asu_85",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_at_gun_53k",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_at_spg_9",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ba_11",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bm_13n",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bm_31_12",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bm_8_24",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bmd_4",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bmd_4m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bmd_4m2",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bmp_1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bmp_2",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bmp_2_destroyed_unit",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bmp_2m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bmp_3",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bmpt",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bmpt_72",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bt_5",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bt_7_1937",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bt_7_1937_td",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bt_7_m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bt_7_m_816",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_bt_7a_f32",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_btr_152a",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_btr_152d",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_btr_80a",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_btr_82at",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_btr_90_2004",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_btr_zd",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_buk_m3_fcs",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_buk_m3_launcher",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_freight_car_1926_a",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_garford_putilov",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_gaz_233034_tiger_a_destroyed_unit",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_gaz_233034_tiger_burnt_a_destroyed_unit",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_gaz_233034_tiger_burnt_b_destroyed_unit",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_gaz_4m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_gaz_dshk",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_gaz_mm_72k",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_gaz_mm_72k_without_crew",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_1_kit_3rank",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_2_1943",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_2_1944",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_2_1944_321",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_2_1944_revenge",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_2m_kit_4rank",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_3",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_4m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_6",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_is_7",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_isu_122",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_isu_122s",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_isu_152",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_it_1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_122",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_1_l_11",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_1_zis_5",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_1e",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_1s",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_220",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_2_1939",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_2_1940",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_2_zis_6",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_7_u13",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_8",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_kv_85",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_m3c",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_m4a2_76w_sherman",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_m53_59",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_m53_59_kit_4rank",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_120",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_140",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_248",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_268",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_279",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_292",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_416",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_435",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_685",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_775",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_object_906",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_pantsyr_s1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_pantsyr_sm_sv",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_pantsyr_sm_sv_pilons",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_pt_76_57",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_pt_76b",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_pzkpfw_iii_ausf_j_l42",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_pzkpfw_v",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_freight_car_green",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_freight_car_green_snow",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_freight_car_red",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_hopper_wagon_green",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_hopper_wagon_red",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_low_freight_car_borderless_box_blue",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_low_freight_car_borderless_box_red",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_low_freight_car_borderless_green",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_low_freight_car_borderless_red",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_low_freight_car_green",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_low_freight_car_green_snow",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_low_freight_car_red",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_sleeping_car_green",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_sleeping_car_red",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_tank_wagon_1931",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_tank_wagon_1931_fallen",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_tank_wagon_1931_snow",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_railway_tram_x",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_rbt_5",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_sdkfz_251_21_kit_3rank",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_sht_1_2",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_smk",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_100_1945",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_100p",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_100y",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_122",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_122_54",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_122p",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_152",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_57",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_57b",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_5_1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_76d",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_76m_1943",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_76m_5st_kav_corps",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_85_1943",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_85a",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_su_85m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_10a",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_10m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_126sp",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_26_1940",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_26_1940_1st_gvtbr",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_26_4",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_26e",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_28",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_28_1938",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_28e",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_100",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_1940_l_11",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_1941",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_1941_57",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_1941_cast_turret",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_1941_l_11",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_1942",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_57_1943",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_85_d_5t",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_85_stp_s53",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_85_zis_53",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_85_zis_53_kit_3rank",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_85_zis_53_v80",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34_85e",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34e",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_34e_stz",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_35",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_44",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_44_100",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_44_122",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_44_kit_4rank",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_44_po",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_50",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_54_1947",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_54_1949",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_54_1951",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_55_am",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_55_amd_1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_55a",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_60_1941",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_62",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_62m1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_64_b_1984",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_64a_1971",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_70_1942",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_72a",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_72av_turms",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_72b",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_72b3_2011",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_72b3_arena_m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_72b_1989",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_72m2_moderna",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80b",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80bv_rm",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80bvm",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80u",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80u_destroyed_unit",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80u_yt_cup_2019",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80ud",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80ue1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80ue1_sm",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80uk",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_80um2",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_90a",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_90m_2020",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_t_90m_arena_m",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_to_55",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_tor_m1",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_truck_gaz_aaa",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_type_62",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_type_65_aa",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_ural_4320",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_valentine_mk_9",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zis_12_94km_1945",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zis_30",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zis_43",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zprk_2s6",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zsu_23_4",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zsu_23_4m2",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zsu_23_4m4",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zsu_29k",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zsu_37",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zsu_37_2",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zsu_57_2",
+      "nation": "ussr"
+    },
+    {
+      "id": "ussr_zut_37",
+      "nation": "ussr"
+    }
+  ]
+}
