@@ -190,7 +190,7 @@ WT-ACES/
 ├── tools/           # 启停脚本、客户端基线校验、.clog 解密、价格目录提取、发布打包与自动化验收脚本
 ├── tests/           # 单元测试套件 (账号/大厅/重生/结算/车库经济/管理鉴权与发布包校验)
 ├── docs/            # 部署运维手册 (DEPLOYMENT.md) 与早期二进制分析映射
-└── LICENSE          # MIT License
+└── LICENSE          # GNU GPLv3 License
 ```
 
 ---
@@ -226,4 +226,4 @@ python tools/Build-ReleaseBundle.py --verify-dir "<解压目录>"
 ## 文档与许可证
 
 - 详细部署与运维手册：[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
-- 开源协议：[MIT License](LICENSE)
+- 开源协议：[GNU General Public License v3.0 (GPLv3)](LICENSE)
